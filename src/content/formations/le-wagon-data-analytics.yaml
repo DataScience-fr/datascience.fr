@@ -1,0 +1,21 @@
+# source: https://www.lewagon.com/fr/data-analytics-course (consultée le 2026-11-06)
+# a_verifier: la page ne cite aucun campus nommément (« plus de 28 campus à travers le monde ») ; villes non renseignées
+# a_verifier: prix non affiché ; CPF non mentionné ; niveau du titre RNCP 38616 non précisé sur la page
+# a_verifier: le format temps partiel est mentionné sans durée
+nom: Bootcamp Data Analytics
+organisme: Le Wagon
+url: https://www.lewagon.com/fr/data-analytics-course
+type: bootcamp
+modalite: hybride
+duree: 9 semaines à temps plein, format temps partiel également proposé
+duree_semaines: 9
+niveau_entree: Accessible aux débutants, travail préparatoire en ligne d'environ 40 heures
+diplome: Titre RNCP 38616 « Concepteur développeur en intelligence artificielle et analyse big data », option data analyse
+metiers: [data-analyst]
+resume: >-
+  Bootcamp de 9 semaines couvrant la manipulation de données dans Google Sheets, SQL avec BigQuery,
+  l'extraction de données (API, dbt), la visualisation avec Power BI, puis Python et scikit-learn,
+  avec un projet final sur des données réelles d'entreprises partenaires. Proposé en ligne ou sur
+  campus, précédé d'un travail préparatoire de 40 heures.
+partenaire: false
+ajoute_le: 2026-11-06

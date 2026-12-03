@@ -1,0 +1,92 @@
+---
+import Base from '../../layouts/Base.astro';
+import FeedLinks from '../../components/FeedLinks.astro';
+import { items, sources, genereLe, THEMES, jourDe, jourLisible } from '../../lib/veille';
+import { formatDate } from '../../lib/site';
+
+const recents = items.filter((it) => (Date.now() - new Date(it.date).getTime()) / 86400000 <= 30);
+const parJour = new Map<string, typeof items>();
+for (const it of recents) {
+  const k = jourDe(it.date);
+  if (!parJour.has(k)) parJour.set(k, []);
+  parJour.get(k)!.push(it);
+}
+const themesPresents = [...new Set(recents.flatMap((it) => it.themes))].sort();
+---
+<Base title="Veille" description="Les liens du jour en data et IA, choisis dans des sources suivies : données ouvertes, outils, réglementation, actualité. Mis à jour chaque jour, revue hebdomadaire par e-mail." feed="/veille/feed.xml" og="veille">
+  <h1>Veille</h1>
+  <p class="lead muted">
+    Ce que publient les sources que nous suivons, en data et en IA : nouveaux jeux de données,
+    sorties d’outils, décisions de la CNIL, actualité. Titres et liens seulement, l’article se lit
+    chez son auteur. Mise à jour quotidienne, revue hebdomadaire dans les <a href="/articles">articles</a>.
+  </p>
+  <FeedLinks feed="/veille/feed.xml" label="veille, quotidien ou résumé hebdomadaire" />
+
+  <form class="filters" id="filtres" aria-label="Filtrer la veille">
+    <label>Thème
+      <select name="theme"><option value="">Tous</option>{themesPresents.map((t) => <option value={t}>{THEMES[t] ?? t}</option>)}</select>
+    </label>
+    <label>Source
+      <select name="source"><option value="">Toutes</option>{sources.map((s) => <option value={s.id}>{s.nom}</option>)}</select>
+    </label>
+    <label>Langue
+      <select name="langue"><option value="">Toutes</option><option value="fr">Français</option><option value="en">Anglais</option></select>
+    </label>
+    <span class="small muted" id="compteur">{recents.length} liens</span>
+  </form>
+
+  {[...parJour.entries()].map(([jour, liste]) => (
+    <section class="jour" data-jour={jour}>
+      <h2>{jourLisible(jour)}</h2>
+      <ul class="list veille-list">
+        {liste.map((it) => (
+          <li data-themes={it.themes.join(' ')} data-source={it.source_id} data-langue={it.langue}>
+            <h3><a href={it.lien} rel="noopener" data-umami-event="veille-sortant" data-umami-event-source={it.source_id}>{it.titre}</a></h3>
+            {it.extrait && <p>{it.extrait}</p>}
+            <p class="small muted">
+              {it.source}
+              {it.themes.map((t) => <span class="tag">{THEMES[t] ?? t}</span>)}
+              {it.langue === 'en' && <span class="tag">en</span>}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <section class="prose">
+    <h2>Les sources suivies</h2>
+    <p class="muted small">Dernier passage : {formatDate(genereLe)}. La liste est versionnée avec le site ; proposer une source se fait par <a href="https://github.com/DataScience-fr/datascience.fr/blob/main/data/veille-sources.yaml">modification de ce fichier</a>.</p>
+    <ul>
+      {sources.map((s) => (
+        <li><a href={s.site ?? s.url} rel="noopener">{s.nom}</a> <span class="muted small">({s.themes.map((t) => THEMES[t] ?? t).join(', ')}{s.langue === 'en' ? ', en anglais' : ''})</span></li>
+      ))}
+    </ul>
+  </section>
+
+  <script>
+    const form = document.getElementById('filtres') as HTMLFormElement;
+    const rows = Array.from(document.querySelectorAll<HTMLLIElement>('.veille-list li'));
+    const sections = Array.from(document.querySelectorAll<HTMLElement>('section.jour'));
+    const compteur = document.getElementById('compteur')!;
+    function applique() {
+      const d = new FormData(form);
+      const theme = String(d.get('theme') ?? '');
+      const source = String(d.get('source') ?? '');
+      const langue = String(d.get('langue') ?? '');
+      let n = 0;
+      for (const r of rows) {
+        const ok =
+          (!theme || (r.dataset.themes ?? '').split(' ').includes(theme)) &&
+          (!source || r.dataset.source === source) &&
+          (!langue || r.dataset.langue === langue);
+        r.hidden = !ok;
+        if (ok) n++;
+      }
+      for (const s of sections) s.hidden = !s.querySelector('li:not([hidden])');
+      compteur.textContent = `${n} lien${n > 1 ? 's' : ''}`;
+    }
+    form.addEventListener('input', applique);
+    form.addEventListener('submit', (e) => { e.preventDefault(); applique(); });
+  </script>
+</Base>

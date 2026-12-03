@@ -1,0 +1,21 @@
+# source: https://www.simplon.co/data-ia/data-analyst (consultée le 2026-11-06)
+# a_verifier: type de formation : la page annonce « 10 mois à temps plein » sous une rubrique alternance, sans décrire de contrat ; la session listée (Clermont-Ferrand) est marquée complète
+# a_verifier: villes non renseignées, les sessions varient selon les régions ; formation annoncée « 100 % financée » sans prix affiché
+nom: Data Analyst
+organisme: Simplon
+url: https://www.simplon.co/data-ia/data-analyst
+type: formation-continue
+modalite: presentiel
+duree: 10 mois à temps plein
+# duree_semaines dérivée du champ duree (10 mois × 52/12), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 43
+niveau_entree: Diplôme de niveau 5 en informatique avec un an d'expérience, ou diplôme de niveau 6 en informatique ; français B2 et bases de programmation
+diplome: Certification professionnelle « Data Analyst » RNCP 42652, niveau 6
+metiers: [data-analyst]
+resume: >-
+  Formation sur campus en sept phases, de la prise en main des outils à un projet professionnel de
+  certification, en passant par la collecte, le nettoyage et le stockage des données, l'analyse et la
+  restitution par tableaux de bord. Une période en entreprise est intégrée au parcours. Les sessions
+  sont ouvertes par campus et par région.
+partenaire: false
+ajoute_le: 2026-11-06

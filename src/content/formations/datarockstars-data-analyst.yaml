@@ -1,0 +1,24 @@
+# source: https://www.datarockstars.ai/bootcamp-data-analyst-ai/ (consultée le 2026-11-06)
+# a_verifier: modalité : la page décrit du « blended learning » (sessions en direct avec un formateur et travail en autonomie) sans préciser présentiel ou distance ; aucune ville de session n'est citée (contact à Puteaux)
+# a_verifier: prix affiché pour le format « Bootcamp » : 4 500 € sans mention HT/TTC ; autres formats de 3 200 € à 6 900 €
+# a_verifier: le titre visé est le titre professionnel « Concepteur Développeur d'Applications » (RNCP 37873), un titre de développeur et non de data analyst
+nom: Bootcamp Data Analyst & AI
+organisme: DataRockstars
+url: https://www.datarockstars.ai/bootcamp-data-analyst-ai/
+type: bootcamp
+modalite: distanciel
+duree: 3 mois (400 heures) en bootcamp intensif, formats à temps partiel également proposés
+# duree_semaines dérivée du champ duree (3 mois × 52/12), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 13
+prix_eur: 4500 # format Bootcamp, HT/TTC non précisé sur la page
+cpf: true
+niveau_entree: Bac+2 validé en informatique ou expérience professionnelle équivalente, test de positionnement
+diplome: Titre professionnel « Concepteur Développeur d'Applications » RNCP 37873, niveau 6
+metiers: [data-analyst]
+resume: >-
+  Bootcamp de 400 heures en huit modules : bases de Python, gestion de projet data, SQL et NoSQL, analyse
+  de données avec NumPy et Pandas, visualisation (Matplotlib, Power BI, Tableau), web scraping,
+  tableaux de bord Streamlit et déploiement Docker, puis IA générative. Proposé en formule intensive de
+  3 mois ou en formats à temps partiel.
+partenaire: false
+ajoute_le: 2026-11-06

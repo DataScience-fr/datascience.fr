@@ -1,0 +1,17 @@
+# source: https://www.kaggle.com/learn
+# a_verifier: la page est rendue en JavaScript ; seules les balises meta ont pu être lues
+#   (« no-cost courses »). Liste des cours, durées et certificats à confirmer sur le site.
+nom: Kaggle Learn
+organisme: Kaggle
+url: https://www.kaggle.com/learn
+type: mooc
+modalite: distanciel
+# « no-cost courses » dans la description officielle de la page.
+prix_eur: 0
+metiers: [data-scientist, data-analyst]
+resume: >-
+  Ensemble de cours courts et gratuits de Kaggle, en anglais, présentés comme des compétences
+  pratiques directement applicables, notamment Python, la visualisation de données et pandas.
+  Les exercices se font dans des notebooks exécutés dans le navigateur, sans installation locale.
+partenaire: false
+ajoute_le: 2026-11-06

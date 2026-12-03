@@ -1,0 +1,20 @@
+# source: https://datascientest.com/formation-data-scientist
+# a_verifier: fiche rédigée de mémoire au lancement : durées, CPF et certification à confirmer.
+#   DataScientest est devenu Liora (redirection vers liora.io) : organisme et URL à mettre à jour.
+nom: Formation Data Scientist
+organisme: DataScientest
+url: https://datascientest.com/formation-data-scientist
+type: bootcamp
+modalite: distanciel
+villes: []
+duree: 11 semaines en bootcamp ou 9 mois en formation continue
+duree_semaines: 11
+cpf: true
+niveau_entree: Bac +3 scientifique ou expérience équivalente
+diplome: Certification délivrée avec Mines Paris - PSL Executive Education
+metiers: [data-scientist]
+resume: >-
+  Formation à distance en format bootcamp ou continu, avec plateforme d’exercices, cours en
+  direct et projet fil rouge. Cible les profils scientifiques en reconversion ou en montée en compétence.
+partenaire: false
+ajoute_le: 2026-11-06

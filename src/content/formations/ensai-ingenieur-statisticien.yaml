@@ -1,0 +1,24 @@
+# source: https://ensai.fr/2-cursus/cursus-ingenieur/
+# source: https://ensai.fr/2-cursus/comment-integrer-l-ensai/
+# a_verifier: type « master » choisi faute de valeur « ingénieur » dans le schéma ; habilitation CTI et grade de master non mentionnés sur la page (seul « Titre RNCP niveau 7 » est affiché)
+# prix_eur : droits annuels de scolarité pour les étudiants français et UE (4 150 € par an hors UE), exonération pour les boursiers, hors CVEC
+nom: Diplôme d'ingénieur de l'ENSAI (ingénieur statisticien)
+organisme: ENSAI
+url: https://ensai.fr/2-cursus/cursus-ingenieur/
+type: ingenieur
+modalite: presentiel
+villes: [Bruz]
+duree: 3 ans, avec un stage obligatoire à la fin de chaque année
+# duree_semaines dérivée du champ duree (3 an(s) × 52), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 156
+prix_eur: 2650
+niveau_entree: Bac +2 minimum, par concours après CPGE ou admission sur titres (BUT Science des données ou Informatique, L3 ou M1 en MIASHS, statistiques, mathématiques ou économie)
+diplome: Ingénieur diplômé de l'École nationale de la statistique et de l'analyse de l'information, titre RNCP de niveau 7
+metiers: [data-scientist, data-engineer, data-analyst]
+resume: >-
+  Formation d'ingénieur en trois ans sur le campus de Ker Lann, près de Rennes, centrée sur la
+  statistique, l'informatique et l'économie. La troisième année propose huit filières, toutes
+  orientées data science : génie statistique, ingénierie des données, apprentissage automatique
+  avancé, santé et biostatistique, marketing, gestion des risques, économie ou finance.
+partenaire: false
+ajoute_le: 2026-11-06

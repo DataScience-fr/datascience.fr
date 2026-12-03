@@ -1,0 +1,20 @@
+# source: https://learn.microsoft.com/fr-fr/credentials/certifications/power-bi-data-analyst-associate/
+# a_verifier: prix de l'examen non affiché sur la page (« Prix basé sur le pays ou la région où l'examen
+#   est surveillé ») ; passage via Pearson VUE, en centre de test ou en ligne surveillé.
+nom: "Microsoft Certified: Power BI Data Analyst Associate (examen PL-300)"
+organisme: Microsoft
+url: https://learn.microsoft.com/fr-fr/credentials/certifications/power-bi-data-analyst-associate/
+type: certification
+# Examen surveillé via Pearson VUE, en centre ou à distance.
+modalite: hybride
+duree: Examen de 100 minutes ; renouvellement tous les 12 mois par une évaluation gratuite en ligne
+niveau_entree: Intermédiaire ; maîtrise de Power Query et de DAX attendue
+diplome: "Microsoft Certified: Power BI Data Analyst Associate"
+metiers: [data-analyst]
+resume: >-
+  Certification Microsoft obtenue en réussissant l'examen PL-300, qui évalue la préparation, la
+  modélisation, la visualisation et l'analyse des données ainsi que la gestion et la sécurisation
+  de Power BI. L'examen est proposé en français, entre autres langues. La certification se renouvelle
+  chaque année par une évaluation gratuite sur Microsoft Learn.
+partenaire: false
+ajoute_le: 2026-11-06

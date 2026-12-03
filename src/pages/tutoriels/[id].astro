@@ -1,0 +1,40 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { formatDate } from '../../lib/site';
+import { article, filAriane } from '../../lib/jsonld';
+
+export async function getStaticPaths() {
+  const tutoriels = await getCollection('tutoriels', ({ data }) => !data.draft);
+  return tutoriels.map((t) => ({ params: { id: t.id }, props: { entry: t } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const datasets = (await Promise.all(entry.data.datasets.map((id) => getEntry('datasets', id)))).filter(Boolean);
+const niveau = { debutant: 'Débutant', intermediaire: 'Intermédiaire', avance: 'Avancé' }[entry.data.niveau];
+const repo = 'https://github.com/DataScience-fr/datascience.fr/blob/main/';
+const path = `/tutoriels/${entry.id}`;
+const jsonLd = [
+  article({ path, type: 'TechArticle', proficiencyLevel: niveau, ...entry.data }),
+  filAriane([{ nom: 'Tutoriels', path: '/tutoriels' }, { nom: entry.data.title, path }]),
+];
+---
+<Base title={entry.data.title} description={entry.data.description} type="article" feed="/tutoriels/feed.xml" feedTitle="Tutoriels" jsonLd={jsonLd} og={`tutoriels/${entry.id}`}>
+  <article class="prose">
+    <h1>{entry.data.title}</h1>
+    <p class="article-meta">
+      Publié le <time datetime={entry.data.pubDate.toISOString()}>{formatDate(entry.data.pubDate)}</time>
+      · Niveau {niveau} · {entry.data.langage}
+      {entry.data.tags.map((t) => <span class="tag">{t}</span>)}
+    </p>
+    {(datasets.length > 0 || entry.data.notebook) && (
+      <aside class="card">
+        {datasets.length > 0 && (
+          <p><strong>Données utilisées :</strong> {datasets.map((d, i) => <>{i > 0 && ', '}<a href={`/datasets/${d!.id}`}>{d!.data.title}</a></>)}</p>
+        )}
+        {entry.data.notebook && <p><strong>Notebook source :</strong> <a href={repo + entry.data.notebook}>{entry.data.notebook}</a></p>}
+      </aside>
+    )}
+    <Content />
+  </article>
+</Base>

@@ -1,0 +1,22 @@
+{
+  "id": "lyon-prix-m2",
+  "titre": "Appartements à Lyon : le prix médian au m² recule dans les neuf arrondissements",
+  "chiffre": "-5 % à -11 %",
+  "chiffre_legende": "entre 2023 et 2025 selon l’arrondissement",
+  "source": "DVF géolocalisé (DGFiP, Etalab), ventes d’appartements, médiane par arrondissement et par année, au moins 30 ventes",
+  "lien": "/tutoriels/premiers-pas-dvf",
+  "lien_texte": "Refaire le calcul pour votre commune",
+  "unite": "€ / m²",
+  "annees": [2023, 2024, 2025],
+  "series": [
+    { "nom": "Lyon 6e", "valeurs": [5713, 5204, 5440], "couleur": "#0ea5c4" },
+    { "nom": "Lyon 1er", "valeurs": [5346, 4913, 4764], "couleur": "#d97706" },
+    { "nom": "Lyon 9e", "valeurs": [4088, 3651, 3728], "couleur": "#db2777" },
+    { "nom": "Lyon 2e", "valeurs": [5526, 5314, 4946] },
+    { "nom": "Lyon 3e", "valeurs": [4846, 4503, 4488] },
+    { "nom": "Lyon 4e", "valeurs": [5270, 4804, 4787] },
+    { "nom": "Lyon 5e", "valeurs": [4000, 3790, 3688] },
+    { "nom": "Lyon 7e", "valeurs": [4797, 4438, 4507] },
+    { "nom": "Lyon 8e", "valeurs": [4263, 4023, 3965] }
+  ]
+}

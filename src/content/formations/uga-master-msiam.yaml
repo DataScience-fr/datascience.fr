@@ -1,0 +1,22 @@
+# source: https://msiam.imag.fr/
+# source: https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/subprogram-parcours-master-of-science-in-industrial-and-applied-mathematics-msiam_4/.pdf (fiche catalogue, non lisible automatiquement)
+# a_verifier: la mention « Mathématiques et applications » provient du catalogue UGA (extrait de recherche) et non de la page du programme ; prérequis d'admission non lus (rubrique « Application process ») ; droits d'inscription non affichés ; la mention est en deux ans alors que le site décrit le M2 en un an
+nom: Master of Science in Industrial and Applied Mathematics (MSIAM), parcours Data Science
+organisme: Université Grenoble Alpes
+url: https://msiam.imag.fr/
+type: master
+modalite: presentiel
+villes: [Grenoble]
+duree: 1 an (M2), 60 ECTS, soit un semestre de cours puis un projet de recherche de six mois
+# duree_semaines dérivée du champ duree (1 an(s) × 52), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 52
+diplome: Diplôme national de master, mention Mathématiques et applications
+metiers: [data-scientist, ml-engineer, autre]
+resume: >-
+  Deuxième année de master internationale en mathématiques appliquées, entièrement enseignée
+  en anglais, portée par l'UFR IM2AG et l'Ensimag sur le campus de Grenoble. Le semestre
+  d'automne propose deux parcours, dont « Data Science », et le semestre de printemps est
+  consacré à un projet de recherche en laboratoire ou en entreprise. Les débouchés visés sont
+  l'ingénierie mathématique et la R&D, notamment en analyse de données massives.
+partenaire: false
+ajoute_le: 2026-11-06

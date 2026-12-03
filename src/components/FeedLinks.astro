@@ -1,0 +1,12 @@
+---
+/** Liens RSS et abonnement e-mail d'une rubrique, sans script, comme le recommande Feednotice. */
+import { feednoticeLink } from '../lib/site';
+interface Props { feed: string; label?: string }
+const { feed, label = 'rubrique' } = Astro.props;
+const byEmail = feednoticeLink(feed);
+---
+<p class="feeds">
+  <a href={feed}>Flux Atom ({label})</a>
+  {byEmail && <span>·</span>}
+  {byEmail && <a href={byEmail} rel="nofollow" data-umami-event="feednotice-subscribe" data-umami-event-feed={feed}>Recevoir par e-mail</a>}
+</p>

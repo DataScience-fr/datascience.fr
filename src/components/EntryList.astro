@@ -1,0 +1,23 @@
+---
+/** Liste d'entrées (articles, tutoriels, datasets) avec date et extrait. */
+import { formatDate } from '../lib/site';
+interface Item { href: string; title: string; description: string; date?: Date; tags?: readonly string[] }
+interface Props { items: Item[]; empty?: string }
+const { items, empty = 'Rien à afficher pour l’instant.' } = Astro.props;
+---
+{items.length === 0 ? (
+  <p class="muted">{empty}</p>
+) : (
+  <ul class="list">
+    {items.map((it) => (
+      <li>
+        <h3><a href={it.href}>{it.title}</a></h3>
+        <p>{it.description}</p>
+        <p class="small muted">
+          {it.date && <time datetime={it.date.toISOString()}>{formatDate(it.date)}</time>}
+          {it.tags?.map((t) => <span class="tag">{t}</span>)}
+        </p>
+      </li>
+    ))}
+  </ul>
+)}

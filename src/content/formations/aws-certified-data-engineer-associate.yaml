@@ -1,0 +1,20 @@
+# source: https://aws.amazon.com/certification/certified-data-engineer-associate/
+# a_verifier: prix affiché en dollars (150 USD), pas de prix en euros ; examen non disponible en français
+#   (anglais, japonais, coréen, chinois simplifié).
+nom: AWS Certified Data Engineer - Associate (DEA-C01)
+organisme: Amazon Web Services
+url: https://aws.amazon.com/certification/certified-data-engineer-associate/
+type: certification
+# Examen surveillé en centre Pearson VUE ou en ligne.
+modalite: hybride
+duree: Examen de 130 minutes (65 questions) ; certification valable 3 ans
+niveau_entree: 2 à 3 ans d'expérience en ingénierie de données recommandés, dont 1 à 2 ans de pratique des services AWS
+diplome: AWS Certified Data Engineer - Associate
+metiers: [data-engineer]
+resume: >-
+  Certification d'AWS de niveau Associate validant l'ingestion et la transformation de données,
+  l'orchestration de pipelines, la modélisation, la gestion du cycle de vie et la qualité des données
+  sur AWS. L'examen comporte 65 questions à choix multiples ou à réponses multiples et n'est pas
+  proposé en français. Frais affichés en dollars.
+partenaire: false
+ajoute_le: 2026-11-06

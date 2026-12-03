@@ -1,0 +1,292 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { filAriane } from '../../lib/jsonld';
+import { SITE, absolute } from '../../lib/site';
+import { TYPES, MODALITES, METIERS } from '../../lib/formations';
+import {
+  metiers, territoires, periodes, derniere, valeur, anPrecedent, libellePeriode, courtPeriode,
+  nf, evolution, libelleTerritoire, BASE_MINIMALE, tension, anneeTension, anneesTension,
+  FACTEURS, NIVEAUX, COULEURS_NIVEAU, slugMetier, COMPARATEUR,
+} from '../../lib/observatoire';
+import { REGIONS_SVG, VIEWBOX } from '../../data/geo/regions-metropole';
+
+export function getStaticPaths() {
+  return metiers.map((m) => ({ params: { metier: slugMetier(m) }, props: { code: m.code } }));
+}
+
+const { code } = Astro.props;
+const m = metiers.find((x) => x.code === code)!;
+const path = `/observatoire/${slugMetier(m)}`;
+const FR = 'NAT:FR';
+const pOff = derniere('offres');
+const pDem = derniere('demandeurs');
+const pEmb = derniere('embauches');
+
+const o12 = valeur(code, FR, 'offres', 'TOFF-CUMUL12MOIS', pOff) ?? null;
+const o12Avant = valeur(code, FR, 'offres', 'TOFF-CUMUL12MOIS', anPrecedent(pOff)) ?? null;
+const dem = valeur(code, FR, 'demandeurs', 'ABC', pDem) ?? null;
+const emb = valeur(code, FR, 'embauches', 'TOUT-TOUTE', pEmb) ?? null;
+const ratio = o12 && dem ? o12 / dem : null;
+const tNat = tension(code, FR);
+
+// Courbe : offres du trimestre et demandeurs inscrits en fin de trimestre.
+const ps = periodes('offres');
+const serieO = ps.map((p) => valeur(code, FR, 'offres', 'TOFF', p));
+const serieD = ps.map((p) => valeur(code, FR, 'demandeurs', 'ABC', p));
+const W = 720, H = 300, pad = { l: 56, r: 104, t: 16, b: 34 };
+const brutMax = Math.max(...serieO.map((v) => v ?? 0), ...serieD.map((v) => v ?? 0), 1);
+const pas = brutMax > 8000 ? 2000 : brutMax > 4000 ? 1000 : brutMax > 1600 ? 500 : brutMax > 800 ? 200 : 100;
+const vmax = Math.ceil(brutMax / pas) * pas;
+const x = (i: number) => pad.l + (i / (ps.length - 1)) * (W - pad.l - pad.r);
+const y = (v: number) => pad.t + (1 - v / vmax) * (H - pad.t - pad.b);
+function trace(serie: (number | undefined)[]) {
+  let d = '', ouvert = false;
+  serie.forEach((v, i) => {
+    if (v === undefined) { ouvert = false; return; }
+    d += `${ouvert ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)} `;
+    ouvert = true;
+  });
+  return d.trim();
+}
+const ticksY = Array.from({ length: vmax / pas + 1 }, (_, i) => i * pas);
+const SERIES = [
+  { nom: 'Offres du trimestre', couleur: '#0ea5c4', serie: serieO },
+  { nom: 'Demandeurs inscrits', couleur: '#d97706', serie: serieD },
+];
+const derniers = SERIES.map((s) => {
+  const i = s.serie.findLastIndex((v) => v !== undefined);
+  return { ...s, i, v: i >= 0 ? s.serie[i]! : undefined };
+});
+// Étiquettes directes en bout de courbe, écartées si elles se chevauchent.
+const yEtiq = derniers.map((d) => (d.v === undefined ? 0 : y(d.v)));
+if (Math.abs(yEtiq[0] - yEtiq[1]) < 16) {
+  const milieu = (yEtiq[0] + yEtiq[1]) / 2, haut = yEtiq[0] <= yEtiq[1] ? 0 : 1;
+  yEtiq[haut] = milieu - 8; yEtiq[1 - haut] = milieu + 8;
+}
+
+// Régions : offres sur douze mois et niveau de tension.
+const regions = territoires.filter((t) => t.type === 'REG').map((t) => ({
+  code: t.code,
+  nom: libelleTerritoire(t),
+  o: valeur(code, `REG:${t.code}`, 'offres', 'TOFF-CUMUL12MOIS', pOff) ?? null,
+  niveau: tension(code, `REG:${t.code}`),
+})).sort((a, b) => (b.o ?? -1) - (a.o ?? -1));
+const maxRegion = Math.max(...regions.map((r) => r.o ?? 0), 1);
+const regionsCarte = regions.filter((r) => REGIONS_SVG[r.code]);
+const outreMer = regions.filter((r) => !REGIONS_SVG[r.code]);
+
+// Facteurs de tension, France, dernière année.
+const facteurs = FACTEURS.map(([f, libelle]) => ({ f, libelle, niveau: tension(code, FR, f) }));
+const historique = anneesTension.map((a) => ({ a, niveau: tension(code, FR, undefined, a) })).filter((h) => h.niveau !== undefined);
+// Métiers suivis qui partagent exactement le même profil de tension (calcul sur un regroupement plus large).
+const profil = (c: string) => FACTEURS.map(([f]) => tension(c, FR, f)).concat(tension(c, FR)).join(',');
+const memeProfil = metiers.filter((x) => x.code !== code && profil(x.code) === profil(code));
+
+// Formations du comparateur.
+const cibles = COMPARATEUR[code] ?? [];
+const formations = (await getCollection('formations'))
+  .filter((f) => f.data.metiers.some((x) => cibles.includes(x)))
+  .sort((a, b) => a.data.nom.localeCompare(b.data.nom, 'fr'));
+
+const autres = metiers.filter((x) => x.code !== code);
+const description = `${m.libelle} (ROME ${code}) : ${nf(o12)} offres d’emploi sur douze mois, ${nf(dem)} demandeurs inscrits, tension ${tNat ? NIVEAUX[tNat] : 'non publiée'}. Courbe, régions et formations, d’après France Travail.`;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org', '@type': 'Dataset',
+    name: `${m.libelle} : offres, demandeurs et tension du marché du travail`,
+    description, url: absolute(path), inLanguage: 'fr',
+    license: 'https://www.etalab.gouv.fr/licence-ouverte-open-licence/',
+    creator: { '@type': 'Organization', name: SITE.name },
+    isBasedOn: 'https://www.data.gouv.fr/dataservices/api-marche-du-travail',
+    temporalCoverage: `${ps[0]}/${pOff}`,
+    distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: absolute('/observatoire/marche-travail.csv') }],
+  },
+  filAriane([{ nom: 'Observatoire', path: '/observatoire' }, { nom: m.libelle, path }]),
+];
+---
+<Base title={`${m.libelle} : le marché du travail en chiffres`} description={description} jsonLd={jsonLd} og="observatoire">
+  <section class="hero obs-hero">
+    <p class="eyebrow"><a href="/observatoire">Observatoire</a> · ROME <span class="mono">{code}</span> · {m.famille_libelle}</p>
+    <h1>{m.libelle}</h1>
+    <p class="lead muted">
+      Offres d’emploi, demandeurs d’emploi et tension du recrutement pour le métier de {m.libelle.toLowerCase()},
+      en France et par région, d’après l’API Marché du travail de France Travail.
+    </p>
+  </section>
+
+  <section class="chiffres" aria-label="Chiffres clés">
+    <div class="chiffre">
+      <p class="grand-chiffre">{nf(o12)}</p>
+      <p>offres d’emploi sur douze mois</p>
+      <p class="small muted">{evolution(o12, o12Avant)} sur un an · à fin {libellePeriode(pOff).replace('trimestre', 'trim.')}</p>
+    </div>
+    <div class="chiffre">
+      <p class="grand-chiffre">{nf(dem)}</p>
+      <p>demandeurs d’emploi inscrits</p>
+      <p class="small muted">catégories A, B, C · {ratio === null ? '' : `${ratio.toLocaleString('fr-FR', { maximumFractionDigits: 1 })} offre${ratio >= 2 ? 's' : ''} par demandeur`}</p>
+    </div>
+    <div class="chiffre">
+      <p class="grand-chiffre">{tNat ? `${tNat}/5` : 'n.d.'}</p>
+      <p>tension du recrutement{tNat ? ` : ${NIVEAUX[tNat]}` : ''}</p>
+      <p class="small muted">indicateur France Travail · année {anneeTension}</p>
+    </div>
+  </section>
+
+  <section class="obs-section">
+    <h2>Offres et demandeurs, trimestre par trimestre</h2>
+    <p class="muted prose">
+      Offres déposées au cours du trimestre et demandeurs d’emploi inscrits en fin de trimestre sur ce
+      métier, en France. Les deux courbes ne mesurent pas la même chose, un flux et un stock : c’est
+      leur écart et leur évolution qui renseignent.{emb !== null && ` ${nf(emb)} embauches ont été enregistrées au ${libellePeriode(pEmb)}.`}
+    </p>
+    <figure class="visuel">
+      <svg class="graphe" viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="m-titre m-desc">
+        <title id="m-titre">{m.libelle} : offres d’emploi et demandeurs inscrits par trimestre, France</title>
+        <desc id="m-desc">Offres : {nf(serieO.find((v) => v !== undefined))} au {libellePeriode(ps[0])}, {nf(derniers[0].v)} au {libellePeriode(ps[derniers[0].i] ?? pOff)}. Demandeurs inscrits : {nf(derniers[1].v)} au {libellePeriode(ps[derniers[1].i] ?? pDem)}. Les données sont dans le tableau sous le graphique.</desc>
+        {ticksY.map((t) => (
+          <g>
+            <line x1={pad.l} x2={W - pad.r} y1={y(t)} y2={y(t)} class={t === 0 ? 'axe-zero' : 'grille'} />
+            <text x={pad.l - 8} y={y(t) + 4} class="axe" text-anchor="end">{nf(t)}</text>
+          </g>
+        ))}
+        {ps.map((p, i) => (p.endsWith('T1') ? <text x={x(i)} y={H - 10} class="axe" text-anchor="middle">{p.slice(0, 4)}</text> : null))}
+        {SERIES.map((s, k) => (
+          <g>
+            <path d={trace(s.serie)} class="ligne trace" pathLength="1" style={`stroke: ${s.couleur}; --delay: ${0.2 + k * 0.3}s`} />
+            {s.serie.map((v, i) => v === undefined ? null : (
+              <circle cx={x(i)} cy={y(v)} r="3.5" class="point" style={`fill: ${s.couleur}; --delay: ${0.2 + k * 0.3}s`}><title>{libellePeriode(ps[i])} : {nf(v)} ({s.nom.toLowerCase()})</title></circle>
+            ))}
+          </g>
+        ))}
+        {derniers.map((d, k) => d.v === undefined ? null : (
+          <text x={x(d.i) + 10} y={yEtiq[k] + 4} class="etiquette">{k === 0 ? 'Offres' : 'Demandeurs'}</text>
+        ))}
+      </svg>
+      <ul class="legende" aria-hidden="true">
+        {SERIES.map((s) => <li><span class="pastille" style={`background: ${s.couleur}`}></span>{s.nom}</li>)}
+      </ul>
+      <details class="donnees">
+        <summary>Voir les données</summary>
+        <table>
+          <thead><tr><th>Trimestre</th><th>Offres</th><th>Demandeurs inscrits</th></tr></thead>
+          <tbody>{ps.map((p, i) => <tr><td>{courtPeriode(p)}</td><td>{nf(serieO[i])}</td><td>{nf(serieD[i])}</td></tr>)}</tbody>
+        </table>
+      </details>
+    </figure>
+  </section>
+
+  <section class="obs-section">
+    <h2>Par région</h2>
+    <p class="muted prose">
+      La carte donne le niveau de tension du recrutement dans chaque région en {anneeTension} ; les barres,
+      le nombre d’offres sur douze mois à fin {libellePeriode(pOff)}. « n.d. » : non diffusé, souvent
+      pour cause de petits effectifs.
+    </p>
+    <div class="obs-regions">
+      <figure class="visuel carte">
+        <svg viewBox={`0 0 ${VIEWBOX.w} ${VIEWBOX.h}`} role="img" aria-labelledby="c-titre c-desc">
+          <title id="c-titre">Tension du recrutement par région, {m.libelle}, {anneeTension}</title>
+          <defs>
+            <pattern id="hachures" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <rect width="6" height="6" fill="var(--sans-donnee)" />
+              <line x1="0" y1="0" x2="0" y2="6" stroke="var(--bg-2)" stroke-width="3" />
+            </pattern>
+          </defs>
+          <desc id="c-desc">{regionsCarte.filter((r) => r.niveau).map((r) => `${r.nom} : ${NIVEAUX[r.niveau!]}`).join(' ; ')}. Le détail est dans la liste à côté de la carte.</desc>
+          {regionsCarte.map((r) => (
+            <path d={REGIONS_SVG[r.code]} class="region" style={`fill: ${r.niveau ? COULEURS_NIVEAU[r.niveau] : 'url(#hachures)'}`}>
+              <title>{r.nom} : tension {r.niveau ? `${NIVEAUX[r.niveau]} (${r.niveau}/5)` : 'non publiée'}, {nf(r.o)} offres sur douze mois</title>
+            </path>
+          ))}
+        </svg>
+        <ul class="legende legende-niveaux">
+          {[1, 2, 3, 4, 5].map((n) => <li><span class="pastille" style={`background: ${COULEURS_NIVEAU[n]}`}></span>{n} · {NIVEAUX[n]}</li>)}
+          <li><span class="pastille sans-donnee"></span>non publié</li>
+        </ul>
+      </figure>
+      <ul class="barres-region barres-tension">
+        {regions.map((r) => (
+          <li>
+            <span class="nom">{r.nom}{!REGIONS_SVG[r.code] && <span class="small muted"> (outre-mer)</span>}</span>
+            <span class="barre" style={`--w: ${r.o ? (r.o / maxRegion) * 100 : 0}%`}></span>
+            <span class="valeur">{nf(r.o)}</span>
+            <span class="niveau" title={r.niveau ? `Tension ${NIVEAUX[r.niveau]}` : 'Tension non publiée'}>
+              {r.niveau ? <><span class="pastille" style={`background: ${COULEURS_NIVEAU[r.niveau]}`}></span>{r.niveau}/5</> : '–'}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+    {outreMer.length > 0 && <p class="small muted">Les régions d’outre-mer figurent dans la liste, pas sur la carte.</p>}
+  </section>
+
+  <section class="obs-section">
+    <h2>D’où vient la tension</h2>
+    <p class="muted prose">
+      France Travail et la Dares décomposent la tension d’un métier en sept facteurs. Chacun est noté
+      de 1 à 5 selon sa contribution aux difficultés de recrutement : 5 signale un facteur qui pèse
+      fortement, 1 un facteur qui joue peu, voire facilite les recrutements. France, année {anneeTension}.
+    </p>
+    <ul class="facteurs">
+      {facteurs.map((f) => (
+        <li>
+          <span class="nom">{f.libelle}</span>
+          <span class="jauge" role="img" aria-label={f.niveau ? `${f.niveau} sur 5, ${NIVEAUX[f.niveau]}` : 'non publié'}>
+            {[1, 2, 3, 4, 5].map((n) => <span class={f.niveau && n <= f.niveau ? 'plein' : ''}></span>)}
+          </span>
+          <span class="valeur">{f.niveau ? NIVEAUX[f.niveau] : 'n.d.'}</span>
+        </li>
+      ))}
+    </ul>
+    {historique.length > 1 && (
+      <div class="table-wrap">
+        <table class="historique">
+          <caption class="small muted">Indicateur principal de tension, France</caption>
+          <thead><tr>{historique.map((h) => <th scope="col">{h.a}</th>)}</tr></thead>
+          <tbody><tr>{historique.map((h) => <td>{h.niveau}/5</td>)}</tr></tbody>
+        </table>
+      </div>
+    )}
+    {memeProfil.length > 0 && (
+      <p class="small muted prose">
+        Même profil de tension, au point près, que {memeProfil.map((x, i) => <>{i > 0 && (i === memeProfil.length - 1 ? ' et ' : ', ')}<a href={`/observatoire/${slugMetier(x)}`}>{x.libelle.toLowerCase()}</a></>)} :
+        l’indicateur semble calculé sur un regroupement de métiers plus large que le code ROME.
+      </p>
+    )}
+  </section>
+
+  <section class="obs-section">
+    <h2>Se former à ce métier</h2>
+    {formations.length > 0 ? (
+      <>
+        <p class="muted prose">
+          Formations du <a href={`/formations?metier=${cibles[0]}`}>comparateur</a> qui préparent au métier
+          de {cibles.map((c) => METIERS[c]).join(' ou ')}. Prix, durée et financement sur chaque fiche.
+        </p>
+        <ul class="liste-formations">
+          {formations.map((f) => (
+            <li>
+              <a href={`/formations/${f.id}`}>{f.data.nom}</a>
+              <span class="small muted"> · {f.data.organisme} · {TYPES[f.data.type]} · {MODALITES[f.data.modalite]}</span>
+            </li>
+          ))}
+        </ul>
+      </>
+    ) : (
+      <p class="muted prose">
+        Aucune formation du <a href="/formations">comparateur</a> ne vise directement ce métier pour l’instant.
+      </p>
+    )}
+  </section>
+
+  <section class="obs-section prose">
+    <h2>Les autres métiers suivis</h2>
+    <p>{autres.map((x, i) => <>{i > 0 && ' · '}<a href={`/observatoire/${slugMetier(x)}`}>{x.libelle}</a></>)}</p>
+    <p class="small muted">
+      Sources : France Travail, API Marché du travail, indicateurs OFF_1, DE_1, EMB_1 (trimestriels) et
+      PERSP_2 (tension, annuel). « n.s. » : évolution calculée sur moins de {BASE_MINIMALE} offres, non
+      significative. <a href="/observatoire#methode">Méthode et limites</a>.
+    </p>
+  </section>
+</Base>

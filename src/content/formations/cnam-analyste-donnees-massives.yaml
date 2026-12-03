@@ -1,0 +1,24 @@
+# source: https://www.cnam.fr/cnam/formation/CS5900A/0
+# a_verifier: tarif (non affiché, dépend du centre et des UE) ; éligibilité CPF non mentionnée ;
+#   modalité par centre (Paris : formation ouverte et à distance ; Liban : présentiel soir ou samedi ;
+#   Bretagne listée sans détail) ; villes françaises précises non confirmées.
+nom: Certificat de spécialisation Analyste de données massives
+organisme: Cnam (Conservatoire national des arts et métiers)
+url: https://www.cnam.fr/cnam/formation/CS5900A/0
+type: formation-continue
+# Les UE parisiennes sont en « formation ouverte et à distance » ; d'autres centres proposent du présentiel.
+modalite: distanciel
+duree: 1 à 2 ans conseillés, à la carte (27 ECTS)
+# duree_semaines dérivée du champ duree (première modalité citée), pour le tri du comparateur.
+duree_semaines: 52
+niveau_entree: Niveau ingénieur ou master en informatique, mathématiques ou statistique ; bases en bases de données, programmation et statistique
+diplome: Certificat de spécialisation du Cnam (code CS5900A)
+metiers: [data-scientist, data-analyst]
+resume: >-
+  Certificat de spécialisation du Cnam composé de trois unités d'enseignement (entreposage et fouille
+  de données, bases de données documentaires et distribuées, ingénierie de la fouille et de la
+  visualisation de données massives) et d'un projet. L'inscription se fait UE par UE, sans inscription
+  spécifique au certificat ; la validation exige une note d'au moins 10 à chaque UE et au projet.
+  Formation en français, destinée à des professionnels en activité.
+partenaire: false
+ajoute_le: 2026-11-06

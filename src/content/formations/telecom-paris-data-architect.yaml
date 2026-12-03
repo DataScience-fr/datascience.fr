@@ -1,0 +1,28 @@
+# source: https://executive-education.telecom-paris.fr/fr/data-architect
+# a_verifier: Télécom Paris Executive Education ne propose plus de certificat intitulé « Data Scientist »
+#   (la certification RS6017 « Data Science : analyse et gestion de grandes masses de données » est
+#   inactive depuis le 01/06/2025 sur France compétences) ; l'URL historique « certification-data-scientist »
+#   affiche désormais cette formation « Data Architect ». Prix 12 500 € sans mention HT/TTC.
+#   Modalité : lieu Paris, avec une icône « réalisable à distance » non détaillée dans le texte.
+#   Prochaine session affichée : du 06/09/2027 au 12/05/2028 à Paris (à confirmer).
+nom: Data Architect - MLOps, GenAI, Data Science (formation certifiante)
+organisme: Télécom Paris Executive Education
+url: https://executive-education.telecom-paris.fr/fr/data-architect
+type: formation-continue
+modalite: hybride
+villes: [Paris]
+duree: 26 jours
+# Prix affiché « 12 500 € », HT ou TTC non précisé.
+prix_eur: 12500
+cpf: true
+niveau_entree: Ingénieur ou chef de projet ; connaissances de base en mathématiques appliquées et bonne expérience de la conception technique d'applications ou de SGBD
+diplome: Certification « Data Architect - MLOps, GenAI, Data Science » délivrée par Télécom Paris (RNCP40235, blocs 2, 3 et 5b)
+metiers: [data-architect, data-engineer, ml-engineer, data-scientist]
+resume: >-
+  Formation certifiante de 26 jours de Télécom Paris Executive Education couvrant l'analyse exploratoire
+  des données, l'architecture d'applications d'IA, les systèmes de traitement de données massives,
+  l'apprentissage machine, le traitement du langage naturel, la génération augmentée (RAG, fine-tuning)
+  et le stockage de données massives. Elle vise les postes d'architecte data, d'ingénieur MLOps ou de
+  responsable de projet data. Formation en français, à Paris.
+partenaire: false
+ajoute_le: 2026-11-06

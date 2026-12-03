@@ -1,0 +1,16 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import EntryList from '../../components/EntryList.astro';
+import FeedLinks from '../../components/FeedLinks.astro';
+
+const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime(),
+);
+---
+<Base title="Articles" description="Comprendre les métiers de la data, les méthodes et l’écosystème français." feed="/articles/feed.xml" og="articles">
+  <h1>Articles</h1>
+  <p class="lead muted">Comprendre les métiers, les méthodes et l’écosystème de la data science en France.</p>
+  <FeedLinks feed="/articles/feed.xml" label="articles" />
+  <EntryList items={articles.map((a) => ({ href: `/articles/${a.id}`, title: a.data.title, description: a.data.description, date: a.data.pubDate, tags: a.data.tags }))} />
+</Base>

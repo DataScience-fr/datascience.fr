@@ -1,0 +1,24 @@
+# source: https://www.ensae.fr/formation/cycle-ingenieur
+# source: https://www.ensae.fr/en/student-life/being-student-ensae-paris/tuition-fees
+# source: https://www.ensae.fr/en/formation/admission-and-registration/admission-ingenieur-ensae-program
+# a_verifier: type « master » choisi faute de valeur « ingénieur » dans le schéma ; grade de master et habilitation CTI non écrits en toutes lettres sur la page (logo CTI seulement) ; ville non indiquée sur la page de la formation
+# prix_eur : droits annuels 2026-2027 pour les étudiants entrant en 2026-2027 (2 650 € pour les entrants antérieurs, 4 900 € hors Europe), exonération pour les boursiers
+nom: Cycle ingénieur ENSAE Paris
+organisme: ENSAE Paris
+url: https://www.ensae.fr/formation/cycle-ingenieur
+type: ingenieur
+modalite: presentiel
+duree: 3 ans
+# duree_semaines dérivée du champ duree (3 an(s) × 52), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 156
+prix_eur: 3500
+niveau_entree: Concours après CPGE (MP, MPI, PC, PSI, B/L, ECG) ou admission sur titres après une L3 ou un M1 en mathématiques, MIASHS, économie ou économétrie
+diplome: Diplôme d'ingénieur de l'ENSAE Paris
+metiers: [data-scientist, data-analyst, autre]
+resume: >-
+  Cursus d'ingénieur en trois ans combinant mathématiques appliquées, économie, informatique,
+  statistique, économétrie et machine learning. En dernière année, l'élève choisit une voie
+  de spécialisation, dont « Data Science, Statistique et Apprentissage », « Data Science and
+  Business Decision » ou « Social Data Science ».
+partenaire: false
+ajoute_le: 2026-11-06

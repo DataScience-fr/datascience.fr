@@ -1,0 +1,150 @@
+{
+  "genere_le": "2026-11-30T17:03:40.459Z",
+  "datagouv_datascience": {
+    "source": "https://www.data.gouv.fr/api/2/datasets/search/",
+    "requete": "data science",
+    "total": 126,
+    "derniers": [
+      {
+        "id": "5da92b1b06e3e7517d29a306",
+        "titre": "Baromètre de la science ouverte (général)",
+        "organisation": "Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace",
+        "page": "https://www.data.gouv.fr/datasets/barometre-de-la-science-ouverte-general",
+        "cree_le": "2019-10-20T00:00:00+00:00"
+      },
+      {
+        "id": "659d7e6e5fa4e988f8e756ff",
+        "titre": "Baromètre santé de la science ouverte",
+        "organisation": "Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace",
+        "page": "https://www.data.gouv.fr/datasets/barometre-sante-de-la-science-ouverte",
+        "cree_le": "2022-01-28T00:00:00+00:00"
+      },
+      {
+        "id": "6791b0bf223b233989ee40a5",
+        "titre": "Les politiques de science ouverte des établissements de l'ESR",
+        "organisation": "Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace",
+        "page": "https://www.data.gouv.fr/datasets/les-politiques-de-science-ouverte-des-etablissements-de-lesr-1",
+        "cree_le": "2024-09-05T00:00:00+00:00"
+      },
+      {
+        "id": "5fb7314d85670d94e889c211",
+        "titre": "Enquête sur les ressources électroniques des établissements de l'enseignement supérieur et de la recherche",
+        "organisation": "Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace",
+        "page": "https://www.data.gouv.fr/datasets/enquete-sur-les-ressources-electroniques-des-etablissements-de-lenseignement-superieur-et-de-la-recherche",
+        "cree_le": "2020-11-19T00:00:00+00:00"
+      },
+      {
+        "id": "5ee84404e2c4e6cb6b179ef2",
+        "titre": "Projets de thèses financés en partenariat avec des entreprises franciliennes",
+        "organisation": "Région Île-de-France",
+        "page": "https://www.data.gouv.fr/datasets/projets-de-theses-finances-en-partenariat-avec-des-entreprises-franciliennes",
+        "cree_le": "2020-02-12T00:00:00+00:00"
+      },
+      {
+        "id": "6a17afdcc07c66d7f687daa8",
+        "titre": "Parcoursup 2025 : propositions d'admission dans l'enseignement supérieur des élèves de terminale diplômés du baccalauréat général selon leurs enseignements de spécialité",
+        "organisation": "Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace",
+        "page": "https://www.data.gouv.fr/datasets/parcoursup-2025-propositions-dadmission-dans-lenseignement-superieur-des-eleves-de-terminale-diplomes-du-baccalaureat-general-selon-leurs-enseignements-de-specialite",
+        "cree_le": "2026-05-27T00:00:00+00:00"
+      },
+      {
+        "id": "683eeabd6a55a89a05ad5df9",
+        "titre": "Catalogue des collections biologiques des CRB",
+        "organisation": "Ministère des Solidarités et de la Santé",
+        "page": "https://www.data.gouv.fr/datasets/catalogue-des-collections-biologiques-des-crb",
+        "cree_le": "2025-06-03T12:29:49.011000+00:00"
+      },
+      {
+        "id": "66d25d4f678b878c3d227717",
+        "titre": "Programme de la fête de la Science 2024 en Occitanie",
+        "organisation": "Région Occitanie / Pyrénées Méditerranée",
+        "page": "https://www.data.gouv.fr/datasets/programme-de-la-fete-de-la-science-2024-en-occitanie",
+        "cree_le": "2024-06-11T16:13:42+00:00"
+      },
+      {
+        "id": "61e60496d1e575085cfbb3ab",
+        "titre": "Data from the \"Montpellier University Pollen Atlas (MUPA)\" long term monitoring",
+        "organisation": "Observatoire de Recherche Montpelliérain de l'Environnement",
+        "page": "https://www.data.gouv.fr/datasets/data-from-the-montpellier-university-pollen-atlas-mupa-long-term-monitoring",
+        "cree_le": "2022-01-18T01:06:46.202000+00:00"
+      },
+      {
+        "id": "66dada8e3b30732f47709440",
+        "titre": "Marseille - Actes d'état-civil 2010",
+        "organisation": "Ville de Marseille",
+        "page": "https://www.data.gouv.fr/datasets/marseille-actes-d-etat-civil-2010",
+        "cree_le": "2024-02-07T00:00:00+00:00"
+      },
+      {
+        "id": "66dada3f3b30732f477093cd",
+        "titre": "Marseille - Actes d'état-civil 2020",
+        "organisation": "Ville de Marseille",
+        "page": "https://www.data.gouv.fr/datasets/marseille-actes-d-etat-civil-2020",
+        "cree_le": "2024-02-12T00:00:00+00:00"
+      },
+      {
+        "id": "6ac36594d0a6680e6053025f",
+        "titre": "Développeurs open source sur GitHub par ville, technologie et rôle (France, Royaume-Uni, États-Unis)",
+        "organisation": "StarHunt",
+        "page": "https://www.data.gouv.fr/datasets/developpeurs-open-source-sur-github-par-ville-technologie-et-role-france-royaume-uni-etats-unis",
+        "cree_le": "2026-10-05T08:53:39.970000+00:00"
+      },
+      {
+        "id": "66dada0d3b30732f47709380",
+        "titre": "Marseille - Actes d'état-civil 2018",
+        "organisation": "Ville de Marseille",
+        "page": "https://www.data.gouv.fr/datasets/marseille-actes-d-etat-civil-2018",
+        "cree_le": "2024-01-28T00:00:00+00:00"
+      },
+      {
+        "id": "66dada0f3b30732f47709383",
+        "titre": "Marseille - Actes d'état-civil 2017",
+        "organisation": "Ville de Marseille",
+        "page": "https://www.data.gouv.fr/datasets/marseille-actes-d-etat-civil-2017",
+        "cree_le": "2024-01-28T00:00:00+00:00"
+      },
+      {
+        "id": "66dada353b30732f477093be",
+        "titre": "Marseille - Actes d'état-civil 2019",
+        "organisation": "Ville de Marseille",
+        "page": "https://www.data.gouv.fr/datasets/marseille-actes-d-etat-civil-2019",
+        "cree_le": "2024-02-12T00:00:00+00:00"
+      },
+      {
+        "id": "66dada1b3b30732f47709396",
+        "titre": "Marseille - Actes d'état-civil 2015",
+        "organisation": "Ville de Marseille",
+        "page": "https://www.data.gouv.fr/datasets/marseille-actes-d-etat-civil-2015",
+        "cree_le": "2024-01-27T00:00:00+00:00"
+      },
+      {
+        "id": "66dada603b30732f477093fd",
+        "titre": "Marseille - Actes d'état-civil 2014",
+        "organisation": "Ville de Marseille",
+        "page": "https://www.data.gouv.fr/datasets/marseille-actes-d-etat-civil-2014",
+        "cree_le": "2024-02-01T00:00:00+00:00"
+      },
+      {
+        "id": "66dada323b30732f477093b9",
+        "titre": "Marseille - Actes d'état-civil 2013",
+        "organisation": "Ville de Marseille",
+        "page": "https://www.data.gouv.fr/datasets/marseille-actes-d-etat-civil-2013",
+        "cree_le": "2024-01-25T00:00:00+00:00"
+      },
+      {
+        "id": "66dada7d3b30732f47709427",
+        "titre": "Marseille - Actes d'état-civil 2016",
+        "organisation": "Ville de Marseille",
+        "page": "https://www.data.gouv.fr/datasets/marseille-actes-d-etat-civil-2016",
+        "cree_le": "2024-01-27T00:00:00+00:00"
+      },
+      {
+        "id": "66dada333b30732f477093bb",
+        "titre": "Marseille - Actes d'état-civil 2011",
+        "organisation": "Ville de Marseille",
+        "page": "https://www.data.gouv.fr/datasets/marseille-actes-d-etat-civil-2011",
+        "cree_le": "2024-02-07T00:00:00+00:00"
+      }
+    ]
+  }
+}

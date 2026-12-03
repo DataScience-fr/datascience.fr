@@ -1,0 +1,39 @@
+name: Issues de relecture des brouillons
+
+# Une issue par contenu en brouillon (draft: true), assignée au relecteur ; fermée
+# automatiquement à la publication. Tourne à chaque modification du contenu sur main,
+# chaque lundi en filet de sécurité, et à la demande.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/content/**'
+      - 'scripts/brouillons-issues.mjs'
+      - '.github/workflows/brouillons.yml'
+  schedule:
+    - cron: '50 8 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: brouillons
+  cancel-in-progress: false
+
+jobs:
+  issues:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/brouillons-issues.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELECTEUR: ${{ vars.RELECTEUR || 'fafournier' }}

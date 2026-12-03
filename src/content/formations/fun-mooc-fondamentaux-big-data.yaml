@@ -1,0 +1,22 @@
+# source: https://www.fun-mooc.fr/fr/cours/fondamentaux-pour-le-big-data/
+# a_verifier: la page indique « ouvert à la demande » mais cite des sessions d'évaluation datées de 2018 ;
+#   vérifier que le contenu et le badge sont toujours actifs. Gratuité déduite de la FAQ de FUN
+#   (« Les MOOC disponibles sur FUN sont gratuits »), non répétée sur la page du cours.
+nom: Fondamentaux pour le Big Data
+organisme: Institut Mines-Télécom (sur FUN MOOC)
+url: https://www.fun-mooc.fr/fr/cours/fondamentaux-pour-le-big-data/
+type: mooc
+modalite: distanciel
+duree: 6 semaines, environ 4 heures par semaine (24 heures), ouvert à la demande
+duree_semaines: 6
+# Gratuit selon la FAQ de la plateforme FUN MOOC.
+prix_eur: 0
+niveau_entree: Bases en mathématiques et en algorithmique (niveau L2 validé)
+metiers: [data-scientist, data-engineer]
+resume: >-
+  MOOC en français de l'Institut Mines-Télécom qui remet à niveau les bases nécessaires avant une
+  formation en science des données ou en big data : Python, algèbre, limites des bases de données
+  relationnelles, probabilités, analyse, statistique et classifieur Perceptron. Chaque partie se
+  termine par un quiz et un quiz final suit un mini-projet.
+partenaire: false
+ajoute_le: 2026-11-06

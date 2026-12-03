@@ -1,0 +1,22 @@
+# source: https://www.coursera.org/fr-FR/professional-certificates/google-data-analytics
+# a_verifier: prix non affiché en euros (inclus dans Coursera Plus, annoncé 239 $ par an ; la FAQ cite
+#   49 $ par mois aux États-Unis et au Canada après 7 jours d'essai) ; la page indique « Ce certificat
+#   professionnel n'est pas disponible en Français (France) » : vérifier l'existence de sous-titres.
+nom: Google Data Analytics Professional Certificate
+organisme: Google (sur Coursera)
+url: https://www.coursera.org/fr-FR/professional-certificates/google-data-analytics
+type: mooc
+modalite: distanciel
+duree: Environ 6 mois à 10 heures par semaine (9 cours), à son rythme
+# duree_semaines dérivée du champ duree (6 mois × 52/12), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 26
+niveau_entree: Débutant, aucun diplôme ni expérience requis
+diplome: Certificat professionnel Google délivré via Coursera (recommandation ACE, jusqu'à 12 crédits universitaires selon l'établissement)
+metiers: [data-analyst]
+resume: >-
+  Série de neuf cours en ligne conçue par Google sur Coursera pour se former à l'analyse de données :
+  nettoyage, analyse, visualisation et présentation des données, avec des tableurs, SQL, Python et
+  Tableau. Enseigné en anglais ; la page française indique que le programme n'est pas disponible
+  en français (France). Accessible par abonnement Coursera Plus.
+partenaire: false
+ajoute_le: 2026-11-06

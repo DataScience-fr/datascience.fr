@@ -1,0 +1,16 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import EntryList from '../../components/EntryList.astro';
+import FeedLinks from '../../components/FeedLinks.astro';
+
+const tutoriels = (await getCollection('tutoriels', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime(),
+);
+---
+<Base title="Tutoriels" description="Pratiquer la data science sur de vraies données publiques françaises, pas à pas." feed="/tutoriels/feed.xml" og="tutoriels">
+  <h1>Tutoriels</h1>
+  <p class="lead muted">Des cas réels, sur des données ouvertes françaises, du premier chargement au résultat. Chaque tutoriel est un notebook reproductible.</p>
+  <FeedLinks feed="/tutoriels/feed.xml" label="tutoriels" />
+  <EntryList items={tutoriels.map((t) => ({ href: `/tutoriels/${t.id}`, title: t.data.title, description: t.data.description, date: t.data.pubDate, tags: [t.data.niveau, t.data.langage, ...t.data.tags] }))} />
+</Base>

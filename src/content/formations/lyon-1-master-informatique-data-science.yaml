@@ -1,0 +1,22 @@
+# source: https://offre-de-formations.univ-lyon1.fr/parcours-1404/m2-data-science.html
+# a_verifier: la page liste l'alternance parmi les modalités tout en précisant que « le parcours M2 Data Science n'est pas ouvert aux étudiants en alternance » ; droits d'inscription non affichés ; un M2 « Data Science » distinct existe aussi au département de mathématiques
+nom: Master Informatique, parcours Data Science
+organisme: Université Claude Bernard Lyon 1
+url: https://offre-de-formations.univ-lyon1.fr/parcours-1404/m2-data-science.html
+type: master
+modalite: presentiel
+villes: [Villeurbanne]
+duree: 2 ans (4 semestres) pour la mention, parcours suivi en M2
+# duree_semaines dérivée du champ duree (2 an(s) × 52), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 104
+niveau_entree: Bac +3 pour la mention ; pour le M2 Data Science, prérequis d'une première année de master d'informatique ou équivalent (probabilités, statistique, optimisation, Python, bases de données)
+diplome: Diplôme national de master, mention Informatique
+metiers: [data-scientist, ml-engineer]
+resume: >-
+  Parcours de deuxième année du master Informatique, sur le campus de La Doua à Villeurbanne,
+  co-accrédité avec l'Université Jean Monnet Saint-Étienne, l'École Centrale de Lyon et Mines
+  Saint-Étienne. Enseignement en français, centré sur l'apprentissage automatique et profond,
+  avec possibilité de poursuite en thèse. Secteurs cités : marketing, technologies de
+  l'information, industrie, biologie et santé.
+partenaire: false
+ajoute_le: 2026-11-06

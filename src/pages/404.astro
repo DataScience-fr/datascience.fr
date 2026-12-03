@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { NAV } from '../lib/site';
+---
+<Base title="Page introuvable">
+  <div class="prose">
+    <h1>Page introuvable</h1>
+    <p>Cette adresse ne correspond à aucune page. Elle a peut-être changé, ou le contenu n’est pas encore publié.</p>
+    <h2>Où aller</h2>
+    <ul>
+      <li><a href="/">Accueil</a></li>
+      {NAV.map((s) => <li><a href={s.path}>{s.label}</a> : {s.description}</li>)}
+    </ul>
+    <p class="muted small">Un lien cassé sur le site ? <a href="https://github.com/DataScience-fr/datascience.fr/issues">Signalez-le</a>.</p>
+  </div>
+</Base>

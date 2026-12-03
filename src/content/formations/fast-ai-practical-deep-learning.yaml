@@ -1,0 +1,18 @@
+# source: https://course.fast.ai/
+nom: Practical Deep Learning for Coders (partie 1, édition 2022)
+organisme: fast.ai
+url: https://course.fast.ai/
+type: mooc
+modalite: distanciel
+duree: 9 leçons d'environ 90 minutes chacune, à son rythme
+# « A free course » sur la page officielle.
+prix_eur: 0
+niveau_entree: Savoir programmer, de préférence en Python (un an d'expérience suffit) ; mathématiques de niveau lycée
+metiers: [ml-engineer, data-scientist]
+resume: >-
+  Cours vidéo gratuit de fast.ai, en anglais, qui apprend à entraîner et déployer des modèles
+  d'apprentissage profond avec PyTorch et la bibliothèque fastai pour la vision par ordinateur, le
+  traitement du langage naturel, les données tabulaires et le filtrage collaboratif. Une partie 2
+  plus avancée, « Deep Learning Foundations to Stable Diffusion », est proposée séparément.
+partenaire: false
+ajoute_le: 2026-11-06

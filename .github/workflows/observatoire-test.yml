@@ -1,0 +1,33 @@
+name: Observatoire, diagnostic des accès France Travail
+
+# Diagnostic des accès France Travail : indique quelles API (Offres d'emploi, ROME, Marché du
+# travail...) les secrets FRANCE_TRAVAIL_* permettent d'ouvrir. Aucun jeton n'est affiché.
+# `node scripts/france-travail.mjs --sonde` détaille les réponses des API ROME et Marché du travail.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths:
+      - 'scripts/france-travail.mjs'
+      - '.github/workflows/observatoire-test.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/france-travail.mjs --portees
+        env:
+          FRANCE_TRAVAIL_CLIENT_ID: ${{ secrets.FRANCE_TRAVAIL_CLIENT_ID }}
+          FRANCE_TRAVAIL_CLIENT_SECRET: ${{ secrets.FRANCE_TRAVAIL_CLIENT_SECRET }}
+      - run: node scripts/france-travail.mjs --sonde2
+        env:
+          FRANCE_TRAVAIL_CLIENT_ID: ${{ secrets.FRANCE_TRAVAIL_CLIENT_ID }}
+          FRANCE_TRAVAIL_CLIENT_SECRET: ${{ secrets.FRANCE_TRAVAIL_CLIENT_SECRET }}

@@ -1,0 +1,69 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE, UMAMI_SRC, UMAMI_WEBSITE_ID, absolute } from '../lib/site';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** Chemin du flux Atom de la rubrique, annoncé dans <head>. */
+  feed?: string;
+  feedTitle?: string;
+  /** Type Open Graph : website ou article. */
+  type?: 'website' | 'article';
+  /** Données structurées schema.org, un objet ou plusieurs. */
+  jsonLd?: object | object[];
+  /** Chemin de l'image de partage sans extension, par exemple « articles/mon-article ». Défaut : la page d'accueil. */
+  og?: string;
+}
+
+const { title, description = SITE.description, feed, feedTitle, type = 'website', jsonLd, og } = Astro.props;
+const ogImage = absolute(`/og/${og ?? 'index'}.png`);
+const blocs = jsonLd === undefined ? [] : Array.isArray(jsonLd) ? jsonLd : [jsonLd];
+/** Sérialisation sûre dans un <script> : on échappe les chevrons. */
+const serialise = (o: object) => JSON.stringify(o).replace(/</g, '\\u003c');
+const canonical = absolute(Astro.url.pathname);
+const fullTitle = title === SITE.name ? SITE.title : `${title} · ${SITE.name}`;
+---
+<!doctype html>
+<html lang={SITE.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" type="application/atom+xml" title={`${SITE.name} · tout le site`} href="/feed.xml" />
+    {feed && <link rel="alternate" type="application/atom+xml" title={feedTitle ?? title} href={feed} />}
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={title} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImage} />
+    {blocs.map((b) => <script type="application/ld+json" set:html={serialise(b)} />)}
+    {UMAMI_SRC && UMAMI_WEBSITE_ID && (
+      <script defer src={UMAMI_SRC} data-website-id={UMAMI_WEBSITE_ID} data-domains="datascience.fr" is:inline></script>
+    )}
+  </head>
+  <body>
+    <a class="evitement" href="#contenu">Aller au contenu</a>
+    <Header />
+    <main id="contenu" tabindex="-1">
+      <div class="wrap">
+        <slot />
+      </div>
+    </main>
+    <Footer />
+  </body>
+</html>

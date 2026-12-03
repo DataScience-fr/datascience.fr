@@ -1,0 +1,23 @@
+# source: https://www.data-bird.co/nos-formations/data-analyst (consultée le 2026-11-06)
+# a_verifier: la page nomme le bloc 1 du RNCP 37827 sous l'intitulé « Développeur en intelligence artificielle » ; cohérence à confirmer auprès de DataBird
+# a_verifier: la FAQ donne des durées (3 à 4 mois temps plein, 6 à 9 mois temps partiel) qui ne correspondent pas aux 9 et 24 semaines annoncées
+nom: Formation Data Analyst
+organisme: DataBird
+url: https://www.data-bird.co/nos-formations/data-analyst
+type: bootcamp
+modalite: hybride
+villes: [Paris]
+duree: 400 heures, 9 semaines à temps plein ou 24 semaines à temps partiel
+duree_semaines: 9
+prix_eur: 6890 # TTC, affiché sur la page
+cpf: true
+niveau_entree: Bac+2 ou deux ans d'expérience professionnelle, compréhension de la logique d'un tableur
+diplome: Bloc 1 de la certification RNCP 37827, niveau 6
+metiers: [data-analyst]
+resume: >-
+  Formation de 400 heures en SQL, Python et Power BI, avec un examen final et un projet en équipe.
+  Proposée à distance en format standard sur 24 semaines ou intensif sur 9 semaines, ce dernier étant
+  aussi possible en présentiel à Paris. Prépare en option un bloc de certification RNCP et la
+  certification Microsoft Power BI PL-300.
+partenaire: false
+ajoute_le: 2026-11-06

@@ -1,0 +1,22 @@
+# source: https://sciences.sorbonne-universite.fr/formation-sciences/masters/master-informatique/parcours-mind
+# a_verifier: le parcours DAC a été renommé MIND (la page le confirme) ; droits d'inscription non affichés sur la page ; langue d'enseignement non précisée
+nom: Master Informatique, parcours MIND (Machine learning, Intelligence artificielle et Données, ex-DAC)
+organisme: Sorbonne Université
+url: https://sciences.sorbonne-universite.fr/formation-sciences/masters/master-informatique/parcours-mind
+type: master
+modalite: presentiel
+villes: [Paris]
+duree: 2 ans (M1 + M2), avec un stage de fin d'études au semestre 4
+# duree_semaines dérivée du champ duree (2 an(s) × 52), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 104
+niveau_entree: Licence (L3) en informatique ou informatique-mathématiques, avec des bases en probabilités et statistiques ; admission directe en M2 possible pour quelques profils
+diplome: Diplôme national de master, mention Informatique
+metiers: [data-scientist, data-analyst, data-engineer, ml-engineer]
+resume: >-
+  Parcours du master Informatique de la Faculté des sciences et ingénierie, anciennement
+  nommé DAC. Il forme à l'apprentissage automatique, à la gestion de données massives et à la
+  représentation des connaissances, avec un stage en laboratoire ou en entreprise en fin de
+  M2. Le parcours n'est pas proposé en alternance ; environ 30 % des diplômés poursuivent en
+  doctorat.
+partenaire: false
+ajoute_le: 2026-11-06

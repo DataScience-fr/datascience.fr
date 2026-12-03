@@ -1,0 +1,73 @@
+name: Déploiement
+
+# Build sur GitHub, envoi par FTPS vers o2switch, purge du cache Cloudflare,
+# puis signalement WebSub pour que Feednotice lise les flux sans attendre.
+#
+# Secrets attendus (Settings → Secrets and variables → Actions → Secrets) :
+#   FTP_SERVER, FTP_USERNAME, FTP_PASSWORD   compte FTP cPanel limité au dossier du site
+#   CLOUDFLARE_ZONE_ID, CLOUDFLARE_API_TOKEN  jeton limité à « Zone.Cache Purge » sur cette zone (facultatif)
+# Variables attendues (même page, onglet Variables) :
+#   FTP_SERVER_DIR            dossier cible, par exemple « / » si le compte FTP pointe déjà sur le bon dossier
+#   PUBLIC_UMAMI_SRC, PUBLIC_UMAMI_WEBSITE_ID
+#   PUBLIC_FEEDNOTICE_URL, PUBLIC_WEBSUB_HUB
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          PUBLIC_UMAMI_SRC: ${{ vars.PUBLIC_UMAMI_SRC }}
+          PUBLIC_UMAMI_WEBSITE_ID: ${{ vars.PUBLIC_UMAMI_WEBSITE_ID }}
+          PUBLIC_FEEDNOTICE_URL: ${{ vars.PUBLIC_FEEDNOTICE_URL }}
+          PUBLIC_WEBSUB_HUB: ${{ vars.PUBLIC_WEBSUB_HUB }}
+
+      - name: Envoi FTPS vers o2switch
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: ./dist/
+          server-dir: ${{ vars.FTP_SERVER_DIR || '/' }}
+          # L'action garde un fichier d'état sur le serveur et n'envoie que ce qui change.
+          state-name: .ftp-deploy-sync-state.json
+          exclude: |
+            **/.git*
+            **/.git*/**
+
+      - name: Purge du cache Cloudflare
+        if: ${{ env.CF_ZONE != '' && env.CF_TOKEN != '' }}
+        env:
+          CF_ZONE: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          curl -fsS -X POST "https://api.cloudflare.com/client/v4/zones/$CF_ZONE/purge_cache" \
+            -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+            --data '{"purge_everything":true}'
+
+      - name: Signalement WebSub des flux
+        if: ${{ vars.PUBLIC_WEBSUB_HUB != '' }}
+        env:
+          HUB: ${{ vars.PUBLIC_WEBSUB_HUB }}
+        run: |
+          for feed in /feed.xml /articles/feed.xml /tutoriels/feed.xml /formations/feed.xml /datasets/feed.xml /veille/feed.xml; do
+            curl -fsS -X POST "$HUB" -d hub.mode=publish -d "hub.url=https://datascience.fr$feed" || echo "ping impossible pour $feed"
+          done

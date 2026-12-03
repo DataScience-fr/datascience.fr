@@ -1,0 +1,55 @@
+[
+  {
+    "id": "articles/revue-veille-2026-s49",
+    "url": "https://datascience.fr/articles/revue-veille-2026-s49",
+    "texte": "undefined\n\nundefined\n\nhttps://datascience.fr/articles/revue-veille-2026-s49"
+  },
+  {
+    "id": "articles/revue-veille-2026-s48",
+    "url": "https://datascience.fr/articles/revue-veille-2026-s48",
+    "date": "2026-11-23",
+    "texte": "Revue de veille, semaine 48 de 2026\n\nLa CNIL sanctionne des mots de passe stockés en clair, l’Insee raconte son passage au MLOps, DuckDB 2.0.1 et PostgreSQL 19 sortent, deux jeux de données sur le DPE 2027 et Tempo, et S7 1.0 pour R.\n\nhttps://datascience.fr/articles/revue-veille-2026-s48"
+  },
+  {
+    "id": "articles/revue-veille-2026-s47",
+    "url": "https://datascience.fr/articles/revue-veille-2026-s47",
+    "date": "2026-11-16",
+    "texte": "Revue de veille, semaine 47 de 2026\n\nDix sanctions de la CNIL contre des collectivités, le CEPD cible le recrutement par IA, trafic maritime et contours des codes postaux en open data, llama.cpp passe en 1.0, et l’IA face à l’emploi.\n\nhttps://datascience.fr/articles/revue-veille-2026-s47"
+  },
+  {
+    "id": "articles/revue-veille-2026-s46",
+    "url": "https://datascience.fr/articles/revue-veille-2026-s46",
+    "date": "2026-11-09",
+    "texte": "Revue de veille, semaine 46 de 2026\n\nUn relevé des services d’IA disponibles en France, deux jeux de données pour s’exercer, l’élagage des projets IA peu rentables et une extension SQLite comparée en C et en Rust.\n\nhttps://datascience.fr/articles/revue-veille-2026-s46"
+  },
+  {
+    "id": "articles/qu-est-ce-que-la-data-science",
+    "url": "https://datascience.fr/articles/qu-est-ce-que-la-data-science",
+    "date": "2026-11-06",
+    "texte": "Qu’est-ce que la data science ? Définition, métiers et exemples français\n\nLa data science expliquée simplement : ce qu’elle recouvre, les métiers qui en découlent, et des exemples concrets tirés des données publiques françaises.\n\nhttps://datascience.fr/articles/qu-est-ce-que-la-data-science"
+  },
+  {
+    "id": "articles/revue-veille-2026-s45",
+    "url": "https://datascience.fr/articles/revue-veille-2026-s45",
+    "date": "2026-11-06",
+    "texte": "Revue de veille, semaine 45 de 2026\n\nLa CNIL encadre les outils de rejeu de session, des séries Insee et les votes de l’Assemblée republiés sur data.gouv.fr, DuckDB embarqué dans DataGrip, mizu et Positron MCP chez Posit, et Mistral AI rachète SkipLabs.\n\nhttps://datascience.fr/articles/revue-veille-2026-s45"
+  },
+  {
+    "id": "tutoriels/premiers-pas-dvf",
+    "url": "https://datascience.fr/tutoriels/premiers-pas-dvf",
+    "date": "2026-11-06",
+    "texte": "Premiers pas avec DVF : le prix au mètre carré de votre commune\n\nCharger trois années de Demandes de valeurs foncières avec pandas, nettoyer les transactions et calculer le prix médian au mètre carré par commune et par année, sur l’exemple du Rhône.\n\nhttps://datascience.fr/tutoriels/premiers-pas-dvf"
+  },
+  {
+    "id": "datasets/dvf",
+    "url": "https://datascience.fr/datasets/dvf",
+    "date": "2026-11-06",
+    "texte": "Demandes de valeurs foncières (DVF)\n\nToutes les ventes immobilières en France depuis 2014, avec prix, surface, type de bien et localisation. Le jeu de données idéal pour débuter en analyse et en modélisation.\n\nhttps://datascience.fr/datasets/dvf"
+  },
+  {
+    "id": "datasets/sirene",
+    "url": "https://datascience.fr/datasets/sirene",
+    "date": "2026-11-06",
+    "texte": "Base Sirene des entreprises et de leurs établissements\n\nLe répertoire officiel de toutes les entreprises et établissements français, mis à jour chaque mois. Indispensable pour la jointure, le géocodage et l’analyse économique territoriale.\n\nhttps://datascience.fr/datasets/sirene"
+  }
+]

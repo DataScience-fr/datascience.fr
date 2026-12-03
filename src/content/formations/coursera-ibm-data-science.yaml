@@ -1,0 +1,21 @@
+# source: https://www.coursera.org/fr-FR/professional-certificates/ibm-data-science
+# a_verifier: prix non affiché en euros (inclus dans Coursera Plus, annoncé 239 $ par an) ;
+#   la page mentionne des sous-titres en français générés automatiquement.
+nom: IBM Data Science Professional Certificate
+organisme: IBM (sur Coursera)
+url: https://www.coursera.org/fr-FR/professional-certificates/ibm-data-science
+type: mooc
+modalite: distanciel
+duree: Environ 4 mois à 10 heures par semaine (12 cours), à son rythme
+# duree_semaines dérivée du champ duree (4 mois × 52/12), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 17
+niveau_entree: Débutant, aucune connaissance prérequise
+diplome: Certificat professionnel IBM délivré via Coursera, avec badge numérique IBM (recommandation ACE et FIBAA, jusqu'à 12 crédits universitaires ou 6 ECTS selon l'établissement)
+metiers: [data-scientist, data-analyst]
+resume: >-
+  Série de douze cours en ligne d'IBM sur Coursera couvrant Python, SQL, les notebooks Jupyter,
+  pandas, NumPy, Matplotlib, Seaborn, Scikit-learn et la visualisation de données, avec un projet
+  final. Enseigné en anglais, avec sous-titres automatiques en français. Accessible par abonnement
+  Coursera Plus.
+partenaire: false
+ajoute_le: 2026-11-06

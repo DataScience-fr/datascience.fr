@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { formatDate } from '../../lib/site';
+import { TYPES, MODALITES, METIERS, prix } from '../../lib/formations';
+import { formation, filAriane } from '../../lib/jsonld';
+
+export async function getStaticPaths() {
+  const formations = await getCollection('formations');
+  return formations.map((f) => ({ params: { id: f.id }, props: { entry: f } }));
+}
+const { entry } = Astro.props;
+const f = entry.data;
+const lien = f.lien_partenaire ?? f.url;
+const path = `/formations/${entry.id}`;
+const jsonLd = [
+  formation({ path, ...f }),
+  filAriane([{ nom: 'Formations', path: '/formations' }, { nom: f.nom, path }]),
+];
+---
+<Base title={`${f.nom} · ${f.organisme}`} description={f.resume} feed="/formations/feed.xml" feedTitle="Formations" jsonLd={jsonLd} og={`formations/${entry.id}`}>
+  <article class="prose">
+    <h1>{f.nom}</h1>
+    <p class="article-meta">
+      {f.organisme} · {TYPES[f.type]} · {MODALITES[f.modalite]}
+      {f.partenaire && <span class="tag badge-partenaire" title="Partenariat commercial déclaré">partenaire</span>}
+    </p>
+    {f.partenaire && (
+      <p class="small muted">
+        Cet organisme est partenaire de datascience.fr : le lien ci-dessous peut nous rémunérer.
+        Cela ne change ni le contenu de cette fiche ni sa place dans le comparateur. <a href="/a-propos">Notre charte</a>.
+      </p>
+    )}
+    <p>{f.resume}</p>
+    <table>
+      <tbody>
+        <tr><th scope="row">Durée</th><td>{f.duree ?? 'non communiquée'}</td></tr>
+        <tr><th scope="row">Prix</th><td>{prix(f.prix_eur)}</td></tr>
+        <tr><th scope="row">Financement CPF</th><td>{f.cpf === undefined ? 'non renseigné' : f.cpf ? 'éligible' : 'non éligible'}</td></tr>
+        {f.villes.length > 0 && <tr><th scope="row">Lieux</th><td>{f.villes.join(', ')}</td></tr>}
+        {f.niveau_entree && <tr><th scope="row">Niveau d’entrée</th><td>{f.niveau_entree}</td></tr>}
+        {f.diplome && <tr><th scope="row">Diplôme ou certification</th><td>{f.diplome}</td></tr>}
+        {f.metiers.length > 0 && <tr><th scope="row">Métiers visés</th><td>{f.metiers.map((m) => METIERS[m]).join(', ')}</td></tr>}
+        <tr><th scope="row">Fiche vérifiée</th><td>{f.verifie_le ? formatDate(f.verifie_le) : 'pas encore vérifiée par un humain'}</td></tr>
+      </tbody>
+    </table>
+    <p>
+      <a class="btn" href={lien} rel={f.partenaire ? 'sponsored noopener' : 'noopener'}
+        data-umami-event="formation-sortant" data-umami-event-formation={entry.id} data-umami-event-partenaire={String(f.partenaire)}>
+        Voir la formation sur le site de l’organisme
+      </a>
+    </p>
+    <p class="small muted">
+      Une information est inexacte ? <a href={`https://github.com/DataScience-fr/datascience.fr/edit/main/src/content/formations/${entry.id}.yaml`}>Proposer une correction</a>.
+    </p>
+  </article>
+</Base>

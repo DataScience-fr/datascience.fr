@@ -1,0 +1,20 @@
+# source: https://www.ironhack.com/fr/data-analytics/paris (consultée le 2026-11-06)
+# a_verifier: prix affiché « 8 000 € » (4 900 € pour certaines sessions en paiement unique), HT/TTC non précisé
+# a_verifier: la page parle d'une « certification incluse » sans la nommer ; d'autres pages Ironhack citent le RNCP 37827, non repris ici
+# a_verifier: la page annonce la formation « à distance depuis Paris ou partout en France », aucun campus physique n'est cité
+nom: Bootcamp Data Analyse avec IA
+organisme: Ironhack
+url: https://www.ironhack.com/fr/data-analytics/paris
+type: bootcamp
+modalite: distanciel
+duree: 9 semaines à temps plein ou 24 semaines à temps partiel
+duree_semaines: 9
+prix_eur: 8000 # HT/TTC non précisé sur la page
+niveau_entree: Aucune expérience requise, pré-formation en ligne de 60 heures, anglais nécessaire pour l'entretien et les cours
+metiers: [data-analyst]
+resume: >-
+  Bootcamp à distance couvrant Python, Git, SQL, les statistiques, la visualisation de données et une
+  introduction au machine learning avec scikit-learn, suivi d'un projet final. Les cours, labs et projets
+  sont dispensés en anglais. Une pré-formation en ligne de 60 heures précède le bootcamp.
+partenaire: false
+ajoute_le: 2026-11-06

@@ -1,0 +1,19 @@
+{
+  "id": "dpe-decote",
+  "titre": "Ce que vaut l’étiquette énergie : écart au prix médian de la commune, appartements du Rhône",
+  "chiffre": "+17 % / -10 %",
+  "chiffre_legende": "pour un logement classé A, contre E, F ou G, à commune égale",
+  "source": "DVF 2023-2025 croisé avec les DPE de l’ADEME par l’identifiant BAN, 43 000 ventes appariées, médiane du ratio au prix médian communal",
+  "lien": "/tutoriels/dvf-dpe-etiquette-energie",
+  "lien_texte": "Voir comment les deux jeux de données ont été croisés",
+  "unite": "%",
+  "barres": [
+    { "nom": "A", "valeur": 17.2, "ventes": 73 },
+    { "nom": "B", "valeur": 11.7, "ventes": 875 },
+    { "nom": "C", "valeur": 9.2, "ventes": 15375 },
+    { "nom": "D", "valeur": -5.2, "ventes": 12902 },
+    { "nom": "E", "valeur": -10.4, "ventes": 5827 },
+    { "nom": "F", "valeur": -10.3, "ventes": 1695 },
+    { "nom": "G", "valeur": -9.6, "ventes": 606 }
+  ]
+}

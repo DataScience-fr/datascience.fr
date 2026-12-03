@@ -1,0 +1,193 @@
+---
+import Base from '../../layouts/Base.astro';
+import { filAriane } from '../../lib/jsonld';
+import { SITE, absolute } from '../../lib/site';
+import {
+  metiers, territoires, miseAJourSource, periodes, derniere, valeur, somme, anPrecedent,
+  libellePeriode, courtPeriode, nf, evolution, libelleTerritoire, BASE_MINIMALE,
+  tension, anneeTension, NIVEAUX, COULEURS_NIVEAU, slugMetier,
+} from '../../lib/observatoire';
+import { formatDate } from '../../lib/site';
+
+const FR = 'NAT:FR';
+const codes = metiers.map((m) => m.code);
+const pOff = derniere('offres');
+const pDem = derniere('demandeurs');
+const pEmb = derniere('embauches');
+
+const offres12 = somme(codes, FR, 'offres', 'TOFF-CUMUL12MOIS', pOff);
+const offres12Avant = somme(codes, FR, 'offres', 'TOFF-CUMUL12MOIS', anPrecedent(pOff));
+const demandeurs = somme(codes, FR, 'demandeurs', 'ABC', pDem);
+const embauches = somme(codes, FR, 'embauches', 'TOUT-TOUTE', pEmb);
+
+// Série trimestrielle des offres, tous métiers suivis, France.
+const serie = periodes('offres').map((p) => ({ p, v: somme(codes, FR, 'offres', 'TOFF', p) ?? 0 }));
+const pic = serie.reduce((a, b) => (b.v > a.v ? b : a));
+
+// Tableau par métier.
+const parMetier = metiers.map((m) => {
+  const o = valeur(m.code, FR, 'offres', 'TOFF-CUMUL12MOIS', pOff) ?? null;
+  const oAvant = valeur(m.code, FR, 'offres', 'TOFF-CUMUL12MOIS', anPrecedent(pOff)) ?? null;
+  const de = valeur(m.code, FR, 'demandeurs', 'ABC', pDem) ?? null;
+  return { ...m, slug: slugMetier(m), t: tension(m.code, FR), o, evol: evolution(o, oAvant), de, ratio: o && de ? o / de : null, emb: valeur(m.code, FR, 'embauches', 'TOUT-TOUTE', pEmb) ?? null };
+}).sort((a, b) => (b.o ?? 0) - (a.o ?? 0));
+
+// Régions.
+const regions = territoires.filter((t) => t.type === 'REG').map((t) => ({
+  nom: libelleTerritoire(t),
+  o: somme(codes, `REG:${t.code}`, 'offres', 'TOFF-CUMUL12MOIS', pOff),
+})).sort((a, b) => (b.o ?? -1) - (a.o ?? -1));
+const maxRegion = Math.max(...regions.map((r) => r.o ?? 0));
+const partIdf = offres12 ? Math.round(((regions.find((r) => r.nom === 'Île-de-France')?.o ?? 0) / offres12) * 100) : null;
+
+// Graphique : courbe des offres trimestrielles.
+const W = 720, H = 300, pad = { l: 56, r: 16, t: 16, b: 34 };
+const vmax = Math.ceil(Math.max(...serie.map((s) => s.v)) / 2000) * 2000;
+const x = (i: number) => pad.l + (i / (serie.length - 1)) * (W - pad.l - pad.r);
+const y = (v: number) => pad.t + (1 - v / vmax) * (H - pad.t - pad.b);
+const chemin = serie.map((s, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(s.v).toFixed(1)}`).join(' ');
+const aire = `${chemin} L${x(serie.length - 1).toFixed(1)},${y(0)} L${x(0)},${y(0)} Z`;
+const ticksY = Array.from({ length: vmax / 2000 + 1 }, (_, i) => i * 2000);
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org', '@type': 'Dataset',
+    name: 'Observatoire des métiers de la data : offres, demandeurs et embauches',
+    description: `Indicateurs trimestriels de France Travail pour ${metiers.length} métiers ROME de la data, en France et par région : offres d’emploi, demandeurs d’emploi et embauches.`,
+    url: absolute('/observatoire'), inLanguage: 'fr',
+    license: 'https://www.etalab.gouv.fr/licence-ouverte-open-licence/',
+    creator: { '@type': 'Organization', name: SITE.name },
+    isBasedOn: 'https://www.data.gouv.fr/dataservices/api-marche-du-travail',
+    temporalCoverage: `${periodes('offres')[0]}/${pOff}`,
+    distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: absolute('/observatoire/marche-travail.csv') }],
+  },
+  filAriane([{ nom: 'Observatoire', path: '/observatoire' }]),
+];
+---
+<Base title="Observatoire des métiers de la data" description={`Offres d’emploi, demandeurs et embauches pour ${metiers.length} métiers de la data en France et par région, chaque trimestre, d’après France Travail. Données ouvertes.`} jsonLd={jsonLd} og="observatoire">
+  <section class="hero obs-hero">
+    <p class="eyebrow">Observatoire · données France Travail</p>
+    <h1>Les métiers de la data, mesurés chaque trimestre</h1>
+    <p class="lead muted">
+      Offres d’emploi, demandeurs d’emploi et embauches pour {metiers.length} métiers de la donnée,
+      en France et dans chaque région, d’après l’API Marché du travail de France Travail. Les
+      chiffres se mettent à jour d’eux-mêmes et sont <a href="/observatoire/marche-travail.csv">téléchargeables</a> sous Licence Ouverte.
+    </p>
+  </section>
+
+  <section class="chiffres" aria-label="Chiffres clés">
+    <div class="chiffre">
+      <p class="grand-chiffre">{nf(offres12)}</p>
+      <p>offres d’emploi sur les douze derniers mois</p>
+      <p class="small muted">{evolution(offres12, offres12Avant)} sur un an · à fin {libellePeriode(pOff).replace('trimestre', 'trim.')}</p>
+    </div>
+    <div class="chiffre">
+      <p class="grand-chiffre">{nf(demandeurs)}</p>
+      <p>demandeurs d’emploi inscrits sur ces métiers</p>
+      <p class="small muted">catégories A, B, C · {libellePeriode(pDem)}</p>
+    </div>
+    <div class="chiffre">
+      <p class="grand-chiffre">{nf(embauches)}</p>
+      <p>embauches sur un trimestre</p>
+      <p class="small muted">toutes durées de contrat · {libellePeriode(pEmb)}</p>
+    </div>
+  </section>
+
+  <section class="obs-section">
+    <h2>Les offres d’emploi, trimestre par trimestre</h2>
+    <p class="muted prose">
+      Toutes offres collectées par France Travail et ses partenaires, pour les {metiers.length} métiers
+      suivis. Le pic date du {libellePeriode(pic.p)} avec {nf(pic.v)} offres ; le marché s’est contracté depuis.
+    </p>
+    <figure class="visuel">
+      <svg class="graphe" viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="obs-titre obs-desc">
+        <title id="obs-titre">Offres d’emploi trimestrielles, métiers de la data, France</title>
+        <desc id="obs-desc">De {nf(serie[0].v)} offres au {libellePeriode(serie[0].p)} à {nf(serie.at(-1)!.v)} au {libellePeriode(serie.at(-1)!.p)}, avec un pic de {nf(pic.v)} au {libellePeriode(pic.p)}. Les données sont dans le tableau sous le graphique.</desc>
+        {ticksY.map((t) => (
+          <g>
+            <line x1={pad.l} x2={W - pad.r} y1={y(t)} y2={y(t)} class={t === 0 ? 'axe-zero' : 'grille'} />
+            <text x={pad.l - 8} y={y(t) + 4} class="axe" text-anchor="end">{nf(t)}</text>
+          </g>
+        ))}
+        {serie.map((s, i) => (s.p.endsWith('T1') ? <text x={x(i)} y={H - 10} class="axe" text-anchor="middle">{s.p.slice(0, 4)}</text> : null))}
+        <path d={aire} class="aire" />
+        <path d={chemin} class="ligne trace" pathLength="1" style="stroke: #0ea5c4; --delay: 0.2s" />
+        {serie.map((s, i) => (
+          <circle cx={x(i)} cy={y(s.v)} r="3.5" class="point" style="fill: #0ea5c4; --delay: 0.2s"><title>{libellePeriode(s.p)} : {nf(s.v)} offres</title></circle>
+        ))}
+      </svg>
+      <details class="donnees">
+        <summary>Voir les données</summary>
+        <table>
+          <thead><tr><th>Trimestre</th><th>Offres</th></tr></thead>
+          <tbody>{serie.map((s) => <tr><td>{courtPeriode(s.p)}</td><td>{nf(s.v)}</td></tr>)}</tbody>
+        </table>
+      </details>
+    </figure>
+  </section>
+
+  <section class="obs-section">
+    <h2>Métier par métier</h2>
+    <p class="muted prose">
+      Offres sur douze mois à fin {libellePeriode(pOff)}, demandeurs d’emploi inscrits sur le même
+      métier, et leur rapport. Un rapport supérieur à 1 signale plus d’offres que de candidats
+      inscrits : un métier où les recruteurs peinent à trouver. « n.s. » : évolution non
+      significative, la base d’il y a un an comptant moins de {BASE_MINIMALE} offres, souvent parce
+      que le code métier est récent. La tension, notée de 1 à 5 par France Travail, mesure les
+      difficultés de recrutement. Chaque métier a sa page, avec sa courbe, sa carte régionale et les
+      formations qui y mènent.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Métier</th><th>Code ROME</th><th>Offres 12 mois</th><th>Sur un an</th><th>Demandeurs inscrits</th><th>Offres par demandeur</th><th>Embauches ({courtPeriode(pEmb)})</th><th>Tension ({anneeTension})</th></tr>
+        </thead>
+        <tbody>
+          {parMetier.map((m) => (
+            <tr>
+              <td><a href={`/observatoire/${m.slug}`}>{m.libelle}</a><br /><span class="small muted">{m.famille_libelle}</span></td>
+              <td class="mono small">{m.code}</td>
+              <td>{nf(m.o)}</td>
+              <td>{m.evol}</td>
+              <td>{nf(m.de)}</td>
+              <td>{m.ratio === null ? 'n.d.' : m.ratio.toLocaleString('fr-FR', { maximumFractionDigits: 1 })}</td>
+              <td>{nf(m.emb)}</td>
+              <td class="niveau-cellule">{m.t ? <><span class="pastille" style={`background: ${COULEURS_NIVEAU[m.t]}`}></span>{NIVEAUX[m.t]}</> : 'n.d.'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="obs-section">
+    <h2>Par région</h2>
+    <p class="muted prose">
+      Offres sur douze mois, tous métiers suivis. L’Île-de-France concentre {partIdf} % des offres.
+      Les petits effectifs sont soumis au secret statistique : « n.d. » signifie non diffusé.
+    </p>
+    <ul class="barres-region">
+      {regions.map((r) => (
+        <li>
+          <span class="nom">{r.nom}</span>
+          <span class="barre" style={`--w: ${r.o ? (r.o / maxRegion) * 100 : 0}%`}></span>
+          <span class="valeur">{nf(r.o)}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="obs-section prose" id="methode">
+    <h2>Méthode et limites</h2>
+    <ul>
+      <li><strong>Source.</strong> API <a href="https://www.data.gouv.fr/dataservices/api-marche-du-travail">Marché du travail</a> de France Travail, indicateurs OFF_1 (offres), DE_1 (demandeurs), EMB_1 (embauches) et PERSP_2 (tension), par code métier ROME 4.0. Dernière mise à jour des données par France Travail : {formatDate(miseAJourSource)}.</li>
+      <li><strong>Métiers suivis.</strong> {metiers.length} codes ROME choisis par la rédaction, de data scientist à chief data officer. La liste est <a href="https://github.com/DataScience-fr/datascience.fr/blob/main/data/observatoire-metiers.yaml">publique</a>.</li>
+      <li><strong>Ce que couvrent les offres.</strong> Les offres collectées par France Travail et ses sites partenaires, classées par code métier au moment du dépôt. Toutes les offres du marché n’y passent pas, et un même poste peut relever de plusieurs codes : les chiffres mesurent des ordres de grandeur et des évolutions, pas un total exhaustif.</li>
+      <li><strong>Arrondis et secret statistique.</strong> France Travail publie des effectifs arrondis à la dizaine, et ne diffuse pas les plus petits.</li>
+      <li><strong>Offres par demandeur.</strong> Rapport calculé par datascience.fr entre un flux (offres sur douze mois) et un stock (demandeurs inscrits en fin de trimestre). C’est un indicateur de pression relative entre métiers, pas un taux officiel.</li>
+      <li><strong>Tension du recrutement.</strong> Indicateur PERSP_2 de France Travail, établi avec la Dares, publié chaque année : un niveau de 1 (très faible) à 5 (très forte) pour l’indicateur principal et pour chacun de ses sept facteurs (intensité d’embauche, manque de main-d’œuvre, lien formation-métier, attractivité salariale, conditions de travail, durabilité de l’emploi, inadéquation géographique). Plusieurs métiers suivis affichent exactement les mêmes valeurs : l’indicateur semble calculé sur un regroupement plus large que le code ROME, à lire comme une tendance de famille de métiers. <a href="/observatoire/tension.csv">Télécharger la tension</a> (CSV).</li>
+      <li><strong>À venir.</strong> Les compétences demandées et les salaires affichés, quand l’accès à l’API Offres d’emploi de France Travail sera accordé. L’indicateur de salaires en poste (SAL_3) de l’API Marché du travail ne renvoie pour l’instant aucune valeur pour ces métiers.</li>
+    </ul>
+    <p class="small muted">Collecte automatique hebdomadaire ; les données sont trimestrielles. Code de collecte : <a href="https://github.com/DataScience-fr/datascience.fr/blob/main/scripts/refresh-observatoire.mjs">scripts/refresh-observatoire.mjs</a>.</p>
+  </section>
+</Base>

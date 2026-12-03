@@ -1,0 +1,22 @@
+# source: https://formation.univ-lille.fr/fr/offre-de-formation/master-lmd-XB/master-science-des-donnees-MG020709/data-science-MX148265.html
+# a_verifier: droits d'inscription non affichés sur la page (renvoi vers un site dédié) ; la rubrique « Régime(s) d'études » mentionne aussi la formation continue
+nom: Master Science des données, parcours Data Science
+organisme: Université de Lille
+url: https://formation.univ-lille.fr/fr/offre-de-formation/master-lmd-XB/master-science-des-donnees-MG020709/data-science-MX148265.html
+type: master
+modalite: presentiel
+villes: [Villeneuve-d'Ascq]
+duree: 2 ans (M1 + M2), avec stages obligatoires aux semestres 2 et 4
+# duree_semaines dérivée du champ duree (2 an(s) × 52), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 104
+niveau_entree: Licence (Bac +3) en mathématiques, informatique, génie électrique ou domaine proche ; anglais niveau B2 minimum
+diplome: Diplôme national de master, mention Science des données
+metiers: [data-scientist, data-engineer]
+resume: >-
+  Master de la Faculté des sciences et technologies, sur le campus Cité scientifique,
+  entièrement enseigné en anglais et ouvert aux étudiants internationaux. Le programme couvre
+  les fondements mathématiques et informatiques, l'apprentissage statistique et automatique,
+  avec des stages en laboratoire ou en entreprise. Il prépare aux postes de data scientist et
+  data engineer ainsi qu'à la poursuite en doctorat.
+partenaire: false
+ajoute_le: 2026-11-06

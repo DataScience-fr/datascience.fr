@@ -1,0 +1,23 @@
+# source: https://www.master-mva.com/
+# source: https://www.universite-paris-saclay.fr/formation/master/mathematiques-et-applications/m2-mathematiques-vision-apprentissage
+# a_verifier: droits d'inscription (non affichés sur les pages consultées) ; modalité déduite des lieux de cours listés
+nom: Master 2 Mathématiques, Vision, Apprentissage (MVA)
+organisme: ENS Paris-Saclay
+url: https://www.master-mva.com/
+type: master
+modalite: presentiel
+villes: [Gif-sur-Yvette, Paris, Palaiseau]
+duree: 1 an (M2) avec cours de mi-septembre à mi-avril, puis stage de 4 à 6 mois
+# duree_semaines dérivée du champ duree (première modalité citée), pour le tri du comparateur.
+duree_semaines: 52
+niveau_entree: M1 de mathématiques, d'informatique ou de physique, ou 3e année d'école d'ingénieurs, sur dossier
+diplome: Diplôme national de master, mention Mathématiques et applications (M2 recherche)
+metiers: [data-scientist, ml-engineer, autre]
+resume: >-
+  Master 2 recherche piloté par le département de mathématiques de l'ENS Paris-Saclay,
+  co-accrédité avec l'Institut Polytechnique de Paris et en partenariat avec l'Université
+  Paris Cité. Les cours portent sur l'apprentissage statistique, la vision par ordinateur et
+  les mathématiques appliquées, suivis d'un stage de 4 à 6 mois. Enseignement en français et
+  en anglais, capacité d'accueil de 180 places.
+partenaire: false
+ajoute_le: 2026-11-06

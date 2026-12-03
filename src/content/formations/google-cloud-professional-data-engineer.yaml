@@ -1,0 +1,20 @@
+# source: https://cloud.google.com/learn/certification/data-engineer
+# a_verifier: frais d'inscription affichés en dollars (200 $ plus taxes ; examen de renouvellement 100 $),
+#   pas de prix en euros ; examen disponible uniquement en anglais et en japonais.
+nom: Google Cloud Professional Data Engineer
+organisme: Google Cloud
+url: https://cloud.google.com/learn/certification/data-engineer
+type: certification
+# Examen surveillé en ligne ou en centre de test.
+modalite: hybride
+duree: Examen de 2 heures ; certification valable 2 ans
+niveau_entree: Aucun prérequis ; plus de 3 ans d'expérience recommandés, dont au moins 1 an sur Google Cloud
+diplome: Google Cloud Certified - Professional Data Engineer
+metiers: [data-engineer]
+resume: >-
+  Certification de Google Cloud évaluant la conception de systèmes de traitement de données,
+  l'ingestion et le traitement, le stockage, la préparation des données pour l'analyse et
+  l'automatisation des charges de travail. L'examen comporte 40 à 50 questions à choix multiples
+  et n'est proposé qu'en anglais et en japonais. Frais d'inscription affichés en dollars.
+partenaire: false
+ajoute_le: 2026-11-06

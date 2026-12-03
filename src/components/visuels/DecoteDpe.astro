@@ -1,0 +1,45 @@
+---
+/** Barres : écart au prix médian de la commune par étiquette énergie. */
+import data from '../../data/visuels/dpe-decote.json';
+const { barres } = data;
+const W = 640, H = 340;
+const pad = { l: 58, r: 24, t: 24, b: 44 };
+const vmax = Math.ceil(Math.max(...barres.map((b) => Math.abs(b.valeur))) / 5) * 5;
+const y = (v: number) => pad.t + (1 - (v + vmax) / (2 * vmax)) * (H - pad.t - pad.b);
+const zero = y(0);
+const largeurSlot = (W - pad.l - pad.r) / barres.length;
+const largeur = largeurSlot * 0.58;
+const x = (i: number) => pad.l + i * largeurSlot + (largeurSlot - largeur) / 2;
+const ticks = [-vmax, -vmax / 2, 0, vmax / 2, vmax];
+const fmt = (v: number) => `${v > 0 ? '+' : ''}${v.toFixed(0)} %`;
+---
+<svg class="graphe" viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="dpe-titre dpe-desc" preserveAspectRatio="xMidYMid meet">
+  <title id="dpe-titre">Écart au prix médian de la commune selon l’étiquette énergie, appartements du Rhône, 2023 à 2025</title>
+  <desc id="dpe-desc">Les étiquettes A, B et C se vendent au-dessus du prix médian de leur commune, D légèrement en dessous, E, F et G environ 10 % en dessous. Les données sont dans le tableau sous le graphique.</desc>
+  {ticks.map((t) => (
+    <g>
+      <line x1={pad.l} x2={W - pad.r} y1={y(t)} y2={y(t)} class={t === 0 ? 'axe-zero' : 'grille'} />
+      <text x={pad.l - 8} y={y(t) + 4} class="axe" text-anchor="end">{fmt(t)}</text>
+    </g>
+  ))}
+  {barres.map((b, i) => {
+    const haut = Math.min(zero, y(b.valeur));
+    const h = Math.abs(zero - y(b.valeur));
+    return (
+      <g style={`--delay: ${0.15 + i * 0.12}s`}>
+        <rect x={x(i)} y={haut} width={largeur} height={h} rx="3" class="barre" style={`transform-origin: ${x(i) + largeur / 2}px ${zero}px`}>
+          <title>Étiquette {b.nom} : {fmt(b.valeur)} par rapport au prix médian de la commune ({b.ventes.toLocaleString('fr-FR')} ventes)</title>
+        </rect>
+        <text x={x(i) + largeur / 2} y={b.valeur >= 0 ? haut - 8 : haut + h + 16} class="etiquette" text-anchor="middle">{fmt(b.valeur)}</text>
+        <text x={x(i) + largeur / 2} y={H - 14} class="axe" text-anchor="middle">{b.nom}</text>
+      </g>
+    );
+  })}
+</svg>
+<details class="donnees">
+  <summary>Voir les données</summary>
+  <table>
+    <thead><tr><th>Étiquette</th><th>Écart au prix médian communal</th><th>Ventes</th></tr></thead>
+    <tbody>{barres.map((b) => <tr><td>{b.nom}</td><td>{fmt(b.valeur)}</td><td>{b.ventes.toLocaleString('fr-FR')}</td></tr>)}</tbody>
+  </table>
+</details>

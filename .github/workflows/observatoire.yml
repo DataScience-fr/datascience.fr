@@ -1,0 +1,57 @@
+name: Observatoire des métiers de la data
+
+# Collecte des indicateurs de l'API Marché du travail de France Travail pour les métiers de
+# data/observatoire-metiers.yaml. Données trimestrielles : passage hebdomadaire, commit sur main
+# seulement si quelque chose a changé. Sur une branche de travail, le résultat est publié comme
+# artefact pour relecture, sans commit.
+
+on:
+  schedule:
+    - cron: '23 4 * * 2'
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths:
+      - 'scripts/refresh-observatoire.mjs'
+      - 'data/observatoire-metiers.yaml'
+      - '.github/workflows/observatoire.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: observatoire
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/refresh-observatoire.mjs
+        env:
+          FRANCE_TRAVAIL_CLIENT_ID: ${{ secrets.FRANCE_TRAVAIL_CLIENT_ID }}
+          FRANCE_TRAVAIL_CLIENT_SECRET: ${{ secrets.FRANCE_TRAVAIL_CLIENT_SECRET }}
+      - name: Artefact (branches de travail)
+        if: github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: observatoire
+          path: data/observatoire/
+      - name: Commit si changements (main)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "datascience.fr bot"
+          git config user.email "bot@datascience.fr"
+          git add data/observatoire/
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+          else
+            git commit -m "observatoire: mise à jour des indicateurs France Travail"
+            git push
+          fi

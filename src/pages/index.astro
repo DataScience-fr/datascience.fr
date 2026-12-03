@@ -1,0 +1,97 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import EntryList from '../components/EntryList.astro';
+import VisuelDuJour from '../components/VisuelDuJour.astro';
+import { SITE, VEILLE } from '../lib/site';
+import { items as veilleItems, THEMES } from '../lib/veille';
+import { siteWeb, organisation } from '../lib/jsonld';
+
+const byDate = (a: any, b: any) => b.data.pubDate.getTime() - a.data.pubDate.getTime();
+const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort(byDate);
+const tutoriels = (await getCollection('tutoriels', ({ data }) => !data.draft)).sort(byDate);
+const formations = await getCollection('formations');
+const datasets = await getCollection('datasets', ({ data }) => !data.draft);
+const recents = [...articles, ...tutoriels].sort(byDate).slice(0, 4);
+const veille = veilleItems.slice(0, 5);
+const typesFormations = new Set(formations.map((f) => f.data.type)).size;
+const pluriel = (n: number, s: string, p = s + 's') => `${n} ${n > 1 ? p : s}`;
+---
+<Base title={SITE.name} jsonLd={[siteWeb, { '@context': 'https://schema.org', ...organisation }]}>
+  <section class="hero hero-grille">
+    <div class="hero-texte reveal">
+      <p class="eyebrow">Apprendre · Pratiquer · S’orienter</p>
+      <h1>La data science en français, avec les données publiques</h1>
+      <p class="lead">
+        Des tutoriels exécutés sur de vraies données ouvertes, un comparateur indépendant des
+        formations, et une veille quotidienne. Tout est ouvert : le code, les contenus et les
+        données que le site produit.
+      </p>
+      <p class="hero-actions">
+        <a class="btn" href="/tutoriels">Commencer par un tutoriel</a>
+        <a class="btn btn-secondaire" href="/formations">Comparer les formations</a>
+      </p>
+    </div>
+    <div class="hero-visuel reveal" style="--d: 0.15s">
+      <VisuelDuJour />
+    </div>
+  </section>
+
+  <section class="bande" aria-label="Ce que propose le site">
+    <div class="piliers">
+      <article class="pilier reveal">
+        <p class="eyebrow">Apprendre</p>
+        <p class="grand-chiffre">{tutoriels.length + articles.length}</p>
+        <h2>Tutoriels et articles, sur des cas français</h2>
+        <p>Chaque tutoriel est un notebook exécuté sur des données publiques : les chiffres affichés sont ceux obtenus, et il se relance chez vous. Les articles couvrent les métiers, les formations et les méthodes.</p>
+        <a href="/tutoriels">Voir les tutoriels</a>
+      </article>
+      <article class="pilier reveal" style="--d: 0.12s">
+        <p class="eyebrow">Pratiquer</p>
+        <p class="grand-chiffre">{datasets.length}</p>
+        <h2>Jeux de données choisis pour apprendre</h2>
+        <p>Immobilier, entreprises, énergie, adresses, météo : des données ouvertes françaises documentées avec leur niveau, leur volume et les pièges à connaître avant de les charger.</p>
+        <a href="/datasets">Parcourir le catalogue</a>
+      </article>
+      <article class="pilier reveal" style="--d: 0.24s">
+        <p class="eyebrow">S’orienter</p>
+        <p class="grand-chiffre">{formations.length}</p>
+        <h2>Formations comparées sur les mêmes critères</h2>
+        <p>{pluriel(typesFormations, 'type')} de formation, bootcamps, masters, certifications, MOOC. Toute formation peut être listée, les partenariats sont signalés, et le catalogue est en open data.</p>
+        <a href="/formations">Ouvrir le comparateur</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="deux-colonnes">
+    <div class="reveal">
+      <p class="eyebrow">Dernières publications</p>
+      <EntryList items={recents.map((e) => ({ href: `/${e.collection}/${e.id}`, title: e.data.title, description: e.data.description, date: e.data.pubDate, tags: e.data.tags }))} />
+    </div>
+    <div class="reveal" style="--d: 0.12s">
+      <p class="eyebrow">{VEILLE.label} du jour</p>
+      <ul class="list veille-accueil">
+        {veille.map((it) => (
+          <li>
+            <a href={it.lien} rel="noopener" data-umami-event="veille-sortant" data-umami-event-source={it.source_id}>{it.titre}</a>
+            <p class="small muted">{it.source}{it.themes[0] && <span class="tag">{THEMES[it.themes[0]] ?? it.themes[0]}</span>}</p>
+          </li>
+        ))}
+      </ul>
+      <p><a href={VEILLE.path}>Toute la veille, et l’abonnement par e-mail</a></p>
+    </div>
+  </section>
+
+  <script>
+    const elements = document.querySelectorAll<HTMLElement>('.reveal');
+    const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduit || !('IntersectionObserver' in window)) {
+      elements.forEach((e) => e.classList.add('est-visible'));
+    } else {
+      const io = new IntersectionObserver((entrees) => {
+        for (const x of entrees) if (x.isIntersecting) { x.target.classList.add('est-visible'); io.unobserve(x.target); }
+      }, { threshold: 0.12 });
+      elements.forEach((e) => io.observe(e));
+    }
+  </script>
+</Base>

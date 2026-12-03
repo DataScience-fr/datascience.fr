@@ -1,0 +1,22 @@
+name: Vérification
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+        env:
+          PUBLIC_FEEDNOTICE_URL: ${{ vars.PUBLIC_FEEDNOTICE_URL }}
+          PUBLIC_WEBSUB_HUB: ${{ vars.PUBLIC_WEBSUB_HUB }}

@@ -1,0 +1,20 @@
+# source: https://www.lewagon.com/fr/data-science-course
+# a_verifier: fiche rédigée de mémoire au lancement, sans consultation de la page : durées, villes,
+#   éligibilité CPF et niveau du titre RNCP à confirmer sur la page officielle.
+nom: Data Science & AI Bootcamp
+organisme: Le Wagon
+url: https://www.lewagon.com/fr/data-science-course
+type: bootcamp
+modalite: hybride
+villes: [Paris, Lyon, Bordeaux, Nantes, Lille, Marseille, Toulouse, Rennes, Nice]
+duree: 9 semaines à temps plein ou 24 semaines à temps partiel
+duree_semaines: 9
+cpf: true
+niveau_entree: Bases de Python recommandées, travail préparatoire fourni
+diplome: Titre RNCP de niveau 6
+metiers: [data-scientist, data-analyst]
+resume: >-
+  Bootcamp intensif couvrant Python, SQL, statistiques, machine learning et deep learning,
+  avec un projet final en équipe. Proposé en présentiel dans plusieurs villes et à distance.
+partenaire: false
+ajoute_le: 2026-11-06

@@ -1,0 +1,18 @@
+# source: https://openclassrooms.com/fr/paths/1039-data-engineer (consultée le 2026-11-06)
+# a_verifier: durée non indiquée sur la page ; prix et CPF non mentionnés
+# a_verifier: type : parcours en ligne mentoré, disponible en contrat de professionnalisation et d'apprentissage
+nom: Data Engineer
+organisme: OpenClassrooms
+url: https://openclassrooms.com/fr/paths/1039-data-engineer
+type: formation-continue
+modalite: distanciel
+niveau_entree: Diplôme de niveau 6 (Bac+3) en mathématiques, informatique, économie, finance ou data, ou niveau 5 avec deux ans d'expérience ; français B2
+diplome: Titre RNCP 39775 « Expert en ingénierie et science des données », niveau 7
+metiers: [data-engineer]
+resume: >-
+  Parcours en ligne organisé en projets couvrant la conception de bases SQL et NoSQL, l'infrastructure
+  cloud, les pipelines de données et leur orchestration (Airbyte, Spark, Kafka, Kestra) et une
+  introduction au machine learning. Un mentor professionnel accompagne l'apprenant. Accessible en
+  contrat de professionnalisation ou d'apprentissage.
+partenaire: false
+ajoute_le: 2026-11-06

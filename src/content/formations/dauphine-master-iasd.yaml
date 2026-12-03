@@ -1,0 +1,23 @@
+# source: https://dauphine.psl.eu/formations/masters/informatique/m2-intelligence-artificielle-systemes-donnees
+# source: https://dauphine.psl.eu/formations/masters/informatique/m2-intelligence-artificielle-systemes-donnees/admissions
+# a_verifier: droits de scolarité (renvoi vers une rubrique séparée, montant non lu) ; une version en apprentissage et un parcours « Mathématiques » du même master existent, non documentés ici
+nom: Master 2 Intelligence Artificielle, Systèmes, Données (IASD)
+organisme: Université Paris Dauphine-PSL
+url: https://dauphine.psl.eu/formations/masters/informatique/m2-intelligence-artificielle-systemes-donnees
+type: master
+modalite: presentiel
+villes: [Paris]
+duree: 1 an (M2), 60 ECTS, avec un stage de 24 semaines
+# duree_semaines dérivée du champ duree (première modalité citée), pour le tri du comparateur.
+duree_semaines: 52
+niveau_entree: Bac +4 (240 ECTS) en informatique ou en mathématiques appliquées, ou dernière année d'école d'ingénieurs dans un domaine proche
+diplome: Diplôme national de master, mention Informatique, délivré par l'Université PSL
+metiers: [data-scientist, ml-engineer]
+resume: >-
+  Deuxième année de master portée par Dauphine-PSL avec l'École normale supérieure et Mines
+  Paris, adossée à l'institut PR[AI]RIE-PSAI. Enseignement en anglais, 50 places, cours
+  dispensés rue de l'Estrapade à Paris. La formation vise des carrières de recherche et
+  développement en intelligence artificielle et science des données, en laboratoire ou en
+  entreprise.
+partenaire: false
+ajoute_le: 2026-11-06

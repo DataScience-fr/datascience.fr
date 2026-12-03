@@ -1,0 +1,34 @@
+name: Rafraîchissement des données
+
+# Chaque lundi à 5 h 17 UTC : relève des indicateurs externes, régénération de la file
+# LinkedIn, et commit sur main si quelque chose a changé (ce qui redéploie le site).
+
+on:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/refresh-data.mjs
+      - run: node scripts/linkedin-queue.mjs
+      - name: Commit si changements
+        run: |
+          git config user.name "datascience.fr bot"
+          git config user.email "bot@datascience.fr"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+          else
+            git commit -m "data: relevé hebdomadaire des indicateurs"
+            git push
+          fi

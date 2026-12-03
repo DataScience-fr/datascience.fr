@@ -1,0 +1,21 @@
+# source: https://www.tse-fr.eu/master-statistique-econometrie
+# a_verifier: la page indique que l'admission en M1 est arrêtée à partir de la rentrée 2026-2027 (entrée en M2 uniquement ?) ; droits d'inscription non affichés ; intitulé exact de la mention du diplôme national
+nom: Master Statistique et Économétrie (Statistics and Econometrics)
+organisme: Toulouse School of Economics
+url: https://www.tse-fr.eu/master-statistique-econometrie
+type: master
+modalite: presentiel
+villes: [Toulouse]
+duree: 2 ans (M1 + M2), 120 ECTS
+# duree_semaines dérivée du champ duree (2 an(s) × 52), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 104
+niveau_entree: Licence (Bac +3) en économie ou mathématiques pour le M1 ; M1 en économie ou mathématiques, ou équivalent à quatre années d'études, pour le M2
+diplome: Diplôme national de master
+metiers: [data-scientist, data-analyst]
+resume: >-
+  Master en deux ans de la Toulouse School of Economics, en français et en anglais, qui
+  associe économie, économétrie et statistique en vue d'une insertion professionnelle rapide.
+  Les débouchés cités sont data scientist, consultant en statistique ou économétrie et
+  ingénieur statisticien, notamment dans le marketing quantitatif, la banque et l'assurance.
+partenaire: false
+ajoute_le: 2026-11-06

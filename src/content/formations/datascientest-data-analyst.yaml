@@ -1,0 +1,23 @@
+# source: https://liora.io/formation/data-ia/data-analyst (consultée le 2026-11-06, redirection depuis https://datascientest.com/formation-data-analyst)
+# a_verifier: DataScientest a changé de nom pour Liora ; l'organisme est noté tel que le site l'affiche
+# a_verifier: prix affiché « 6 590 € » sans mention HT/TTC
+# a_verifier: le titre visé est un bloc (BC03) d'un titre « Manager en data marketing » délivré par Inseec MSc, et non un titre data analyst
+nom: Formation Data Analyst
+organisme: Liora (ex-DataScientest)
+url: https://liora.io/formation/data-ia/data-analyst
+type: bootcamp
+modalite: distanciel
+duree: Plus de 350 heures, 10 semaines en bootcamp ou 8,5 mois à temps partiel
+duree_semaines: 10
+prix_eur: 6590 # HT/TTC non précisé sur la page
+cpf: true
+niveau_entree: Certification de niveau 6 (180 ECTS) en marketing, business, communication, data, statistiques ou mathématiques, et test d'admission
+diplome: Bloc 3 du titre RNCP 39591 « Manager en data marketing » (niveau 7) et certificat Mines Paris – PSL Executive Education
+metiers: [data-analyst]
+resume: >-
+  Formation à distance en six sprints : Python, visualisation de données, bases de données, business
+  intelligence avec Power BI, bases de données avancées et machine learning, avec un projet de groupe
+  représentant environ un tiers du temps. Proposée en bootcamp de 10 semaines ou à temps partiel sur
+  8,5 mois. Prépare aussi à la certification Microsoft PL-900.
+partenaire: false
+ajoute_le: 2026-11-06

@@ -1,0 +1,50 @@
+---
+/** Courbes : prix médian au m² par arrondissement de Lyon, trois années, trois séries mises en avant. */
+import data from '../../data/visuels/lyon-prix-m2.json';
+const { annees, series } = data;
+const W = 640, H = 340;
+const pad = { l: 58, r: 118, t: 18, b: 36 };
+const valeurs = series.flatMap((s) => s.valeurs);
+const ymin = Math.floor(Math.min(...valeurs) / 500) * 500;
+const ymax = Math.ceil(Math.max(...valeurs) / 500) * 500;
+const x = (i: number) => pad.l + (i / (annees.length - 1)) * (W - pad.l - pad.r);
+const y = (v: number) => pad.t + (1 - (v - ymin) / (ymax - ymin)) * (H - pad.t - pad.b);
+const chemin = (vals: number[]) => vals.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+const ticks: number[] = [];
+for (let v = ymin; v <= ymax; v += 500) ticks.push(v);
+const misEnAvant = series.filter((s) => s.couleur);
+const contexte = series.filter((s) => !s.couleur);
+const fmt = (v: number) => v.toLocaleString('fr-FR');
+---
+<svg class="graphe" viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="lyon-titre lyon-desc" preserveAspectRatio="xMidYMid meet">
+  <title id="lyon-titre">Prix médian au mètre carré des appartements par arrondissement de Lyon, 2023 à 2025</title>
+  <desc id="lyon-desc">Neuf courbes en baisse. Les trois mises en avant : Lyon 6e, le plus cher, Lyon 1er, la plus forte baisse, et Lyon 9e, le moins cher. Les données complètes sont dans le tableau sous le graphique.</desc>
+  {ticks.map((t) => (
+    <g>
+      <line x1={pad.l} x2={W - pad.r} y1={y(t)} y2={y(t)} class="grille" />
+      <text x={pad.l - 8} y={y(t) + 4} class="axe" text-anchor="end">{fmt(t)}</text>
+    </g>
+  ))}
+  {annees.map((a, i) => <text x={x(i)} y={H - 12} class="axe" text-anchor="middle">{a}</text>)}
+  {contexte.map((s) => <path d={chemin(s.valeurs)} class="ligne contexte"><title>{s.nom} : {s.valeurs.map(fmt).join(' → ')} € / m²</title></path>)}
+  {misEnAvant.map((s, i) => (
+    <g style={`--delay: ${0.25 + i * 0.35}s`}>
+      <path d={chemin(s.valeurs)} class="ligne trace" pathLength="1" style={`stroke: ${s.couleur}`} />
+      {s.valeurs.map((v, j) => (
+        <circle cx={x(j)} cy={y(v)} r="4.5" class="point" style={`fill: ${s.couleur}`}><title>{s.nom}, {annees[j]} : {fmt(v)} € / m²</title></circle>
+      ))}
+      <text x={x(annees.length - 1) + 10} y={y(s.valeurs[s.valeurs.length - 1]) + 4} class="etiquette">{s.nom} · {fmt(s.valeurs[s.valeurs.length - 1])}</text>
+    </g>
+  ))}
+</svg>
+<details class="donnees">
+  <summary>Voir les données</summary>
+  <table>
+    <thead><tr><th>Arrondissement</th>{annees.map((a) => <th>{a}</th>)}<th>Évolution</th></tr></thead>
+    <tbody>
+      {series.map((s) => (
+        <tr><td>{s.nom}</td>{s.valeurs.map((v) => <td>{fmt(v)} €</td>)}<td>{((s.valeurs[2] / s.valeurs[0] - 1) * 100).toFixed(1).replace('.', ',')} %</td></tr>
+      ))}
+    </tbody>
+  </table>
+</details>

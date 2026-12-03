@@ -1,0 +1,20 @@
+# source: https://openclassrooms.com/fr/paths/data-analyst
+# a_verifier: fiche rédigée de mémoire au lancement : durée, CPF, niveau du titre RNCP à confirmer.
+nom: Parcours Data Analyst
+organisme: OpenClassrooms
+url: https://openclassrooms.com/fr/paths/data-analyst
+type: formation-continue
+modalite: distanciel
+villes: []
+duree: Environ 12 mois à temps partiel, à son rythme
+# duree_semaines dérivée du champ duree (12 mois × 52/12), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 52
+cpf: true
+niveau_entree: Bac +2 ou expérience équivalente
+diplome: Titre RNCP de niveau 6
+metiers: [data-analyst]
+resume: >-
+  Parcours en ligne à base de projets, avec un mentor hebdomadaire. Accessible en alternance
+  ou en formation continue, avec un accent sur SQL, Python, la visualisation et la restitution.
+partenaire: false
+ajoute_le: 2026-11-06

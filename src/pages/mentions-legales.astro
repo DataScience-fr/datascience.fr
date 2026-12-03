@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import { filAriane } from '../lib/jsonld';
+const maj = 'novembre 2026';
+---
+<Base title="Mentions légales" description="Éditeur, directeur de la publication, hébergeur et conditions de réutilisation des contenus et des données de datascience.fr." og="a-propos" jsonLd={filAriane([{ nom: 'Mentions légales', path: '/mentions-legales' }])}>
+  <div class="prose">
+    <h1>Mentions légales</h1>
+    <p class="muted">Conformément aux articles 6-III et 19 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique.</p>
+
+    <h2>Éditeur du site</h2>
+    <table>
+      <tbody>
+        <tr><th scope="row">Société</th><td>MayetCo, société par actions simplifiée au capital de 1 000 €</td></tr>
+        <tr><th scope="row">Siège social</th><td>8 Les Parodelles, 03250 Le Mayet-de-Montagne, France</td></tr>
+        <tr><th scope="row">Immatriculation</th><td>RCS Cusset 920 330 420 · SIRET 920 330 420 00018</td></tr>
+        <tr><th scope="row">TVA intracommunautaire</th><td>FR53920330420</td></tr>
+        <tr><th scope="row">Directeur de la publication</th><td>François Fournier</td></tr>
+        <tr><th scope="row">Contact</th><td><a href="mailto:contact@datascience.fr">contact@datascience.fr</a>, ou par ticket sur <a href="https://github.com/DataScience-fr/datascience.fr/issues">le dépôt du site</a>.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Hébergeur</h2>
+    <table>
+      <tbody>
+        <tr><th scope="row">Société</th><td>o2switch SAS</td></tr>
+        <tr><th scope="row">Adresse</th><td>222-224 boulevard Gustave Flaubert, 63000 Clermont-Ferrand, France</td></tr>
+        <tr><th scope="row">Site</th><td><a href="https://www.o2switch.fr/">o2switch.fr</a></td></tr>
+      </tbody>
+    </table>
+    <p>Le site est statique et hébergé en France. Le service d’abonnement par e-mail est opéré par l’éditeur sur sa propre instance (voir la <a href="/confidentialite">page de confidentialité</a>).</p>
+
+    <h2>Propriété intellectuelle et réutilisation</h2>
+    <ul>
+      <li><strong>Contenus rédactionnels</strong> (articles, tutoriels, fiches) : publiés sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">Creative Commons Attribution, Partage dans les mêmes conditions 4.0 (CC BY-SA 4.0)</a>. Vous pouvez les reproduire, les adapter et les diffuser, y compris à des fins commerciales, à condition de citer datascience.fr, d’indiquer les modifications, et de publier les œuvres dérivées sous la même licence.</li>
+      <li><strong>Données produites par le site</strong> (catalogue des formations, index des jeux de données, indicateurs) : publiées sous <a href="https://www.etalab.gouv.fr/licence-ouverte-open-licence/">Licence Ouverte 2.0</a>. Réutilisation libre, y compris commerciale, avec mention de la source.</li>
+      <li><strong>Données publiques réutilisées</strong> dans les tutoriels : chaque fiche de jeu de données indique son producteur et sa licence. Les résultats présentés sont des calculs de l’éditeur, qui n’engagent pas les producteurs.</li>
+      <li><strong>Code source du site</strong> : publié sur <a href="https://github.com/DataScience-fr/datascience.fr">GitHub</a> sous licence <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU AGPL-3.0</a>. Toute version modifiée mise à disposition en ligne doit publier son code source.</li>
+      <li>Les noms, marques et logos des organismes de formation, éditeurs et producteurs de données cités appartiennent à leurs titulaires. Leur mention n’implique aucun partenariat, sauf indication explicite conformément à la <a href="/a-propos">charte éditoriale</a>.</li>
+    </ul>
+
+    <h2>Responsabilité</h2>
+    <p>
+      Les informations publiées, en particulier dans le comparateur de formations, sont vérifiées
+      avec soin mais peuvent comporter des erreurs ou être dépassées. Chaque fiche renvoie vers la
+      source officielle, qui fait foi. L’éditeur ne saurait être tenu responsable de l’usage fait
+      des contenus, des résultats des tutoriels ou des sites tiers vers lesquels le site renvoie.
+      Toute erreur peut être signalée par ticket sur le dépôt du site.
+    </p>
+
+    <h2>Droit applicable</h2>
+    <p>Les présentes mentions sont soumises au droit français. En cas de litige, et après tentative de résolution amiable, les tribunaux français sont seuls compétents.</p>
+    <p class="muted small">Dernière mise à jour : {maj}.</p>
+  </div>
+</Base>

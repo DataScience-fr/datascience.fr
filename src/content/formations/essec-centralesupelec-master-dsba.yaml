@@ -1,0 +1,24 @@
+# source: https://www.essec.edu/en/program/mscs/master-data-sciences-business-analytics/
+# source: https://www.centralesupelec.fr/programmes/msc-datasciences-and-business-analytics
+# a_verifier: numéro RNCP non affiché ; la page ESSEC donne Cergy comme campus principal et la page CentraleSupélec le campus Paris Sébastienne-Guyot, avec un trimestre optionnel à Singapour
+# prix_eur : frais de scolarité TTC pour la promotion 2026, parcours en 1 an (M2), citoyens UE ; 34 740 € hors UE ; parcours en 2 ans (M1 + M2) : 46 630 € UE et 49 930 € hors UE (page CentraleSupélec)
+nom: Master in Data Sciences & Business Analytics (DSBA)
+organisme: ESSEC Business School et CentraleSupélec
+url: https://www.essec.edu/en/program/mscs/master-data-sciences-business-analytics/
+type: master
+modalite: presentiel
+villes: [Paris, Cergy]
+duree: 1 an (M2) ou 2 ans (M1 + M2) selon le niveau d'entrée, à temps plein
+# duree_semaines dérivée du champ duree (1 an(s) × 52), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 52
+prix_eur: 31540
+niveau_entree: Bac +3 ou Bac +4 en ingénierie, sciences, mathématiques, statistiques, gestion ou économie ; test de management (GMAT, GRE ou Tage Mage) et test d'anglais exigés
+diplome: Diplôme Bac +5 conférant le grade de master
+metiers: [data-scientist, data-analyst]
+resume: >-
+  Programme conjoint d'une école de commerce et d'une école d'ingénieurs, enseigné en anglais,
+  qui combine data science, business analytics et stratégie numérique. Le cursus comprend
+  des spécialisations (finance, santé, conseil notamment), un stage obligatoire d'au moins
+  quatre mois en M2 et des options de double diplôme avec Columbia ou Berkeley.
+partenaire: false
+ajoute_le: 2026-11-06

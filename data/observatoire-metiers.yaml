@@ -1,0 +1,23 @@
+# Métiers suivis par l'observatoire, codes ROME 4.0 (vérifiés dans l'API ROME 4.0 – Métiers de
+# France Travail, novembre 2026). Ajouter un métier est une décision éditoriale.
+# famille : regroupement affiché sur le site.
+
+metiers:
+  - { code: M1405, libelle: Data scientist, famille: science-ia }
+  - { code: M1889, libelle: Ingénieur en intelligence artificielle, famille: science-ia }
+  - { code: M1414, libelle: Ingénieur statisticien, famille: science-ia }
+  - { code: K2403, libelle: Biostatisticien, famille: science-ia }
+  - { code: M1811, libelle: Data engineer, famille: ingenierie }
+  - { code: M1868, libelle: Architecte base de données, famille: ingenierie }
+  - { code: M1894, libelle: Gestionnaire de base de données, famille: ingenierie }
+  - { code: M1419, libelle: Data analyst, famille: analyse-bi }
+  - { code: M1851, libelle: Analyste décisionnel (BI), famille: analyse-bi }
+  - { code: M1872, libelle: Consultant décisionnel (BI), famille: analyse-bi }
+  - { code: M1824, libelle: Développeur décisionnel (BI), famille: analyse-bi }
+  - { code: M1423, libelle: Chief Data Officer, famille: pilotage }
+
+familles:
+  science-ia: Data science et IA
+  ingenierie: Ingénierie des données
+  analyse-bi: Analyse et décisionnel
+  pilotage: Pilotage des données

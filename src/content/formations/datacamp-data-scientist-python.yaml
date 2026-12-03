@@ -1,0 +1,19 @@
+# source: https://www.datacamp.com/tracks/data-scientist-in-python
+# a_verifier: accès par abonnement Premium, affiché 28 $ par mois facturé annuellement sur
+#   https://www.datacamp.com/pricing (pas de prix en euros affiché) ; la page du parcours indique
+#   « 9 Courses » et « View All 11 Track Items » (projets inclus).
+nom: Data Scientist in Python (career track)
+organisme: DataCamp
+url: https://www.datacamp.com/tracks/data-scientist-in-python
+type: mooc
+modalite: distanciel
+duree: Environ 26 heures (9 cours), à son rythme
+niveau_entree: Parcours « Associate Data Scientist in Python » de DataCamp supposé acquis
+metiers: [data-scientist]
+resume: >-
+  Parcours en ligne de DataCamp, en anglais, qui enchaîne neuf cours allant de la manipulation de
+  données à l'apprentissage automatique, avec du prétraitement, du SQL et Git pour les projets de
+  science des données. Il prépare à la certification « Data Scientist in Python » de DataCamp.
+  Accessible par abonnement Premium, facturé annuellement.
+partenaire: false
+ajoute_le: 2026-11-06

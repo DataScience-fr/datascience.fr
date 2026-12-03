@@ -1,0 +1,21 @@
+# source: https://www.ip-paris.fr/education/masters/mention-mathematiques-appliquees-statistique/master-year-2-data-science
+# a_verifier: droits d'inscription non affichés sur la page (renvoi vers une page dédiée, montant variable chaque année) ; la page décrit le master complet (M1 + M2) bien que son URL porte sur le M2
+nom: Master Data Science (mention Mathématiques appliquées, statistique)
+organisme: Institut Polytechnique de Paris
+url: https://www.ip-paris.fr/education/masters/mention-mathematiques-appliquees-statistique/master-year-2-data-science
+type: master
+modalite: presentiel
+villes: [Palaiseau]
+duree: 2 ans (M1 + M2), 120 ECTS, à temps plein
+# duree_semaines dérivée du champ duree (2 an(s) × 52), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 104
+niveau_entree: Licence en mathématiques ou domaine proche pour le M1 ; première année de master en mathématiques pour le M2 ; anglais et français requis
+diplome: Diplôme national de master, mention Mathématiques appliquées, statistique
+metiers: [data-scientist, data-analyst, ml-engineer]
+resume: >-
+  Master en deux ans sur le campus de Palaiseau, coordonné depuis l'École polytechnique et
+  enseigné principalement en anglais. Le M1 est un tronc commun de mathématiques appliquées et
+  de statistique ; le M2 Data Science propose une orientation recherche ou industrie, avec un
+  stage d'au moins 16 semaines. Environ un quart des diplômés poursuivent en doctorat.
+partenaire: false
+ajoute_le: 2026-11-06

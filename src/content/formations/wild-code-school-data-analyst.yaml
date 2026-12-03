@@ -1,0 +1,24 @@
+# source: https://www.wildcodeschool.com/formations-data/formation-data-analyst (consultée le 2026-11-06)
+# source: https://www.wildcodeschool.com/formations-data/formation-data-analyst-a-distance (version à distance)
+# a_verifier: numéro RNCP non indiqué sur la page ; une autre version de la page mentionne un titre « en cours d'enregistrement »
+# a_verifier: prix non affiché (« consulter le tarif ») ; nombre d'heures non indiqué ; page datée du 04/01/2024
+nom: Formation Data Analyst
+organisme: Wild Code School
+url: https://www.wildcodeschool.com/formations-data/formation-data-analyst
+type: bootcamp
+modalite: hybride
+villes: [Bordeaux, Lille, Lyon, Nantes, Paris, Toulouse]
+duree: 5 mois à temps plein
+# duree_semaines dérivée du champ duree (5 mois × 52/12), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 22
+cpf: true
+niveau_entree: Sans prérequis de diplôme, aisance avec les tableurs et bases en programmation, mathématiques et statistiques recommandées
+diplome: Titre « Data Analyst » de la Wild Code School, niveau 6 (RNCP)
+metiers: [data-analyst]
+resume: >-
+  Bootcamp de 5 mois organisé autour de la collecte de données (SQL, API, web scraping), de leur
+  traitement en Python, de la modélisation avec scikit-learn et de la visualisation avec Power BI.
+  Proposé sur six campus en France ou à distance, avec des projets d'équipe et des points mensuels
+  à la place des examens.
+partenaire: false
+ajoute_le: 2026-11-06

@@ -1,0 +1,152 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import FeedLinks from '../../components/FeedLinks.astro';
+import { TYPES, MODALITES, METIERS, prix } from '../../lib/formations';
+import { catalogueFormations } from '../../lib/jsonld';
+
+const formations = (await getCollection('formations')).sort((a, b) => a.data.nom.localeCompare(b.data.nom, 'fr'));
+const partenaires = formations.filter((f) => f.data.partenaire).length;
+---
+<Base title="Comparateur de formations data" description="Toutes les formations data science, data analyst et data engineer en France, comparées sur des critères publics : durée, prix, modalité, CPF." feed="/formations/feed.xml" jsonLd={catalogueFormations(formations.length)} og="formations">
+  <h1>Comparateur de formations data en France</h1>
+  <p class="lead muted">
+    Bootcamps, masters, MOOC et certifications, comparés sur les mêmes critères. Toute formation
+    peut être listée, partenaire ou non ; les partenariats sont signalés et n’influencent pas
+    l’ordre. Le catalogue est <a href="/formations/formations.json">téléchargeable</a> sous Licence Ouverte.
+  </p>
+  <FeedLinks feed="/formations/feed.xml" label="nouvelles fiches" />
+
+  <form class="filters" id="filtres" aria-label="Filtrer les formations">
+    <label>Type
+      <select name="type"><option value="">Tous</option>{Object.entries(TYPES).map(([k, v]) => <option value={k}>{v}</option>)}</select>
+    </label>
+    <label>Modalité
+      <select name="modalite"><option value="">Toutes</option>{Object.entries(MODALITES).map(([k, v]) => <option value={k}>{v}</option>)}</select>
+    </label>
+    <label>Métier visé
+      <select name="metier"><option value="">Tous</option>{Object.entries(METIERS).map(([k, v]) => <option value={k}>{v}</option>)}</select>
+    </label>
+    <label>Financement CPF
+      <select name="cpf"><option value="">Indifférent</option><option value="oui">Éligible</option></select>
+    </label>
+    <label>Recherche
+      <input type="search" name="q" placeholder="nom, organisme, ville" />
+    </label>
+    <span class="small muted" id="compteur">{formations.length} formations</span>
+  </form>
+
+  <div class="table-wrap">
+    <table id="tableau">
+      <thead>
+        <tr>
+          <th scope="col" aria-sort="ascending"><button type="button" class="tri" data-cle="nom" data-type="texte">Formation</button></th>
+          <th scope="col"><button type="button" class="tri" data-cle="organisme" data-type="texte">Organisme</button></th>
+          <th scope="col"><button type="button" class="tri" data-cle="type" data-type="texte">Type</button></th>
+          <th scope="col"><button type="button" class="tri" data-cle="modalite" data-type="texte">Modalité</button></th>
+          <th scope="col"><button type="button" class="tri" data-cle="duree" data-type="nombre" title="Tri par durée en semaines, quand elle est connue">Durée</button></th>
+          <th scope="col"><button type="button" class="tri" data-cle="prix" data-type="nombre">Prix</button></th>
+          <th scope="col"><button type="button" class="tri" data-cle="cpf" data-type="texte">CPF</button></th>
+        </tr>
+      </thead>
+      <tbody>
+        {formations.map((f) => (
+          <tr
+            data-type={f.data.type}
+            data-modalite={f.data.modalite}
+            data-metiers={f.data.metiers.join(' ')}
+            data-cpf={f.data.cpf ? 'oui' : 'non'}
+            data-texte={[f.data.nom, f.data.organisme, ...f.data.villes].join(' ').toLowerCase()}
+            data-tri-nom={f.data.nom}
+            data-tri-organisme={f.data.organisme}
+            data-tri-type={TYPES[f.data.type]}
+            data-tri-modalite={MODALITES[f.data.modalite]}
+            data-tri-duree={f.data.duree_semaines ?? ''}
+            data-tri-prix={f.data.prix_eur ?? ''}
+            data-tri-cpf={f.data.cpf === undefined ? 'zz' : f.data.cpf ? 'oui' : 'non'}
+          >
+            <td><a href={`/formations/${f.id}`}>{f.data.nom}</a>{f.data.partenaire && <> <span class="tag badge-partenaire" title="Partenariat commercial déclaré">partenaire</span></>}</td>
+            <td>{f.data.organisme}</td>
+            <td>{TYPES[f.data.type]}</td>
+            <td>{MODALITES[f.data.modalite]}{f.data.villes.length > 0 && <span class="small muted"><br />{f.data.villes.join(', ')}</span>}</td>
+            <td>{f.data.duree ?? <span class="muted">non communiquée</span>}</td>
+            <td>{prix(f.data.prix_eur)}</td>
+            <td>{f.data.cpf === undefined ? '?' : f.data.cpf ? 'oui' : 'non'}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="small muted">{partenaires} fiche{partenaires > 1 ? 's' : ''} sur {formations.length} relève{partenaires > 1 ? 'nt' : ''} d’un partenariat déclaré. Prix indicatifs, à vérifier auprès de l’organisme.</p>
+
+  <script>
+    // Filtrage côté navigateur, sans dépendance. Sans JavaScript, la table complète s'affiche.
+    const form = document.getElementById('filtres') as HTMLFormElement;
+    const rows = Array.from(document.querySelectorAll<HTMLTableRowElement>('#tableau tbody tr'));
+    const compteur = document.getElementById('compteur')!;
+    function applique() {
+      const d = new FormData(form);
+      const type = String(d.get('type') ?? '');
+      const modalite = String(d.get('modalite') ?? '');
+      const metier = String(d.get('metier') ?? '');
+      const cpf = String(d.get('cpf') ?? '');
+      const q = String(d.get('q') ?? '').trim().toLowerCase();
+      let n = 0;
+      for (const r of rows) {
+        const ok =
+          (!type || r.dataset.type === type) &&
+          (!modalite || r.dataset.modalite === modalite) &&
+          (!metier || (r.dataset.metiers ?? '').split(' ').includes(metier)) &&
+          (!cpf || r.dataset.cpf === cpf) &&
+          (!q || (r.dataset.texte ?? '').includes(q));
+        r.hidden = !ok;
+        if (ok) n++;
+      }
+      compteur.textContent = `${n} formation${n > 1 ? 's' : ''}`;
+    }
+    form.addEventListener('input', applique);
+    form.addEventListener('submit', (e) => { e.preventDefault(); applique(); });
+    // Lien entrant du type /formations?metier=data-engineer (pages métier de l'observatoire).
+    const metierDemande = new URLSearchParams(location.search).get('metier');
+    const choixMetier = form.elements.namedItem('metier') as HTMLSelectElement | null;
+    if (metierDemande && choixMetier && Array.from(choixMetier.options).some((o) => o.value === metierDemande)) {
+      choixMetier.value = metierDemande;
+      applique();
+    }
+
+    // Tri par colonne : clic sur l'en-tête, second clic pour inverser. Les valeurs absentes vont en fin de liste.
+    const tbody = document.querySelector('#tableau tbody')!;
+    const boutons = Array.from(document.querySelectorAll<HTMLButtonElement>('#tableau th button.tri'));
+    const collator = new Intl.Collator('fr', { sensitivity: 'base', numeric: true });
+    function trie(cle: string, type: string, sens: 1 | -1) {
+      const lignes = Array.from(tbody.querySelectorAll<HTMLTableRowElement>('tr'));
+      lignes.sort((a, b) => {
+        const va = a.dataset[`tri${cle[0].toUpperCase()}${cle.slice(1)}`] ?? '';
+        const vb = b.dataset[`tri${cle[0].toUpperCase()}${cle.slice(1)}`] ?? '';
+        if (type === 'nombre') {
+          const na = va === '' ? Number.POSITIVE_INFINITY : Number(va);
+          const nb = vb === '' ? Number.POSITIVE_INFINITY : Number(vb);
+          if (na === nb) return collator.compare(a.dataset.triNom ?? '', b.dataset.triNom ?? '');
+          if (!Number.isFinite(na)) return 1;
+          if (!Number.isFinite(nb)) return -1;
+          return (na - nb) * sens;
+        }
+        const r = collator.compare(va, vb);
+        return r === 0 ? collator.compare(a.dataset.triNom ?? '', b.dataset.triNom ?? '') : r * sens;
+      });
+      for (const l of lignes) tbody.appendChild(l);
+      for (const b of boutons) {
+        const th = b.parentElement!;
+        if (b.dataset.cle === cle) th.setAttribute('aria-sort', sens === 1 ? 'ascending' : 'descending');
+        else th.removeAttribute('aria-sort');
+      }
+    }
+    for (const b of boutons) {
+      b.addEventListener('click', () => {
+        const th = b.parentElement!;
+        const sens: 1 | -1 = th.getAttribute('aria-sort') === 'ascending' ? -1 : 1;
+        trie(b.dataset.cle!, b.dataset.type!, sens);
+      });
+    }
+  </script>
+</Base>

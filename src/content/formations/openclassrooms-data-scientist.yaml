@@ -1,0 +1,19 @@
+# source: https://openclassrooms.com/fr/paths/1047-data-scientist-machine-learning (consultée le 2026-11-06)
+# a_verifier: durée non indiquée sur la page (d'autres pages OpenClassrooms évoquent 9 mois à temps plein ou 18 mois en alternance)
+# a_verifier: type : parcours en ligne mentoré, disponible en contrat de professionnalisation et d'apprentissage ; prix et CPF non mentionnés
+# a_verifier: la page écrit une fois « RNCP397775 », le numéro correct semble être RNCP 39775
+nom: Data Scientist Machine Learning
+organisme: OpenClassrooms
+url: https://openclassrooms.com/fr/paths/1047-data-scientist-machine-learning
+type: formation-continue
+modalite: distanciel
+niveau_entree: Diplôme de niveau 6 (Bac+3) en mathématiques, informatique, économie, finance ou data, ou niveau 5 avec deux ans d'expérience ; français B2
+diplome: Titre RNCP 39775 « Expert en ingénierie et science des données », niveau 7
+metiers: [data-scientist, ml-engineer]
+resume: >-
+  Parcours en ligne composé de treize projets professionnels couvrant la préparation des données en
+  Python, l'analyse exploratoire, le deep learning, le NLP, le déploiement de modèles sur le cloud et
+  le MLOps. Un mentor professionnel accompagne l'apprenant tout au long de la formation. Accessible en
+  contrat de professionnalisation ou d'apprentissage.
+partenaire: false
+ajoute_le: 2026-11-06

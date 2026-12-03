@@ -1,0 +1,11 @@
+# Dépendances pour exécuter et convertir les notebooks des tutoriels.
+# pip install -r notebooks/requirements.txt
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.9
+pyarrow>=16
+jupyter-core
+nbformat
+nbclient
+nbconvert
+ipykernel

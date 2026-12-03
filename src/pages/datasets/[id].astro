@@ -1,0 +1,42 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { formatDate } from '../../lib/site';
+import { dataset, filAriane } from '../../lib/jsonld';
+
+export async function getStaticPaths() {
+  const datasets = await getCollection('datasets', ({ data }) => !data.draft);
+  return datasets.map((d) => ({ params: { id: d.id }, props: { entry: d } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const tutoriels = await getCollection('tutoriels', ({ data }) => !data.draft && data.datasets.includes(entry.id));
+const path = `/datasets/${entry.id}`;
+const jsonLd = [
+  dataset({ path, ...entry.data }),
+  filAriane([{ nom: 'Jeux de données', path: '/datasets' }, { nom: entry.data.title, path }]),
+];
+---
+<Base title={entry.data.title} description={entry.data.description} type="article" feed="/datasets/feed.xml" feedTitle="Jeux de données" jsonLd={jsonLd} og={`datasets/${entry.id}`}>
+  <article class="prose">
+    <h1>{entry.data.title}</h1>
+    <table>
+      <tbody>
+        <tr><th scope="row">Producteur</th><td>{entry.data.producteur}</td></tr>
+        <tr><th scope="row">Source</th><td><a href={entry.data.url} rel="noopener" data-umami-event="dataset-source">{entry.data.url}</a></td></tr>
+        <tr><th scope="row">Licence</th><td>{entry.data.licence}</td></tr>
+        {entry.data.formats.length > 0 && <tr><th scope="row">Formats</th><td>{entry.data.formats.join(', ')}</td></tr>}
+        {entry.data.volume && <tr><th scope="row">Volume</th><td>{entry.data.volume}</td></tr>}
+        <tr><th scope="row">Niveau</th><td>{entry.data.niveau}</td></tr>
+        <tr><th scope="row">Fiche mise à jour</th><td>{formatDate(entry.data.updatedDate ?? entry.data.pubDate)}</td></tr>
+      </tbody>
+    </table>
+    <Content />
+    {tutoriels.length > 0 && (
+      <section>
+        <h2>Tutoriels qui utilisent ces données</h2>
+        <ul>{tutoriels.map((t) => <li><a href={`/tutoriels/${t.id}`}>{t.data.title}</a></li>)}</ul>
+      </section>
+    )}
+  </article>
+</Base>

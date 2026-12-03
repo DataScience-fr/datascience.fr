@@ -1,0 +1,26 @@
+# source: https://www.jedha.co/formations/formation-data-scientist (consultée le 2026-11-06)
+# a_verifier: prix affiché « 7 500 € » sans mention HT/TTC ; certification optionnelle facturée 300 € en sus
+# a_verifier: seuls les blocs 2 et 3 du titre RNCP 41993 sont visés (validation partielle)
+# a_verifier: la page liste aussi des campus hors France (Bruxelles, Genève, Lausanne, Luxembourg), non repris ici
+# a_verifier: duree_semaines non renseignée (la page indique « 3 mois », sessions d'environ 14 semaines)
+nom: Formation Data Scientist (niveau Fullstack)
+organisme: Jedha
+url: https://www.jedha.co/formations/formation-data-scientist
+type: bootcamp
+modalite: hybride
+villes: [Bordeaux, Lille, Lyon, Marseille, Montpellier, Nantes, Paris, Rennes, Strasbourg, Toulouse]
+duree: 450 heures, 3 mois à temps plein ou 7 mois à temps partiel
+# duree_semaines dérivée du champ duree (3 mois × 52/12), pour le tri du comparateur ; durée de la première modalité citée.
+duree_semaines: 13
+prix_eur: 7500 # HT/TTC non précisé sur la page
+cpf: true
+niveau_entree: Bases de Python et diplôme de niveau 6 (Bac+3/4) attendus, admission possible sur test et entretien
+diplome: Blocs 2 et 3 du titre RNCP 41993 « Architecte en intelligence artificielle », niveau 7
+metiers: [data-scientist, ml-engineer]
+resume: >-
+  Formation de 450 heures couvrant la programmation Python, l'analyse exploratoire, l'infrastructure
+  data, le machine learning, le deep learning, l'IA générative et l'AI engineering, avec un projet final.
+  Proposée à temps plein sur 3 mois, à distance ou sur campus, ou à temps partiel sur 7 mois en ligne.
+  Les cours sont en français et les ressources en anglais.
+partenaire: false
+ajoute_le: 2026-11-06

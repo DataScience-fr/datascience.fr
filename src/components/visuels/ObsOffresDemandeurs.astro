@@ -1,0 +1,63 @@
+---
+/** Barres groupées : offres sur douze mois et demandeurs inscrits, quatre métiers. Données de l'observatoire. */
+import { barres } from '../../data/visuels/observatoire';
+const COUL = { offres: '#0ea5c4', demandeurs: '#d97706' };
+const W = 640, H = 340;
+const pad = { l: 58, r: 16, t: 34, b: 56 };
+const vmax = Math.ceil(Math.max(...barres.flatMap((b) => [b.offres, b.demandeurs])) / 2000) * 2000;
+const y = (v: number) => pad.t + (1 - v / vmax) * (H - pad.t - pad.b);
+const slot = (W - pad.l - pad.r) / barres.length;
+const larg = slot * 0.3;
+const ticks = Array.from({ length: vmax / 2000 + 1 }, (_, i) => i * 2000);
+const fmt = (v: number) => v.toLocaleString('fr-FR');
+/** Coupe un libellé en deux lignes au plus, au mot le plus proche du milieu. */
+function lignes(t: string): string[] {
+  if (t.length <= 16) return [t];
+  const mots = t.split(' ');
+  let best = 1, ecart = Infinity;
+  for (let i = 1; i < mots.length; i++) {
+    const e = Math.abs(mots.slice(0, i).join(' ').length - mots.slice(i).join(' ').length);
+    if (e < ecart) { ecart = e; best = i; }
+  }
+  return [mots.slice(0, best).join(' '), mots.slice(best).join(' ')];
+}
+---
+<svg class="graphe" viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="od-titre od-desc" preserveAspectRatio="xMidYMid meet">
+  <title id="od-titre">Offres d’emploi sur douze mois et demandeurs d’emploi inscrits, par métier</title>
+  <desc id="od-desc">{barres.map((b) => `${b.nom} : ${fmt(b.offres)} offres pour ${fmt(b.demandeurs)} demandeurs`).join(' ; ')}. Les données sont dans le tableau sous le graphique.</desc>
+  <g class="legende">
+    <rect x={pad.l} y="8" width="12" height="12" rx="2" style={`fill:${COUL.offres}`} /><text x={pad.l + 18} y="18" class="axe">Offres sur 12 mois</text>
+    <rect x={pad.l + 190} y="8" width="12" height="12" rx="2" style={`fill:${COUL.demandeurs}`} /><text x={pad.l + 208} y="18" class="axe">Demandeurs inscrits</text>
+  </g>
+  {ticks.map((t) => (
+    <g>
+      <line x1={pad.l} x2={W - pad.r} y1={y(t)} y2={y(t)} class={t === 0 ? 'axe-zero' : 'grille'} />
+      <text x={pad.l - 8} y={y(t) + 4} class="axe" text-anchor="end">{fmt(t)}</text>
+    </g>
+  ))}
+  {barres.map((b, i) => {
+    const x0 = pad.l + i * slot + (slot - 2 * larg - 4) / 2;
+    return (
+      <g style={`--delay: ${0.15 + i * 0.15}s`}>
+        {(['offres', 'demandeurs'] as const).map((k, j) => (
+          <g>
+            <rect x={x0 + j * (larg + 4)} y={y(b[k])} width={larg} height={y(0) - y(b[k])} rx="3" class="barre" style={`fill:${COUL[k]}; transform-origin: 0 ${y(0)}px`}>
+              <title>{b.nom} : {fmt(b[k])} {k === 'offres' ? 'offres sur douze mois' : 'demandeurs inscrits'}</title>
+            </rect>
+            <text x={x0 + j * (larg + 4) + larg / 2} y={y(b[k]) - 6} class="etiquette" text-anchor="middle">{fmt(b[k])}</text>
+          </g>
+        ))}
+        <text x={pad.l + i * slot + slot / 2} y={H - 34} class="axe" text-anchor="middle">
+          {lignes(b.nom).map((l, k) => <tspan x={pad.l + i * slot + slot / 2} dy={k ? 14 : 0}>{l}</tspan>)}
+        </text>
+      </g>
+    );
+  })}
+</svg>
+<details class="donnees">
+  <summary>Voir les données</summary>
+  <table>
+    <thead><tr><th>Métier</th><th>Offres sur 12 mois</th><th>Demandeurs inscrits</th></tr></thead>
+    <tbody>{barres.map((b) => <tr><td>{b.nom}</td><td>{fmt(b.offres)}</td><td>{fmt(b.demandeurs)}</td></tr>)}</tbody>
+  </table>
+</details>

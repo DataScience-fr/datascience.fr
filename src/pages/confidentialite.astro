@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import { filAriane } from '../lib/jsonld';
+const maj = 'novembre 2026';
+---
+<Base title="Confidentialité" description="Ce que datascience.fr collecte, et ce qu’il ne collecte pas : pas de cookies, mesure d’audience anonyme auto-hébergée, abonnements par e-mail en double consentement." og="a-propos" jsonLd={filAriane([{ nom: 'Confidentialité', path: '/confidentialite' }])}>
+  <div class="prose">
+    <h1>Confidentialité</h1>
+    <p class="lead">Le site ne dépose aucun cookie, ne charge aucune ressource depuis un domaine tiers et ne vend rien sur vos données. Voici précisément ce qui est collecté, pourquoi, et par qui.</p>
+
+    <h2>Mesure d’audience</h2>
+    <p>
+      Le site utilise <a href="https://umami.is/">Umami</a>, un outil de mesure d’audience libre, hébergé
+      par l’éditeur. Il ne dépose pas de cookie et ne construit pas de profil : il compte les pages
+      vues, les pays et les sources de visite, et enregistre quelques événements anonymes, comme un
+      clic vers le site d’un organisme de formation. L’adresse IP n’est pas conservée. Ces
+      statistiques agrégées servent à savoir quelles pages sont utiles et, le cas échéant, à
+      documenter les partenariats conformément à la <a href="/a-propos">charte éditoriale</a>.
+      Aucun consentement n’est requis pour ce type de mesure, exemptée par la CNIL.
+    </p>
+
+    <h2>Abonnement par e-mail</h2>
+    <p>
+      Les abonnements aux flux du site passent par <a href="https://github.com/Feednotice/feednotice">Feednotice</a>,
+      un service libre que l’éditeur fait tourner sur sa propre instance, sans compte ni mot de passe.
+      Votre adresse est enregistrée uniquement après confirmation (double consentement), elle sert
+      exclusivement à vous envoyer les nouveautés à la cadence que vous avez choisie, et elle n’est
+      transmise à personne. Chaque e-mail contient un lien de désinscription en un clic ; l’adresse
+      est effacée avec sa dernière désinscription. Les demandes non confirmées sont supprimées
+      après quelques jours. La page de confidentialité de l’instance détaille les durées de
+      conservation.
+    </p>
+
+    <h2>Journaux du serveur</h2>
+    <p>
+      Comme tout hébergement, le serveur d’o2switch tient des journaux techniques (adresse IP,
+      page demandée, date) utilisés pour la sécurité et le bon fonctionnement, conservés pour une
+      durée limitée et jamais exploités à d’autres fins.
+    </p>
+
+    <h2>Liens sortants et contributions</h2>
+    <p>
+      La veille et les fiches renvoient vers des sites tiers, qui appliquent leurs propres règles.
+      Les contributions et signalements se font par tickets sur GitHub, où s’appliquent les
+      conditions de GitHub.
+    </p>
+
+    <h2>Vos droits</h2>
+    <p>
+      Conformément au règlement général sur la protection des données et à la loi Informatique et
+      Libertés, vous disposez d’un droit d’accès, de rectification et d’effacement des données qui
+      vous concernent, en pratique l’adresse e-mail d’un abonnement. Le lien de désinscription y
+      pourvoit ; pour toute autre demande, écrivez à <a href="mailto:contact@datascience.fr">contact@datascience.fr</a>.
+      Vous pouvez aussi saisir la CNIL.
+    </p>
+    <p class="muted small">Dernière mise à jour : {maj}.</p>
+  </div>
+</Base>

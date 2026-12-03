@@ -1,0 +1,54 @@
+---
+/**
+ * Le visuel d'ouverture de l'accueil : un résultat réel du site, animé à l'arrivée.
+ * La rotation se fait au build, par semaine ISO : le site est reconstruit chaque jour par
+ * le cron de veille, donc le visuel change de lui-même. Ajouter un visuel = un composant
+ * dans visuels/, ses données dans src/data/visuels/, et une entrée dans la liste ci-dessous.
+ */
+import { getCollection } from 'astro:content';
+import LyonPrixM2 from './visuels/LyonPrixM2.astro';
+import DecoteDpe from './visuels/DecoteDpe.astro';
+import ObsOffresDemandeurs from './visuels/ObsOffresDemandeurs.astro';
+import { meta as obs } from '../data/visuels/observatoire';
+import lyon from '../data/visuels/lyon-prix-m2.json';
+import dpe from '../data/visuels/dpe-decote.json';
+
+const VISUELS = [
+  { meta: lyon, Composant: LyonPrixM2 },
+  { meta: dpe, Composant: DecoteDpe },
+  { meta: obs, Composant: ObsOffresDemandeurs },
+];
+
+interface Props { force?: string }
+const { force } = Astro.props;
+
+function semaineIso(d: Date): number {
+  const date = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+  const day = date.getUTCDay() || 7;
+  date.setUTCDate(date.getUTCDate() + 4 - day);
+  const debut = new Date(Date.UTC(date.getUTCFullYear(), 0, 1));
+  return Math.ceil(((date.getTime() - debut.getTime()) / 86400000 + 1) / 7);
+}
+/** Un visuel n'entre en rotation que si la page vers laquelle il renvoie est publiée (pas de brouillon). */
+const publies = new Set([
+  '/observatoire',
+  ...(await getCollection('tutoriels', ({ data }) => !data.draft)).map((t) => `/tutoriels/${t.id}`),
+  ...(await getCollection('articles', ({ data }) => !data.draft)).map((a) => `/articles/${a.id}`),
+]);
+const disponibles = VISUELS.filter((v) => publies.has(v.meta.lien));
+const liste = disponibles.length ? disponibles : VISUELS;
+const index = force ? Math.max(0, liste.findIndex((v) => v.meta.id === force)) : semaineIso(new Date()) % liste.length;
+const { meta, Composant } = liste[index];
+const lienActif = publies.has(meta.lien);
+---
+<figure class="visuel">
+  <div class="visuel-tete">
+    <p class="visuel-chiffre"><strong>{meta.chiffre}</strong> <span>{meta.chiffre_legende}</span></p>
+    <p class="visuel-titre">{meta.titre}</p>
+  </div>
+  <Composant />
+  <figcaption>
+    <span class="muted small">{meta.source}.</span>
+    {lienActif ? <a href={meta.lien}>{meta.lien_texte}</a> : <span class="muted">Tutoriel à paraître.</span>}
+  </figcaption>
+</figure>

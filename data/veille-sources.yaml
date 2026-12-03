@@ -1,0 +1,99 @@
+# Sources de la rubrique Veille. Fichier relu par un humain : ajouter une source est une décision éditoriale.
+#
+# Champs :
+#   id        identifiant stable, en minuscules avec tirets
+#   nom       nom affiché
+#   url       adresse du flux RSS ou Atom
+#   site      page d'accueil, affichée dans la liste des sources
+#   themes    un ou plusieurs parmi : open-data, outils, ia, reglementation, metiers, recherche, actualite
+#   langue    fr ou en
+#   max_items nombre maximal d'items retenus par passage (défaut 10)
+#   mots_cles si présent, un item n'est retenu que si son titre ou son extrait contient l'un des mots (insensible à la casse)
+#   extrait   false pour n'afficher que le titre (sources de presse : titres et liens seulement)
+#   actif     false pour suspendre une source sans la supprimer
+
+sources:
+  - id: datagouv-nouveaux
+    nom: data.gouv.fr, nouveaux jeux de données
+    url: https://www.data.gouv.fr/api/1/datasets/recent.atom
+    site: https://www.data.gouv.fr/
+    themes: [open-data]
+    langue: fr
+    max_items: 6
+
+  - id: cnil
+    nom: CNIL
+    url: https://www.cnil.fr/fr/rss.xml
+    site: https://www.cnil.fr/
+    themes: [reglementation]
+    langue: fr
+    max_items: 5
+
+  - id: open-food-facts
+    nom: Open Food Facts, blog
+    url: https://blog.openfoodfacts.org/fr/feed
+    site: https://fr.openfoodfacts.org/
+    themes: [open-data]
+    langue: fr
+    max_items: 3
+
+  - id: scikit-learn
+    nom: scikit-learn, blog
+    url: https://blog.scikit-learn.org/feed.xml
+    site: https://scikit-learn.org/
+    themes: [outils]
+    langue: en
+    max_items: 3
+
+  - id: duckdb
+    nom: DuckDB, blog
+    url: https://duckdb.org/feed.xml
+    site: https://duckdb.org/
+    themes: [outils]
+    langue: en
+    max_items: 3
+
+  - id: posit-open-source
+    nom: Posit, blog open source
+    # Le flux du blog Quarto redirige vers celui de Posit Open Source (Quarto, Positron, mizu...).
+    url: https://opensource.posit.co/blog/index.xml
+    site: https://opensource.posit.co/blog/
+    themes: [outils]
+    langue: en
+    max_items: 3
+
+  - id: hugging-face
+    nom: Hugging Face, blog
+    url: https://huggingface.co/blog/feed.xml
+    site: https://huggingface.co/blog
+    themes: [ia]
+    langue: en
+    max_items: 4
+
+  - id: simon-willison
+    nom: Simon Willison, carnet
+    url: https://simonwillison.net/atom/everything/
+    site: https://simonwillison.net/
+    themes: [ia, outils]
+    langue: en
+    max_items: 4
+    mots_cles: [sql, python, duckdb, dataset, datasette, pandas, csv, parquet, notebook]
+
+  - id: actuia
+    nom: ActuIA
+    url: https://www.actuia.com/feed/
+    site: https://www.actuia.com/
+    themes: [actualite, ia]
+    langue: fr
+    max_items: 4
+    extrait: false
+
+  - id: lemagit
+    nom: LeMagIT
+    url: https://www.lemagit.fr/rss/ContentSyndication.xml
+    site: https://www.lemagit.fr/
+    themes: [actualite]
+    langue: fr
+    max_items: 4
+    extrait: false
+    mots_cles: [data, données, IA, intelligence artificielle, machine learning, analytics]

@@ -1,0 +1,72 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import FeedLinks from '../../components/FeedLinks.astro';
+
+const datasets = (await getCollection('datasets', ({ data }) => !data.draft)).sort((a, b) => a.data.title.localeCompare(b.data.title, 'fr'));
+const themes = [...new Set(datasets.flatMap((d) => d.data.themes))].sort((a, b) => a.localeCompare(b, 'fr'));
+const producteurs = [...new Set(datasets.map((d) => d.data.producteur))].sort((a, b) => a.localeCompare(b, 'fr'));
+const NIVEAUX: Record<string, string> = { debutant: 'Débutant', intermediaire: 'Intermédiaire', avance: 'Avancé' };
+---
+<Base title="Jeux de données" description="Des jeux de données ouvertes françaises choisis et documentés pour apprendre la data science." feed="/datasets/feed.xml" og="datasets">
+  <h1>Jeux de données</h1>
+  <p class="lead muted">Un catalogue de données ouvertes françaises, triées par thème et par niveau, avec ce qu’il faut savoir avant de les charger. L’index est lui-même publié en données ouvertes.</p>
+  <FeedLinks feed="/datasets/feed.xml" label="catalogue" />
+
+  <form class="filters" id="filtres" aria-label="Filtrer le catalogue">
+    <label>Thème
+      <select name="theme"><option value="">Tous</option>{themes.map((t) => <option value={t}>{t}</option>)}</select>
+    </label>
+    <label>Niveau
+      <select name="niveau"><option value="">Tous</option>{Object.entries(NIVEAUX).map(([k, v]) => <option value={k}>{v}</option>)}</select>
+    </label>
+    <label>Producteur
+      <select name="producteur"><option value="">Tous</option>{producteurs.map((pr) => <option value={pr}>{pr}</option>)}</select>
+    </label>
+    <label>Recherche
+      <input type="search" name="q" placeholder="titre, mot-clé" />
+    </label>
+    <span class="small muted" id="compteur">{datasets.length} jeux de données</span>
+  </form>
+
+  <ul class="list" id="catalogue">
+    {datasets.map((d) => (
+      <li data-themes={d.data.themes.join('|')} data-niveau={d.data.niveau} data-producteur={d.data.producteur} data-texte={[d.data.title, d.data.description, ...d.data.tags, ...d.data.themes].join(' ').toLowerCase()}>
+        <h3><a href={`/datasets/${d.id}`}>{d.data.title}</a></h3>
+        <p>{d.data.description}</p>
+        <p class="small muted">
+          <span class="tag">{d.data.producteur}</span>
+          <span class="tag">{NIVEAUX[d.data.niveau]}</span>
+          {d.data.themes.map((t) => <span class="tag">{t}</span>)}
+          {d.data.formats.length > 0 && <span class="tag">{d.data.formats.join(', ')}</span>}
+        </p>
+      </li>
+    ))}
+  </ul>
+
+  <script>
+    const form = document.getElementById('filtres') as HTMLFormElement;
+    const rows = Array.from(document.querySelectorAll<HTMLLIElement>('#catalogue li'));
+    const compteur = document.getElementById('compteur')!;
+    function applique() {
+      const d = new FormData(form);
+      const theme = String(d.get('theme') ?? '');
+      const niveau = String(d.get('niveau') ?? '');
+      const producteur = String(d.get('producteur') ?? '');
+      const q = String(d.get('q') ?? '').trim().toLowerCase();
+      let n = 0;
+      for (const r of rows) {
+        const ok =
+          (!theme || (r.dataset.themes ?? '').split('|').includes(theme)) &&
+          (!niveau || r.dataset.niveau === niveau) &&
+          (!producteur || r.dataset.producteur === producteur) &&
+          (!q || (r.dataset.texte ?? '').includes(q));
+        r.hidden = !ok;
+        if (ok) n++;
+      }
+      compteur.textContent = `${n} jeu${n > 1 ? 'x' : ''} de données`;
+    }
+    form.addEventListener('input', applique);
+    form.addEventListener('submit', (e) => { e.preventDefault(); applique(); });
+  </script>
+</Base>

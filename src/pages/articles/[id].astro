@@ -1,0 +1,33 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { formatDate } from '../../lib/site';
+import { article, filAriane, glossaire } from '../../lib/jsonld';
+import { rendreGlossaire } from '../../lib/glossaire';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles', ({ data }) => !data.draft);
+  return articles.map((a) => ({ params: { id: a.id }, props: { entry: a } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const path = `/articles/${entry.id}`;
+const jsonLd: object[] = [
+  article({ path, ...entry.data }),
+  filAriane([{ nom: 'Articles', path: '/articles' }, { nom: entry.data.title, path }]),
+];
+const estGlossaire = entry.id.startsWith('glossaire') && !!entry.body;
+const glossaireRendu = estGlossaire ? rendreGlossaire(entry.body!) : null;
+if (glossaireRendu) jsonLd.push(glossaire(path, glossaireRendu.termes));
+---
+<Base title={entry.data.title} description={entry.data.description} type="article" feed="/articles/feed.xml" feedTitle="Articles" jsonLd={jsonLd} og={`articles/${entry.id}`}>
+  <article class="prose">
+    <h1>{entry.data.title}</h1>
+    <p class="article-meta">
+      Publié le <time datetime={entry.data.pubDate.toISOString()}>{formatDate(entry.data.pubDate)}</time>
+      {entry.data.updatedDate && <> · mis à jour le <time datetime={entry.data.updatedDate.toISOString()}>{formatDate(entry.data.updatedDate)}</time></>}
+      {entry.data.tags.map((t) => <span class="tag">{t}</span>)}
+    </p>
+    {glossaireRendu ? <Fragment set:html={glossaireRendu.html} /> : <Content />}
+  </article>
+</Base>

@@ -1,0 +1,25 @@
+# source: https://www.telecom-paris.fr/fr/masteres-specialises/formation-big-data
+# source: https://www.telecom-paris.fr/fr/masteres-specialises/formation-big-data/admission
+# a_verifier: type « master » choisi pour un Mastère Spécialisé (label CGE, niveau Bac +6), pas de valeur dédiée dans le schéma ; éligibilité CPF non mentionnée sur la page ; langue d'enseignement non précisée
+# prix_eur : frais de scolarité affichés pour 2025-2026, MOOC obligatoire et adhésion alumni inclus, hors frais de dossier de 90 €
+nom: Mastère Spécialisé Intelligence Artificielle – Expert Data & MLOps (ex-Big Data)
+organisme: Télécom Paris
+url: https://www.telecom-paris.fr/fr/masteres-specialises/formation-big-data
+type: mastere-specialise
+modalite: presentiel
+villes: [Palaiseau]
+duree: 13 à 15 mois, dont 10 mois de cours puis un stage de 4 à 6 mois
+# duree_semaines dérivée du champ duree (première modalité citée), pour le tri du comparateur.
+duree_semaines: 56
+prix_eur: 21100
+niveau_entree: Bac +5 (diplôme d'ingénieur CTI, master 2 ou diplôme d'école de management grade master) ou Bac +4 avec trois ans d'expérience professionnelle ; MOOC « Fondamentaux pour le Big Data » obligatoire
+diplome: Mastère Spécialisé accrédité CGE ; certification RNCP 40235 « Ingénieur en intelligence artificielle »
+metiers: [ai-engineer, data-scientist, ml-engineer, data-engineer, data-analyst]
+resume: >-
+  Mastère Spécialisé à temps plein sur le campus de Palaiseau, anciennement intitulé « Big
+  Data : gestion et analyse des données massives ». La formation couvre les architectures de
+  données, l'apprentissage automatique et le déploiement de modèles (MLOps), puis se termine
+  par un stage et une thèse professionnelle. Débouchés cités : data scientist, machine learning
+  engineer, ingénieur ou architecte big data.
+partenaire: false
+ajoute_le: 2026-11-06

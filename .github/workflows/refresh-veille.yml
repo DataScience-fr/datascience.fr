@@ -1,0 +1,43 @@
+name: Veille quotidienne
+
+# Chaque jour à 6 h 40 UTC : lecture des flux de data/veille-sources.yaml, mise à jour de
+# data/veille.json, et le lundi, brouillon de la revue hebdomadaire dans les articles.
+# Un commit sur main redéploie le site.
+
+on:
+  schedule:
+    - cron: '40 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/refresh-veille.mjs
+      - name: Revue hebdomadaire (le lundi)
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            node scripts/revue-veille.mjs
+          else
+            echo "Pas lundi : pas de revue."
+          fi
+      - name: Commit si changements
+        run: |
+          git config user.name "datascience.fr bot"
+          git config user.email "bot@datascience.fr"
+          git add data/veille.json data/veille-etat.json src/content/articles/revue-veille-*.md 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+          else
+            git commit -m "veille: mise à jour quotidienne"
+            git push
+          fi

@@ -1,0 +1,21 @@
+# source: https://github.com/rohitg00/ai-engineering-from-scratch (README consulté le 8 novembre 2026)
+# a_verifier: dépôt très récent (créé en mars 2026) et très actif ; le volume de leçons évolue vite ;
+#   seule la page d'accueil est traduite en français, les leçons sont en anglais ; pas de certification.
+nom: AI Engineering from Scratch
+organisme: Rohit Ghumare (projet open source, communauté GitHub)
+url: https://github.com/rohitg00/ai-engineering-from-scratch
+type: mooc
+modalite: distanciel
+villes: []
+prix_eur: 0
+niveau_entree: Bases de programmation ; prérequis et temps d’étude indiqués par parcours
+metiers: [ai-engineer, ml-engineer, data-scientist]
+resume: >-
+  Cursus libre et gratuit sous licence MIT, en anglais : plus de 500 leçons en une vingtaine de
+  phases, des fondements mathématiques et des internes des modèles jusqu’aux pipelines de
+  recherche augmentée et aux agents, avec du code en Python, TypeScript, Rust et Julia. Trois
+  parcours (fondements des modèles, systèmes LLM, agents), des projets et des laboratoires
+  interactifs, à suivre sur le site, en local ou avec un agent de programmation. Pas de
+  certification.
+partenaire: false
+ajoute_le: 2026-11-08

@@ -1,0 +1,23 @@
+# source: https://liora.io/formation/data-ia/data-engineer (consultée le 2026-11-06, redirection depuis https://datascientest.com/formation-data-engineer)
+# a_verifier: DataScientest a changé de nom pour Liora ; l'organisme est noté tel que le site l'affiche
+# a_verifier: prix affiché « 7 490 € » sans mention HT/TTC ; examen AWS annoncé inclus mais aussi « optionnel » sur la page
+# a_verifier: seuls les blocs 2 et 3 du titre RNCP 42655 sont visés (validation partielle)
+nom: Formation Data Engineer
+organisme: Liora (ex-DataScientest)
+url: https://liora.io/formation/data-ia/data-engineer
+type: bootcamp
+modalite: distanciel
+duree: Plus de 400 heures, 13 semaines en bootcamp ou 11 mois à temps partiel
+duree_semaines: 13
+prix_eur: 7490 # HT/TTC non précisé sur la page
+cpf: true
+niveau_entree: Diplôme de niveau 6 ou 180 ECTS, notions de SQL, Python et Linux évaluées par un test de positionnement
+diplome: Blocs 2 et 3 du titre RNCP 42655 « Data Engineer » (niveau 7) et certificat Mines Paris – PSL Executive Education
+metiers: [data-engineer]
+resume: >-
+  Formation à distance en neuf sprints couvrant Python, Git et Linux, les bases de données SQL et NoSQL,
+  le traitement batch et streaming avec Spark et Kafka, le data warehouse (Snowflake, dbt), Docker,
+  Kubernetes, Airflow et le monitoring, avec un projet de groupe. Proposée en bootcamp de 13 semaines
+  ou à temps partiel sur 11 mois. Prépare à la certification AWS Cloud Practitioner.
+partenaire: false
+ajoute_le: 2026-11-06
