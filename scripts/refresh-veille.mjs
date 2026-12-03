@@ -83,10 +83,12 @@ for (const s of sources) {
     const xml = await fetchFeed(s.url);
     let entries = entriesOf(xml).filter((e) => e.titre && e.lien);
     if (s.mots_cles?.length) {
-      const kws = s.mots_cles.map((k) => String(k).toLowerCase());
+      // Mot entier, pluriel en « s » accepté : « IA » ne doit pas retenir « via » ni « média ».
+      const echappe = (k) => String(k).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const kws = s.mots_cles.map((k) => new RegExp(`(?<![\\p{L}\\p{N}])${echappe(k)}s?(?![\\p{L}\\p{N}])`, 'iu'));
       entries = entries.filter((e) => {
-        const t = `${e.titre} ${e.extrait}`.toLowerCase();
-        return kws.some((k) => t.includes(k));
+        const t = `${e.titre} ${e.extrait}`;
+        return kws.some((k) => k.test(t));
       });
     }
     entries.sort((a, b) => (b.date?.getTime() ?? 0) - (a.date?.getTime() ?? 0));

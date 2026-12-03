@@ -8,7 +8,8 @@
 #   themes    un ou plusieurs parmi : open-data, outils, ia, reglementation, metiers, recherche, actualite
 #   langue    fr ou en
 #   max_items nombre maximal d'items retenus par passage (défaut 10)
-#   mots_cles si présent, un item n'est retenu que si son titre ou son extrait contient l'un des mots (insensible à la casse)
+#   mots_cles si présent, un item n'est retenu que si son titre ou son extrait contient l'un des mots,
+#             en mot entier, pluriel en « s » accepté, sans tenir compte de la casse
 #   extrait   false pour n'afficher que le titre (sources de presse : titres et liens seulement)
 #   actif     false pour suspendre une source sans la supprimer
 
@@ -97,3 +98,15 @@ sources:
     max_items: 4
     extrait: false
     mots_cles: [data, données, IA, intelligence artificielle, machine learning, analytics]
+
+  - id: joho-no-todai
+    nom: Joho no Todai (édition anglaise)
+    url: https://joho-todai.com/en/rss/
+    site: https://joho-todai.com/en/
+    themes: [actualite, ia]
+    langue: en
+    max_items: 3
+    extrait: false
+    # Média tech généraliste : seuls les sujets data et IA sont retenus. Source proposée par le
+    # média lui-même le 3 décembre 2026, inclusion gratuite.
+    mots_cles: [AI, artificial intelligence, machine learning, deep learning, LLM, language model, neural network, data science, dataset, open data, analytics, statistics, Python, Jupyter, pandas]
