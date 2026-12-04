@@ -1,6 +1,285 @@
 {
-  "genere_le": "2026-12-03T08:16:00.077Z",
+  "genere_le": "2026-12-04T15:18:57.060Z",
   "items": [
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2141",
+      "date": "2026-12-04T14:21:39.559Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Base Adresse Locale VERRIERES (04/12/2026)",
+      "lien": "https://www.data.gouv.fr/datasets/base-adresse-locale-verrieres-04-12-2026",
+      "date": "2026-12-04T14:11:31.484Z",
+      "extrait": "Base Adresse locale de la commune de Verrières",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Sashiko 0.9.6 Adds Experimental AI Code Review for LLVM and Binutils-GDB: 0.9.7 Fixes Server Vulnerabilities",
+      "lien": "https://joho-todai.com/en/sashiko-ai-code-review-llvm-binutils-gdb/",
+      "date": "2026-12-04T14:01:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2140",
+      "date": "2026-12-04T13:55:00.657Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2139",
+      "date": "2026-12-04T13:52:39.234Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2138",
+      "date": "2026-12-04T13:52:29.993Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2137",
+      "date": "2026-12-04T13:51:57.114Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+      "lien": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+      "date": "2026-12-04T12:00:00.000Z",
+      "extrait": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à…",
+      "source_id": "cnil",
+      "source": "CNIL",
+      "themes": [
+        "reglementation"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "OpenAI May Be Behind Its Q4 Revenue Target: Stronger AI Does Not Guarantee Higher Sales",
+      "lien": "https://joho-todai.com/en/openai-q4-revenue-targets-miss-ai-performance-sales-challenges/",
+      "date": "2026-12-04T11:46:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "U.S. Lawmakers Reportedly Agree to Add Three China Chip Bills to Defense Legislation: Servicing Japanese Equipment Is at Issue",
+      "lien": "https://joho-todai.com/en/us-china-semiconductor-restrictions-defense-bill/",
+      "date": "2026-12-04T11:26:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+      "lien": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+      "date": "2026-12-04T09:43:42.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Le stockage objet évolue au service de l’IA",
+      "lien": "https://www.lemagit.fr/tribune/Le-stockage-objet-evolue-au-service-de-lIA",
+      "date": "2026-12-04T05:30:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Announcing MCP Console",
+      "lien": "https://opensource.posit.co/blog/2026-12-04_announcing-mcp-console/",
+      "date": "2026-12-04T00:00:00.000Z",
+      "extrait": "What tools does an agent need to work with data? How can we give agents those tools safely? Decades of effort have gone into building rich interactive environments for people who work with data in R, Python, and SQL.…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "lien": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04T00:00:00.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "lien": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "date": "2026-12-03T23:59:21.000Z",
+      "extrait": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "datasette-graphql 3.1a0",
+      "lien": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "date": "2026-12-03T19:04:57.000Z",
+      "extrait": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "lien": "https://huggingface.co/blog/allenai/molmo3",
+      "date": "2026-12-03T15:55:32.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Monétisation des agents IA et des serveurs MCP : Salesforce serre la vis",
+      "lien": "https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis",
+      "date": "2026-12-03T13:02:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "Ordre du jour de la séance plénière du 3 décembre 2026",
+      "lien": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
+      "date": "2026-12-03T12:00:00.000Z",
+      "extrait": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
+      "source_id": "cnil",
+      "source": "CNIL",
+      "themes": [
+        "reglementation"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+      "lien": "https://www.cnil.fr/fr/air2026",
+      "date": "2026-12-03T12:00:00.000Z",
+      "extrait": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16&nbsp;novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
+      "source_id": "cnil",
+      "source": "CNIL",
+      "themes": [
+        "reglementation"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
+    {
+      "titre": "AWS dope ses services à DuckDB pour accélérer les requêtes IA",
+      "lien": "https://www.lemagit.fr/actualites/366655732/AWS-dope-ses-services-a-DuckDB-pour-accelerer-les-requetes-IA",
+      "date": "2026-12-03T11:21:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-04T15:18:57.060Z"
+    },
     {
       "titre": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "lien": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -27,6 +306,19 @@
       ],
       "langue": "fr",
       "vu_le": "2026-12-03T08:16:00.077Z"
+    },
+    {
+      "titre": "mlfeatures: feature engineering with recipes",
+      "lien": "https://opensource.posit.co/blog/2026-12-03_mlfeatures-recipes/",
+      "date": "2026-12-03T00:00:00.000Z",
+      "extrait": "You have probably written this code before: a pile of preprocessing that imputes here, scales there, one-hot encodes a hand-typed list of columns, and quietly breaks the day someone adds a column to the source table.…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-04T15:18:57.060Z"
     },
     {
       "titre": "Datasette Charts: Datasette Advent Day 2",
