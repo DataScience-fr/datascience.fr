@@ -1,6 +1,167 @@
 {
-  "genere_le": "2026-12-04T15:18:57.060Z",
+  "genere_le": "2026-12-05T15:55:15.595Z",
   "items": [
+    {
+      "titre": "Doomers AI Promotes AI Product Launches for Pay: What Does the Social Media Buzz Tell Us?",
+      "lien": "https://joho-todai.com/en/ai-doomers-paid-promotion-sns-reaction/",
+      "date": "2026-12-05T13:53:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "OpenAI and Apollo Research Disagree Over the Scope of an Independent AI Safety Evaluation",
+      "lien": "https://joho-todai.com/en/openai-apollo-research-ai-safety-evaluation-dispute/",
+      "date": "2026-12-05T11:11:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "Blender Survey: 42% Don’t Use AI in Production and Aren’t Interested, While 48% Ask AI for Help",
+      "lien": "https://joho-todai.com/en/blender-users-ai-adoption-survey-42-percent/",
+      "date": "2026-12-05T09:44:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "lien": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "date": "2026-12-04T23:54:46.000Z",
+      "extrait": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "lien": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "date": "2026-12-04T23:34:10.000Z",
+      "extrait": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "Contrôle d'exécution budgétaire PLFvsPLR 2019 (CSV)",
+      "lien": "https://www.data.gouv.fr/datasets/controle-dexecution-budgetaire-plfvsplr-2019-csv",
+      "date": "2026-12-04T21:08:15.889Z",
+      "extrait": "Ce jeu de données permet de **comparer les prévisions budgétaires de l'État français inscrites dans le Projet de loi de finances (PLF) 2019 avec les dépenses effectivement exécutées, telles que rapportées dans le…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "Historique du tarif réglementé : Base, HP/HC et Tempo",
+      "lien": "https://www.data.gouv.fr/datasets/historique-du-tarif-reglemente-base-hp-hc-et-tempo",
+      "date": "2026-12-04T17:07:40.114Z",
+      "extrait": "Une seule table rassemble les grilles Base, heures pleines / heures creuses et Tempo. Chaque ligne conserve la puissance, les dates d’application, les prix séparés par poste, le fichier CRE et la date du relevé. Les…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "Nouveaux codes APE 2027, établissements par ancien et nouveau code (NAF rév. 2 et NAF 2025)",
+      "lien": "https://www.data.gouv.fr/datasets/nouveaux-codes-ape-2027-etablissements-par-ancien-et-nouveau-code-naf-rev-2-et-naf-2025",
+      "date": "2026-12-04T16:54:07.030Z",
+      "extrait": "Le 1er janvier 2027, la NAF 2025 remplace la NAF rév. 2 et chaque établissement du répertoire Sirene reçoit un nouveau code APE. Pendant l'année 2026, le fichier Sirene porte les deux codes. Ce fichier compte, pour…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "Prix des diagnostics immobiliers à panier gelé, par trimestre (novembre 2024 - octobre 2026)",
+      "lien": "https://www.data.gouv.fr/datasets/prix-des-diagnostics-immobiliers-a-panier-gele-par-trimestre-novembre-2024-octobre-2026",
+      "date": "2026-12-04T16:22:11.503Z",
+      "extrait": "Médiane et quartiles du **prix TTC payé** pour une commande de diagnostics immobiliers de **composition strictement identique**, trimestre par trimestre, de novembre 2024 à octobre 2026. ## Pourquoi « panier gelé » Un…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "Volumes mensuels de DPE et d'audits énergétiques établis en France (octobre 2024 - novembre 2026)",
+      "lien": "https://www.data.gouv.fr/datasets/volumes-mensuels-de-dpe-et-daudits-energetiques-etablis-en-france-octobre-2024-novembre-2026",
+      "date": "2026-12-04T16:22:10.896Z",
+      "extrait": "Nombre de **DPE** et d'**audits énergétiques réglementaires** établis chaque mois sur les **logements existants** en France, d'octobre 2024 à novembre 2026 (26 mois). ## Source et méthode Comptage réalisé sur les bases…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "Ash: a leading Physical AI model built for the edge",
+      "lien": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "date": "2026-12-04T15:30:06.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "Tableau d'extraction de données existantes de la littérature scientifique dans le cadre d'une revue systématique (Zareei et al., 2026)",
+      "lien": "https://www.data.gouv.fr/datasets/tableau-dextraction-de-donnees-existantes-de-la-litterature-scientifique-dans-le-cadre-dune-revue-systematique-zareei-et-al-2026",
+      "date": "2026-12-04T14:46:26.585Z",
+      "extrait": "Le fichier joint est le tableau d'extraction de données pour l'étude de revue systématique Zareei et al. (2026). Titre : **Challenging the Temporal Need-Threat Model of Social Exclusion:\\ A Systematic Review of the…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-05T15:55:15.595Z"
+    },
     {
       "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
       "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2141",
