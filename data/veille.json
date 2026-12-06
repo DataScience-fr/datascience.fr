@@ -1,6 +1,154 @@
 {
-  "genere_le": "2026-12-05T15:55:15.595Z",
+  "genere_le": "2026-12-06T15:56:16.119Z",
   "items": [
+    {
+      "titre": "UK MI6 Chief Warns About Recursive AI Self-Improvement and Calls for Independent Testing Before Release",
+      "lien": "https://joho-todai.com/en/ai-recursive-self-improvement-risk-independent-evaluation/",
+      "date": "2026-12-06T13:38:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-06T15:56:16.119Z"
+    },
+    {
+      "titre": "Meta Steps Up AI Age Estimation Under Australia’s Under-16 Social Media Rules: How Are Children Using the Platforms?",
+      "lien": "https://joho-todai.com/en/australia-sns-age-restriction-meta-ai-age-verification/",
+      "date": "2026-12-06T13:13:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-06T15:56:16.119Z"
+    },
+    {
+      "titre": "Post-Quantum Cryptography for Confidential Computing: Can Silicon’s Root of Trust Be Updated?",
+      "lien": "https://joho-todai.com/en/pca73f162/",
+      "date": "2026-12-06T12:55:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-06T15:56:16.119Z"
+    },
+    {
+      "titre": "Serveurs : HPE mise sur AMD pour contrer Dell associé à Nvidia",
+      "lien": "https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia",
+      "date": "2026-12-06T07:26:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-06T15:56:16.119Z"
+    },
+    {
+      "titre": "Benchmark de détection des documents redessinés par un générateur d'images IA (bulletins de paie, relevés)",
+      "lien": "https://www.data.gouv.fr/datasets/benchmark-de-detection-des-documents-redessines-par-un-generateur-dimages-ia-bulletins-de-paie-releves",
+      "date": "2026-12-06T03:40:33.129Z",
+      "extrait": "Benchmark de détection des pages de documents financiers (bulletins de paie, relevés bancaires) **modifiées par un générateur d'images IA** : 200 pages, 100 modifiées par IA et 100 authentiques, toutes passées par le…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-06T15:56:16.119Z"
+    },
+    {
+      "titre": "Benchmark d'extraction des transactions de relevés bancaires : 47 banques européennes",
+      "lien": "https://www.data.gouv.fr/datasets/benchmark-dextraction-des-transactions-de-releves-bancaires-47-banques-europeennes",
+      "date": "2026-12-06T03:35:55.503Z",
+      "extrait": "Benchmark d'extraction des lignes de transaction de relevés bancaires : un relevé réel anonymisé par banque, **47 banques européennes, 93 pages**, données de référence vérifiées à la main. Systèmes comparés : le…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-06T15:56:16.119Z"
+    },
+    {
+      "titre": "Fraude aux moyens de paiement et faux documents en France : chiffres 2025 compilés et sourcés",
+      "lien": "https://www.data.gouv.fr/datasets/fraude-aux-moyens-de-paiement-et-faux-documents-en-france-chiffres-2025-compiles-et-sources",
+      "date": "2026-12-06T03:29:12.815Z",
+      "extrait": "Compilation des chiffres publiés sur la fraude en France, chaque ligne citant son éditeur et sa date de publication : - fraude aux moyens de paiement en France en 2025, par instrument (Banque de France, Observatoire de…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-06T15:56:16.119Z"
+    },
+    {
+      "titre": "Documents des dossiers KYC, de crédit et de location en France : émetteurs, MRZ, 2D-Doc et fraudes typiques",
+      "lien": "https://www.data.gouv.fr/datasets/documents-des-dossiers-kyc-de-credit-et-de-location-en-france-emetteurs-mrz-2d-doc-et-fraudes-typiques",
+      "date": "2026-12-06T03:20:53.536Z",
+      "extrait": "Référence des **54 types de documents** demandés dans un dossier KYC, de crédit ou de location en France, répartis en 6 familles : pièces d'identité et titres de séjour, revenus et fiscalité des particuliers, documents…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-06T15:56:16.119Z"
+    },
+    {
+      "titre": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "lien": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "date": "2026-12-05T23:57:34.000Z",
+      "extrait": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-06T15:56:16.119Z"
+    },
+    {
+      "titre": "datasette-llm 0.2a0",
+      "lien": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "date": "2026-12-05T23:12:52.000Z",
+      "extrait": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-06T15:56:16.119Z"
+    },
+    {
+      "titre": "Banc d'essai des zones isochrones à pied sur vingt adresses (cercle, contour de l'IGN, calcul rue par rue)",
+      "lien": "https://www.data.gouv.fr/datasets/banc-dessai-des-zones-isochrones-a-pied-sur-vingt-adresses-cercle-contour-de-lign-calcul-rue-par-rue",
+      "date": "2026-12-05T17:02:57.395Z",
+      "extrait": "Ce banc d'essai compare trois façons de tracer la zone que l'on atteint à pied depuis une adresse en 5, 10 et 15 minutes. Il porte sur vingt adresses de France métropolitaine choisies pour leur variété, des centres de…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-06T15:56:16.119Z"
+    },
     {
       "titre": "Doomers AI Promotes AI Product Launches for Pay: What Does the Social Media Buzz Tell Us?",
       "lien": "https://joho-todai.com/en/ai-doomers-paid-promotion-sns-reaction/",
@@ -14,6 +162,19 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-05T15:55:15.595Z"
+    },
+    {
+      "titre": "Surfaces AOC par lieu-dit et par niveau d'appellation : Côte de Nuits, Côte de Beaune, Hautes-Côtes et Maranges (décembre 2026)",
+      "lien": "https://www.data.gouv.fr/datasets/surfaces-aoc-par-lieu-dit-et-par-niveau-dappellation-cote-de-nuits-cote-de-beaune-hautes-cotes-et-maranges-decembre-2026",
+      "date": "2026-12-05T12:18:09.123Z",
+      "extrait": "Combien de surface est classée en AOC dans chaque lieu-dit cadastral de la Côte de Nuits, de la Côte de Beaune, des Hautes-Côtes et des Maranges, et à quel niveau d'appellation (régionale, communale, premier cru, grand…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-06T15:56:16.119Z"
     },
     {
       "titre": "OpenAI and Apollo Research Disagree Over the Scope of an Independent AI Safety Evaluation",
