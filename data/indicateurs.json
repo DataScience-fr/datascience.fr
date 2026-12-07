@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-30T17:03:40.459Z",
+  "genere_le": "2026-12-07T17:02:33.965Z",
   "datagouv_datascience": {
     "source": "https://www.data.gouv.fr/api/2/datasets/search/",
     "requete": "data science",
@@ -69,6 +69,13 @@
         "cree_le": "2022-01-18T01:06:46.202000+00:00"
       },
       {
+        "id": "6ac36594d0a6680e6053025f",
+        "titre": "Développeurs open source sur GitHub par ville, technologie et rôle (France, Royaume-Uni, États-Unis)",
+        "organisation": "StarHunt",
+        "page": "https://www.data.gouv.fr/datasets/developpeurs-open-source-sur-github-par-ville-technologie-et-role-france-royaume-uni-etats-unis",
+        "cree_le": "2026-10-05T08:53:39.970000+00:00"
+      },
+      {
         "id": "66dada8e3b30732f47709440",
         "titre": "Marseille - Actes d'état-civil 2010",
         "organisation": "Ville de Marseille",
@@ -81,13 +88,6 @@
         "organisation": "Ville de Marseille",
         "page": "https://www.data.gouv.fr/datasets/marseille-actes-d-etat-civil-2020",
         "cree_le": "2024-02-12T00:00:00+00:00"
-      },
-      {
-        "id": "6ac36594d0a6680e6053025f",
-        "titre": "Développeurs open source sur GitHub par ville, technologie et rôle (France, Royaume-Uni, États-Unis)",
-        "organisation": "StarHunt",
-        "page": "https://www.data.gouv.fr/datasets/developpeurs-open-source-sur-github-par-ville-technologie-et-role-france-royaume-uni-etats-unis",
-        "cree_le": "2026-10-05T08:53:39.970000+00:00"
       },
       {
         "id": "66dada0d3b30732f47709380",
