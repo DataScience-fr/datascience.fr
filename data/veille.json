@@ -1,6 +1,191 @@
 {
-  "genere_le": "2026-12-06T15:56:16.119Z",
+  "genere_le": "2026-12-07T20:09:39.944Z",
   "items": [
+    {
+      "titre": "Pangram Flags No False Positives in Test of Pre-2020 LessWrong Writing",
+      "lien": "https://joho-todai.com/en/ai-detection-pangram-lesswrong-verification-zero-false-positives/",
+      "date": "2026-12-07T16:23:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "Contours des communes du département du Loiret (45) au format GeoJSON",
+      "lien": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-du-loiret-45-au-format-geojson",
+      "date": "2026-12-07T13:37:42.127Z",
+      "extrait": "**Contours des communes** du **département du Loiret** au format GeoJSON. Ce jeu de données décrit les communes du Loiret, avec leur tracé géographique. Le tracé provient du fichier national des communes, avec une…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "Contours des communes du département du Loir-et-Cher (41) au format GeoJSON",
+      "lien": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-du-loir-et-cher-41-au-format-geojson",
+      "date": "2026-12-07T13:37:32.717Z",
+      "extrait": "**Contours des communes** du **département du Loir-et-Cher** au format GeoJSON. Ce jeu de données décrit les communes du Loir-et-Cher, avec leur tracé géographique. Le tracé provient du fichier national des communes,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "Contours des communes du département d’Indre-et-Loire (37) au format GeoJSON",
+      "lien": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-dindre-et-loire-37-au-format-geojson",
+      "date": "2026-12-07T13:37:23.161Z",
+      "extrait": "**Contours des communes** du **département d’Indre-et-Loire** au format GeoJSON. Ce jeu de données décrit les communes d’Indre-et-Loire, avec leur tracé géographique. Le tracé provient du fichier national des communes,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "Contours des communes du département de l’Indre (36) au format GeoJSON",
+      "lien": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-de-lindre-36-au-format-geojson",
+      "date": "2026-12-07T13:37:13.597Z",
+      "extrait": "**Contours des communes** du **département de l’Indre** au format GeoJSON. Ce jeu de données décrit les communes de l’Indre, avec leur tracé géographique. Le tracé provient du fichier national des communes, avec une…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "Contours des communes du département d’Eure-et-Loir (28) au format GeoJSON",
+      "lien": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-deure-et-loir-28-au-format-geojson",
+      "date": "2026-12-07T13:37:00.645Z",
+      "extrait": "**Contours des communes** du **département d’Eure-et-Loir** au format GeoJSON. Ce jeu de données décrit les communes d’Eure-et-Loir, avec leur tracé géographique. Le tracé provient du fichier national des communes,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "Contours des communes du département du Cher (18) au format GeoJSON",
+      "lien": "https://www.data.gouv.fr/datasets/contours-des-communes-du-departement-du-cher-18-au-format-geojson",
+      "date": "2026-12-07T13:36:49.642Z",
+      "extrait": "**Contours des communes** du **département du Cher** au format GeoJSON. Ce jeu de données décrit les communes du Cher, avec leur tracé géographique. Le tracé provient du fichier national des communes, avec une…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "L'avènement de la station de travail IA",
+      "lien": "https://www.lemagit.fr/actualites/366655773/Lavenement-de-la-station-de-travail-IA",
+      "date": "2026-12-07T13:29:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "Adopt AI : L'industrialisation de l'IA agentique pousse les entreprises à revoir leurs processus",
+      "lien": "https://www.lemagit.fr/actualites/366655772/Adopt-AI-Lindustrialisation-de-lIA-agentique-pousse-les-entreprises-a-revoir-leurs-processus",
+      "date": "2026-12-07T12:54:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "SoftBank CEO Junichi Miyakawa Explains Japan’s AI Push to Protect Know-How and Keep Services Running",
+      "lien": "https://joho-todai.com/en/softbank-miyakawa-domestic-ai-strategy-protect-technology/",
+      "date": "2026-12-07T12:02:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "IA : « Pour la première fois, mon DAF ne veut pas couper dans l’IT » (Anne Rigail, Air France)",
+      "lien": "https://www.lemagit.fr/actualites/366655391/IA-Pour-la-premiere-fois-mon-DAF-ne-veut-pas-couper-dans-lIT-Anne-Rigail-Air-France",
+      "date": "2026-12-07T09:54:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "Harnais IA et machine learning : IBM se rapproche du Français Probabl",
+      "lien": "https://www.lemagit.fr/actualites/366655718/Harnais-IA-et-machine-learning-IBM-se-rapproche-du-Francais-Probabl",
+      "date": "2026-12-07T06:13:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "Harness Adapters for All, Now!",
+      "lien": "https://huggingface.co/blog/harness-adapters-for-all",
+      "date": "2026-12-07T00:00:00.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "lien": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "date": "2026-12-06T21:40:29.000Z",
+      "extrait": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-07T20:09:39.944Z"
+    },
     {
       "titre": "UK MI6 Chief Warns About Recursive AI Self-Improvement and Calls for Independent Testing Before Release",
       "lien": "https://joho-todai.com/en/ai-recursive-self-improvement-risk-independent-evaluation/",
