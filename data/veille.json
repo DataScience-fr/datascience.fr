@@ -1,6 +1,218 @@
 {
-  "genere_le": "2026-12-07T20:09:39.944Z",
+  "genere_le": "2026-12-08T18:59:56.481Z",
   "items": [
+    {
+      "titre": "Wired Headphone Sales Rebounded in 2025: What Do People Want From Older Technology?",
+      "lien": "https://joho-todai.com/en/wired-headphones-sales-recovery-2025/",
+      "date": "2026-12-08T18:51:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "UK Proposes Extending Online Safety Act Duties on Illegal Content to Standalone AI Chatbots",
+      "lien": "https://joho-todai.com/en/uk-standalone-ai-chatbots-illegal-content-safety-law/",
+      "date": "2026-12-08T17:55:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "AI Memory Demand Squeezes Automotive Chip Supply as Denso Signs a Long-Term Deal",
+      "lien": "https://joho-todai.com/en/ai-memory-demand-pressures-automotive-semiconductors-denso/",
+      "date": "2026-12-08T17:34:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "Communes du Faou, de Landerneau et de Daoulas : SPR (hors Brest métropole) - Eléments surfaciques",
+      "lien": "https://www.data.gouv.fr/datasets/communes-du-faou-de-landerneau-et-de-daoulas-spr-hors-brest-metropole-elements-surfaciques",
+      "date": "2026-12-08T15:58:30.801Z",
+      "extrait": "Sites patrimoniaux remarquables (SPR) du Pays de Brest hors Brest métropole.",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "Communes du Faou, de Landerneau et de Daoulas : SPR (hors Brest métropole) - Eléments ponctuels",
+      "lien": "https://www.data.gouv.fr/datasets/communes-du-faou-de-landerneau-et-de-daoulas-spr-hors-brest-metropole-elements-ponctuels",
+      "date": "2026-12-08T15:58:30.401Z",
+      "extrait": "Sites patrimoniaux remarquables (SPR) du Pays de Brest hors Brest métropole.",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "Communes du Faou, de Landerneau et de Daoulas : SPR (hors Brest métropole) - Eléments linéaires",
+      "lien": "https://www.data.gouv.fr/datasets/communes-du-faou-de-landerneau-et-de-daoulas-spr-hors-brest-metropole-elements-lineaires",
+      "date": "2026-12-08T15:58:29.981Z",
+      "extrait": "Sites patrimoniaux remarquables (SPR) du Pays de Brest hors Brest métropole.",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "Pays de Brest : Graphe de voies (domanialité, nature, ...)",
+      "lien": "https://www.data.gouv.fr/datasets/pays-de-brest-graphe-de-voies-domanialite-nature",
+      "date": "2026-12-08T15:58:29.582Z",
+      "extrait": "Graphe des voies représentées par leur axe central et découpées en tronçons. Classe administrative associée (domanialité).",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "Rade de Brest : Bassins versant - Bassins versants de la rade de Brest (surfaces)",
+      "lien": "https://www.data.gouv.fr/datasets/rade-de-brest-bassins-versant-bassins-versants-de-la-rade-de-brest-surfaces",
+      "date": "2026-12-08T15:58:29.070Z",
+      "extrait": "Délimitation des 2 SAGE, des 34 bassins versants principaux de la rade de Brest et délimitation terrestre du bassin général de la rade de Brest. Découpage en sous-bassins versants issus du mnt (modèle numérique de…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "Pays de Brest : Services et équipements publics (tous)",
+      "lien": "https://www.data.gouv.fr/datasets/pays-de-brest-services-et-equipements-publics-tous",
+      "date": "2026-12-08T15:58:28.666Z",
+      "extrait": "Localisation des équipements et bâtiments de services collectifs à la population, de sécurité et points d'intérêt...",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "IA et sécurité : des risques qui transcendent les frontières",
+      "lien": "https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres",
+      "date": "2026-12-08T13:46:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+      "lien": "https://www.cnil.fr/fr/paname",
+      "date": "2026-12-08T12:00:00.000Z",
+      "extrait": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit…",
+      "source_id": "cnil",
+      "source": "CNIL",
+      "themes": [
+        "reglementation"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "Dossier : l’offensive d’AMD pour s’imposer dans les infrastructures d’IA",
+      "lien": "https://www.lemagit.fr/essentialguide/Dossier-loffensive-dAMD-pour-simposer-dans-les-infrastructures-dIA",
+      "date": "2026-12-08T11:33:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "AWS : « Nous revendiquons d’avoir l’offre de puces IA la plus adaptée à la demande »",
+      "lien": "https://www.lemagit.fr/actualites/366655719/AWS-Nous-revendiquons-davoir-loffre-de-puces-IA-la-plus-adaptee-a-la-demande",
+      "date": "2026-12-08T11:29:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "Third-Party Extension Repositories for DuckDB",
+      "lien": "https://duckdb.org/2026/12/08/create-extension-repository.html",
+      "date": "2026-12-08T00:00:00.000Z",
+      "extrait": "DuckDB 2.0 lets third parties publish custom extension repositories to provide signed extensions to DuckDB users. Users can register these repositories using CREATE EXTENSION REPOSITORY to install the extensions they…",
+      "source_id": "duckdb",
+      "source": "DuckDB, blog",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "Post-quantum SSH on the Hub",
+      "lien": "https://huggingface.co/blog/ssh-post-quantum",
+      "date": "2026-12-08T00:00:00.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
+    {
+      "titre": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "lien": "https://simonwillison.net/2026/Dec/7/llm/",
+      "date": "2026-12-07T23:57:32.000Z",
+      "extrait": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-08T18:59:56.481Z"
+    },
     {
       "titre": "Pangram Flags No False Positives in Test of Pre-2020 LessWrong Writing",
       "lien": "https://joho-todai.com/en/ai-detection-pangram-lesswrong-verification-zero-false-positives/",
@@ -145,6 +357,20 @@
       ],
       "langue": "fr",
       "vu_le": "2026-12-07T20:09:39.944Z"
+    },
+    {
+      "titre": "datasette-llm 0.3a0",
+      "lien": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "date": "2026-12-07T07:03:41.000Z",
+      "extrait": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority.…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-08T18:59:56.481Z"
     },
     {
       "titre": "Harnais IA et machine learning : IBM se rapproche du Français Probabl",
