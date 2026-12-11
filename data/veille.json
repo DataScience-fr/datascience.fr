@@ -1,6 +1,261 @@
 {
-  "genere_le": "2026-12-10T23:29:24.855Z",
+  "genere_le": "2026-12-11T23:53:42.950Z",
   "items": [
+    {
+      "titre": "John Carmack Floats Measuring How Much Copyrighted Works Contribute After AI Training",
+      "lien": "https://joho-todai.com/en/john-carmack-ai-learning-copyright-contribution-measurement/",
+      "date": "2026-12-11T21:40:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "An Average of 6% of Adults in OECD Countries Use Generative AI at Work Every Day",
+      "lien": "https://joho-todai.com/en/adults-use-generative-ai-daily-work-oecd-6-percent-average/",
+      "date": "2026-12-11T20:00:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "AI Agent Development Skills Submitted for Mainline Linux 7.5",
+      "lien": "https://joho-todai.com/en/linux-7-5-ai-agent-development-skills/",
+      "date": "2026-12-11T18:26:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Données essentielles accord cadre fourniture produits et matériels d'entretien",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-accord-cadre-fourniture-produits-et-materiels-dentretien",
+      "date": "2026-12-11T13:10:17.709Z",
+      "extrait": "Ce jeu de données comprend les données essentielles de la commande publique pour deux lots d'un accord-cadre mono attributaire à bons de commande notifié le 12 novembre 2026 passé selon la procédure adaptée et dont le…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
+      "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
+      "date": "2026-12-11T12:38:00.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Nscale suspend le chantier du centre de données promis à Anthropic en attendant son financement",
+      "lien": "https://www.actuia.com/actualite/nscale-suspend-le-chantier-du-centre-de-donnees-promis-a-anthropic-en-attendant-son-financement/",
+      "date": "2026-12-11T12:04:18.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+      "lien": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+      "date": "2026-12-11T12:00:00.000Z",
+      "extrait": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences…",
+      "source_id": "cnil",
+      "source": "CNIL",
+      "themes": [
+        "reglementation"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Le DMA impose à AWS et Azure des règles sur les données de leurs clients",
+      "lien": "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/",
+      "date": "2026-12-11T11:54:00.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "CRPE 2026 : postes, inscrits, présents, admissibles et admis par académie",
+      "lien": "https://www.data.gouv.fr/datasets/crpe-2026-postes-inscrits-presents-admissibles-et-admis-par-academie",
+      "date": "2026-12-11T11:20:51.256Z",
+      "extrait": "Chiffres de la session 2026 du concours de recrutement de professeurs des écoles (CRPE), académie par académie, réunis dans un seul fichier. Contenu : pour chacune des 30 académies, le nombre de postes (ou de contrats…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
+      "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/",
+      "date": "2026-12-11T11:14:00.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Prix du TCF IRN et du TEF IRN dans 11 villes de France (relevé du 1er décembre 2026)",
+      "lien": "https://www.data.gouv.fr/datasets/prix-du-tcf-irn-et-du-tef-irn-dans-11-villes-de-france-releve-du-1er-decembre-2026",
+      "date": "2026-12-11T10:44:04.969Z",
+      "extrait": "Le prix du TCF IRN (test de connaissance du français, intégration, résidence et nationalité) n'est pas fixé par l'État : chaque centre agréé choisit le sien. Ce fichier rassemble les prix affichés par 19 centres dans…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Observatoire Prova n°1 : premier relevé du portail officiel de l'affichage environnemental des vêtements (décembre 2026)",
+      "lien": "https://www.data.gouv.fr/datasets/observatoire-prova-ndeg1-premier-releve-du-portail-officiel-de-laffichage-environnemental-des-vetements-decembre-2026",
+      "date": "2026-12-11T10:39:46.897Z",
+      "extrait": "**⚠ Correction en cours (11 décembre 2026).** Depuis le 1er octobre 2026, le coût environnemental d'un vêtement peut être déposé sur le portail par la marque elle-même ou par un citoyen, et chaque déclaration porte un…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Baromètre 2026 des cotisations de prévoyance des travailleurs indépendants (TNS) en France",
+      "lien": "https://www.data.gouv.fr/datasets/barometre-2026-des-cotisations-de-prevoyance-des-travailleurs-independants-tns-en-france",
+      "date": "2026-12-11T09:04:59.585Z",
+      "extrait": "## Baromètre 2026 de la prévoyance des travailleurs indépendants Ce jeu de données, produit par L’Annexe Protection Sociale dans le cadre de son initiative L’Annexe Data, présente des statistiques relatives aux…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Unpatched critical vulnerabilities in orjson",
+      "lien": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "date": "2026-12-11T08:30:19.000Z",
+      "extrait": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Infrastructures IA : augmentez vos travaux d’inférence sans payer plus",
+      "lien": "https://www.lemagit.fr/conseil/Infrastructures-IA-augmentez-vos-travaux-dinference-sans-payer-plus",
+      "date": "2026-12-11T08:00:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Systèmes d'archivage électronique certifiés NF 461 (AFNOR Certification), liste au 10/12/2026",
+      "lien": "https://www.data.gouv.fr/datasets/systemes-darchivage-electronique-certifies-nf-461-afnor-certification-liste-au-10-12-2026",
+      "date": "2026-12-11T06:27:22.609Z",
+      "extrait": "Les 29 certificats NF 461 « Système d'archivage électronique » actifs dans l'annuaire d'AFNOR Certification au 10 décembre 2026, relevés fiche par fiche : organisme, raison sociale, ville, système certifié, qualité…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Great Docs v0.18.0: A New Layout, Extensions, and a Way In from quartodoc",
+      "lien": "https://opensource.posit.co/blog/2026-12-11_great-docs-0.18.0/",
+      "date": "2026-12-11T00:00:00.000Z",
+      "extrait": "Great Docs v0.18.0 is here, and we&rsquo;re excited to tell you about it. Our last update previewed some of this work as coming in the next release, and this is that release. It&rsquo;s a big one, so this post sticks…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "lien": "https://huggingface.co/blog/training-swarms-part-2",
+      "date": "2026-12-11T00:00:00.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "lien": "https://huggingface.co/blog/hf-s3ream",
+      "date": "2026-12-11T00:00:00.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-11T23:53:42.950Z"
+    },
     {
       "titre": "UK Releases Draft Frontier AI Safety Guidance, Proposing Monitoring, Pauses, and Independent Review",
       "lien": "https://joho-todai.com/en/uk-ai-safety-guidelines-monitoring-verification/",
@@ -82,6 +337,19 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-10T23:29:24.855Z"
+    },
+    {
+      "titre": "La réponse à incident face à l’IA : noyée entre adversaires augmentés et incidents auto-infligés",
+      "lien": "https://www.lemagit.fr/actualites/366655669/La-reponse-a-incident-face-a-lIA-noyes-entre-adversaires-augmentes-et-incidents-auto-infliges",
+      "date": "2026-12-10T14:25:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-11T23:53:42.950Z"
     },
     {
       "titre": "Meta FAIR reconstruit l'image, le son et les dialogues de films à partir de l'IRM",
@@ -281,6 +549,19 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-10T23:29:24.855Z"
+    },
+    {
+      "titre": "We can have it all: Updates on text rendering in R",
+      "lien": "https://opensource.posit.co/blog/2026-12-10_text-rendering-updates/",
+      "date": "2026-12-10T00:00:00.000Z",
+      "extrait": "I am extremely excited to give what may be a final update to my efforts in bringing R&rsquo;s font rendering capabilities into a global, modern, age. Why final? Well, the truth is I have no more items on my list as I…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-11T23:53:42.950Z"
     },
     {
       "titre": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",

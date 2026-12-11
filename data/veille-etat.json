@@ -1,59 +1,59 @@
 {
   "datagouv-nouveaux": {
     "erreurs_consecutives": 0,
-    "dernier_succes": "2026-12-10T23:29:24.855Z",
+    "dernier_succes": "2026-12-11T23:53:42.950Z",
     "dernier_message": "50 entrées lues",
     "derniere_erreur": "2026-11-21T14:56:01.851Z"
   },
   "cnil": {
     "erreurs_consecutives": 0,
-    "dernier_succes": "2026-12-10T23:29:24.855Z",
+    "dernier_succes": "2026-12-11T23:53:42.950Z",
     "dernier_message": "10 entrées lues"
   },
   "open-food-facts": {
     "erreurs_consecutives": 0,
-    "dernier_succes": "2026-12-10T23:29:24.855Z",
+    "dernier_succes": "2026-12-11T23:53:42.950Z",
     "dernier_message": "10 entrées lues",
     "derniere_erreur": "2026-11-19T16:03:47.296Z"
   },
   "scikit-learn": {
     "erreurs_consecutives": 0,
-    "dernier_succes": "2026-12-10T23:29:24.855Z",
+    "dernier_succes": "2026-12-11T23:53:42.950Z",
     "dernier_message": "10 entrées lues"
   },
   "duckdb": {
     "erreurs_consecutives": 0,
-    "dernier_succes": "2026-12-10T23:29:24.855Z",
+    "dernier_succes": "2026-12-11T23:53:42.950Z",
     "dernier_message": "10 entrées lues"
   },
   "hugging-face": {
     "erreurs_consecutives": 0,
-    "dernier_succes": "2026-12-10T23:29:24.855Z",
-    "dernier_message": "935 entrées lues"
+    "dernier_succes": "2026-12-11T23:53:42.950Z",
+    "dernier_message": "937 entrées lues"
   },
   "simon-willison": {
     "erreurs_consecutives": 0,
-    "dernier_succes": "2026-12-10T23:29:24.855Z",
-    "dernier_message": "20 entrées lues"
+    "dernier_succes": "2026-12-11T23:53:42.950Z",
+    "dernier_message": "18 entrées lues"
   },
   "actuia": {
     "erreurs_consecutives": 0,
-    "dernier_succes": "2026-12-10T23:29:24.855Z",
+    "dernier_succes": "2026-12-11T23:53:42.950Z",
     "dernier_message": "15 entrées lues"
   },
   "lemagit": {
     "erreurs_consecutives": 0,
-    "dernier_succes": "2026-12-10T23:29:24.855Z",
-    "dernier_message": "12 entrées lues"
+    "dernier_succes": "2026-12-11T23:53:42.950Z",
+    "dernier_message": "10 entrées lues"
   },
   "posit-open-source": {
     "erreurs_consecutives": 0,
-    "dernier_succes": "2026-12-10T23:29:24.855Z",
+    "dernier_succes": "2026-12-11T23:53:42.950Z",
     "dernier_message": "20 entrées lues"
   },
   "joho-no-todai": {
     "erreurs_consecutives": 0,
-    "dernier_succes": "2026-12-10T23:29:24.855Z",
-    "dernier_message": "9 entrées lues"
+    "dernier_succes": "2026-12-11T23:53:42.950Z",
+    "dernier_message": "5 entrées lues"
   }
 }
