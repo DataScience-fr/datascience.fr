@@ -1,6 +1,126 @@
 {
-  "genere_le": "2026-12-11T23:53:42.950Z",
+  "genere_le": "2026-12-12T22:42:18.562Z",
   "items": [
+    {
+      "titre": "Humans Verify AI-Written Code: The Draft Human-Led AI Standard",
+      "lien": "https://joho-todai.com/en/human-led-ai-code-verification-standard/",
+      "date": "2026-12-12T17:21:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-12T22:42:18.562Z"
+    },
+    {
+      "titre": "Cloudflare Releases Clef 2, a Decision Model That Can Evaluate Up to 32 Images at Once",
+      "lien": "https://joho-todai.com/en/cloudflare-clef-2-32-images-batch-analysis/",
+      "date": "2026-12-12T11:06:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-12T22:42:18.562Z"
+    },
+    {
+      "titre": "Œuvres de L'Œuf, centre d'études (mosaïques monumentales, 1960-1994)",
+      "lien": "https://www.data.gouv.fr/datasets/oeuvres-de-loeuf-centre-detudes-mosaiques-monumentales-1960-1994",
+      "date": "2026-12-12T01:55:42.523Z",
+      "extrait": "**Inventaire contributif des réalisations de L'Œuf, centre d'études** (OCE), atelier pluridisciplinaire parisien actif de 1960 à 1990 (Jean Piantanida, Arlette Granval-Piantanida, Charles Gianferrari, Jacques Bertoux,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-12T22:42:18.562Z"
+    },
+    {
+      "titre": "Communes d'accueil des collèges publics hors département - Département du Loiret",
+      "lien": "https://www.data.gouv.fr/datasets/communes-daccueil-des-colleges-publics-hors-departement-departement-du-loiret",
+      "date": "2026-12-12T00:05:18.528Z",
+      "extrait": "Communes situées hors du département du Loiret dont le territoire est rattaché à un collège public accueillant des collégiens loirétains : Ouzouer-le-Marché (41173), rattachée au collège René Cassin, et Lamotte-Beuvron…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-12T22:42:18.562Z"
+    },
+    {
+      "titre": "Collèges publics hors département accueillant des collégiens du Loiret - Département du Loiret",
+      "lien": "https://www.data.gouv.fr/datasets/colleges-publics-hors-departement-accueillant-des-collegiens-du-loiret-departement-du-loiret",
+      "date": "2026-12-12T00:05:17.257Z",
+      "extrait": "Localisation des deux collèges publics situés hors du département du Loiret qui accueillent des collégiens domiciliés dans le Loiret : le collège René Cassin, 32 rue Louis Chevais à Ouzouer-le-Marché (41240), et le…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-12T22:42:18.562Z"
+    },
+    {
+      "titre": "Communes de provenance des collégiens extérieurs au Loiret - Département du Loiret",
+      "lien": "https://www.data.gouv.fr/datasets/communes-de-provenance-des-collegiens-exterieurs-au-loiret-departement-du-loiret",
+      "date": "2026-12-12T00:05:16.839Z",
+      "extrait": "Communes extérieures au département du Loiret dont tout ou partie du territoire relève d'un collège public loirétain : 18 communes — 12 en Eure-et-Loir, 4 dans l'Yonne, 2 dans le Cher — rattachées aux collèges Jean…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-12T22:42:18.562Z"
+    },
+    {
+      "titre": "Sectorisation des collèges - Adresses de rattachement - Département du Loiret",
+      "lien": "https://www.data.gouv.fr/datasets/sectorisation-des-colleges-adresses-de-rattachement-departement-du-loiret",
+      "date": "2026-12-12T00:05:03.284Z",
+      "extrait": "Table de correspondance entre les adresses du département du Loiret et le collège public de rattachement : elle porte la sectorisation des collèges, c'est-à-dire la règle qui associe une adresse à un établissement.…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-12T22:42:18.562Z"
+    },
+    {
+      "titre": "chromote 0.6.0",
+      "lien": "https://opensource.posit.co/blog/2026-12-12_chromote-0-6-0/",
+      "date": "2026-12-12T00:00:00.000Z",
+      "extrait": "We&rsquo;re thrilled to announce the release of chromote 0.6.0. chromote provides an R interface to the Chrome DevTools Protocol , letting you drive Chrome, Chromium, Microsoft Edge, and other Chromium-based browsers…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-12T22:42:18.562Z"
+    },
+    {
+      "titre": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "lien": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "date": "2026-12-11T23:52:35.000Z",
+      "extrait": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-12T22:42:18.562Z"
+    },
     {
       "titre": "John Carmack Floats Measuring How Much Copyrighted Works Contribute After AI Training",
       "lien": "https://joho-todai.com/en/john-carmack-ai-learning-copyright-contribution-measurement/",
@@ -14,6 +134,33 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-11T23:53:42.950Z"
+    },
+    {
+      "titre": "datasette-graphql 3.2a0",
+      "lien": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "date": "2026-12-11T21:16:05.000Z",
+      "extrait": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-12T22:42:18.562Z"
+    },
+    {
+      "titre": "Lieux-dits viticoles des communes grand cru et premier cru de Champagne : surfaces de vigne par lieu-dit (décembre 2026)",
+      "lien": "https://www.data.gouv.fr/datasets/lieux-dits-viticoles-des-communes-grand-cru-et-premier-cru-de-champagne-surfaces-de-vigne-par-lieu-dit-decembre-2026",
+      "date": "2026-12-11T20:39:25.732Z",
+      "extrait": "Combien de lieux-dits portent la vigne des communes grand cru et premier cru de Champagne, de quelle taille, et quel poids chacun a-t-il dans sa commune ? En Champagne, les mentions grand cru et premier cru s'attachent…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-12T22:42:18.562Z"
     },
     {
       "titre": "An Average of 6% of Adults in OECD Countries Use Generative AI at Work Every Day",
