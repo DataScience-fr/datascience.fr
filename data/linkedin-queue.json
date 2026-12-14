@@ -1,5 +1,11 @@
 [
   {
+    "id": "articles/revue-veille-2026-s51",
+    "url": "https://datascience.fr/articles/revue-veille-2026-s51",
+    "date": "2026-12-14",
+    "texte": "Revue de veille, semaine 51 de 2026\n\nPANAME pour auditer la mémorisation des données par les modèles d’IA, la CNIL précise les décisions automatisées et met en demeure la DGFiP, failles non corrigées dans orjson, et deux jeux de données SNCF.\n\nhttps://datascience.fr/articles/revue-veille-2026-s51"
+  },
+  {
     "id": "articles/revue-veille-2026-s50",
     "url": "https://datascience.fr/articles/revue-veille-2026-s50",
     "date": "2026-12-07",
