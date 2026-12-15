@@ -1,6 +1,275 @@
 {
-  "genere_le": "2026-12-13T22:12:04.229Z",
+  "genere_le": "2026-12-15T02:36:19.880Z",
   "items": [
+    {
+      "titre": "OpenAI Introduces Skydive to Control Macs by Voice: Click Response Up to 26 Times as Fast in Tests",
+      "lien": "https://joho-todai.com/en/openai-skydive-voice-control-mac-26x-faster/",
+      "date": "2026-12-15T00:38:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "lien": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "date": "2026-12-14T23:52:55.000Z",
+      "extrait": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Catalogue des données des projets ACT",
+      "lien": "https://www.data.gouv.fr/datasets/catalogue-des-donnees-des-projets-act",
+      "date": "2026-12-14T23:49:25.233Z",
+      "extrait": "Le grand programme Augmented university for Campus and world Transition (ACT) vise à transformer les campus de l’université de Bordeaux en un laboratoire vivant et un incubateur de projets expérimentaux à l’échelle…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Bankrupt Companies' Business Records Become AI Training Assets: Independent Review Has Limits",
+      "lien": "https://joho-todai.com/en/bankrupt-company-data-ai-training-anonymization-verification/",
+      "date": "2026-12-14T23:41:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Account Takeovers and Payment Scams Top U.S. Financial Fraud Survey",
+      "lien": "https://joho-todai.com/en/us-financial-fraud-prevention-account-takeover-impersonation-scams/",
+      "date": "2026-12-14T22:44:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "lien": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "date": "2026-12-14T21:49:44.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Principales criées",
+      "lien": "https://www.data.gouv.fr/datasets/principales-criees",
+      "date": "2026-12-14T16:11:03.350Z",
+      "extrait": "Inventaire des principales criées, réalisé par moissonnage des implantations de sites issus du site de la SAMAP.",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Stations Ifremer (pour aquaculture)",
+      "lien": "https://www.data.gouv.fr/datasets/stations-ifremer-pour-aquaculture",
+      "date": "2026-12-14T16:11:00.648Z",
+      "extrait": "Inventaire des stations IFREMER destinés à l’aquaculture, réalisé par moissonnage des implantations de sites issus du site https://wwz.ifremer.fr/L-institut/Organisation/Carte-des-implantations.",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Toute base de données des vents tempétueux par commune en France depuis 2015",
+      "lien": "https://www.data.gouv.fr/datasets/toute-base-de-donnees-des-vents-tempetueux-par-commune-en-france-depuis-2015",
+      "date": "2026-12-14T16:02:40.081Z",
+      "extrait": "Base de données des vents ≥ 90 km/h par commune en France depuis 2015. Cette base de données est élaborée à partir des mesures observées dans les stations du réseau d'observation de Météo France couplées à une…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Prises d'eau de mer",
+      "lien": "https://www.data.gouv.fr/datasets/prises-deau-de-mer-1",
+      "date": "2026-12-14T15:59:50.208Z",
+      "extrait": "Inventaire des prises d'eau de mer. D'après un recueil effectué entre 2023 et 2026 au près des DDTM",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Base de données des chutes de grêle en Europe par commune depuis 1900",
+      "lien": "https://www.data.gouv.fr/datasets/base-de-donnees-des-chutes-de-grele-en-europe-par-commune-depuis-1900",
+      "date": "2026-12-14T15:50:17.421Z",
+      "extrait": "Cette base a été constituée à partir de relevés météorologiques, de rapports historiques pour la période antérieure à 2000 et des détections réalisées depuis 2000 par notre outil dédié à l'observation des chutes de…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Magnitude fait tourner un modèle d'IA de 66 Go sur une carte graphique de 24 Go",
+      "lien": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/",
+      "date": "2026-12-14T14:10:00.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement",
+      "lien": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
+      "date": "2026-12-14T12:35:00.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
+      "lien": "https://www.cnil.fr/fr/conseils-risques-manipulation",
+      "date": "2026-12-14T12:00:00.000Z",
+      "extrait": "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler. Avant de croire, cliquer ou partager, prenons le temps de vérifier. La CNIL et VIGINUM publient 8…",
+      "source_id": "cnil",
+      "source": "CNIL",
+      "themes": [
+        "reglementation"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "La flotte d’agents IA de CMA CGM",
+      "lien": "https://www.lemagit.fr/etude/La-flotte-dagents-IA-de-CMA-CGM",
+      "date": "2026-12-14T11:46:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
+      "lien": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
+      "date": "2026-12-14T09:25:15.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "La CNIL et l'ANSSI publient PANAME pour tester ce qu'un modèle d'IA a mémorisé",
+      "lien": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/",
+      "date": "2026-12-14T09:20:00.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Great Tables `v1.2.0` and `v1.3.0`: interactive tables with GTI, themes and dark mode, and six new file formats",
+      "lien": "https://opensource.posit.co/blog/2026-12-14_great-tables-1-3/",
+      "date": "2026-12-14T00:00:00.000Z",
+      "extrait": "Great Tables v1.2.0 was released in November, and v1.3.0 followed in December. The first of these is the largest release of the package so far, and its main addition is interactive tables. We rethought their design…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "rig 0.12.0",
+      "lien": "https://opensource.posit.co/blog/2026-12-14_rig-0-12-0/",
+      "date": "2026-12-14T00:00:00.000Z",
+      "extrait": "We&rsquo;re excited to announce rig 0.12.0. rig started as a tool to install and switch between R versions, but it does a lot more now. It also installs and manages R packages, manages the dependencies of R projects,…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "lien": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "date": "2026-12-13T23:45:15.000Z",
+      "extrait": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-15T02:36:19.880Z"
+    },
     {
       "titre": "Generative AI Helps People Create. Why Does Their Work Start to Look Alike?",
       "lien": "https://joho-todai.com/en/generative-ai-helps-creativity-why-similar-works/",
