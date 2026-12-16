@@ -1,6 +1,274 @@
 {
-  "genere_le": "2026-12-15T02:36:19.880Z",
+  "genere_le": "2026-12-16T02:37:12.390Z",
   "items": [
+    {
+      "titre": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "lien": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "date": "2026-12-15T23:54:07.000Z",
+      "extrait": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "datasette-agent-sandbox-sprites 0.1a0",
+      "lien": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "date": "2026-12-15T22:58:14.000Z",
+      "extrait": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags:…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "datasette-agent-sandbox 0.1a0",
+      "lien": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "date": "2026-12-15T22:50:58.000Z",
+      "extrait": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Go Publishes Contribution Rules for the AI Era: Be Ready to Explain Every Changed Line",
+      "lien": "https://joho-todai.com/en/go-programming-language-ai-era-contribution-rules/",
+      "date": "2026-12-15T22:46:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "datasette-secrets 0.3a1",
+      "lien": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "date": "2026-12-15T22:27:05.000Z",
+      "extrait": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "lien": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "date": "2026-12-15T18:00:53.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "lien": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "date": "2026-12-15T15:47:52.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "lien": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "date": "2026-12-15T15:13:08.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Délibérations du Conseil communautaire – GrandSoissons Agglomération – 2021",
+      "lien": "https://www.data.gouv.fr/datasets/deliberations-du-conseil-communautaire-grandsoissons-agglomeration-2021",
+      "date": "2026-12-15T14:55:58.991Z",
+      "extrait": "Ce jeu de données contient l’ensemble des délibérations votées par le Conseil communautaire de GrandSoissons Agglomération pour l'année 2021.\\ Chaque délibération est décrite dans un fichier CSV, et accompagnée de son…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Hôtels indépendants classés : informations lisibles par les machines (décembre 2026)",
+      "lien": "https://www.data.gouv.fr/datasets/hotels-independants-classes-informations-lisibles-par-les-machines-decembre-2026",
+      "date": "2026-12-15T13:48:06.010Z",
+      "extrait": "Ce jeu de données compte les informations pratiques que les sites des hôtels indépendants classés de France donnent sous une forme lisible par une machine (données structurées schema.org) : fiche d'hôtel, prix, heure…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Délibérations du Conseil communautaire – GrandSoissons Agglomération – 2019",
+      "lien": "https://www.data.gouv.fr/datasets/deliberations-du-conseil-communautaire-grandsoissons-agglomeration-2019",
+      "date": "2026-12-15T13:38:37.792Z",
+      "extrait": "Ce jeu de données contient l’ensemble des délibérations votées par le Conseil communautaire de GrandSoissons Agglomération pour l'année 2019.\\ Chaque délibération est décrite dans un fichier CSV, et accompagnée de son…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Salaires minimums des conventions collectives (premier niveau de la grille) comparés au SMIC",
+      "lien": "https://www.data.gouv.fr/datasets/salaires-minimums-des-conventions-collectives-premier-niveau-de-la-grille-compares-au-smic",
+      "date": "2026-12-15T13:29:50.564Z",
+      "extrait": "Ce jeu de données donne, pour chaque convention collective française dont la grille se lit de façon sûre, le plus petit salaire minimum de la grille en vigueur, ramené à un salaire mensuel brut pour 35 heures par…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Délibérations 2013 du Conseil Municipal de la Ville de Soissons",
+      "lien": "https://www.data.gouv.fr/datasets/deliberations-2013-du-conseil-municipal-de-la-ville-de-soissons",
+      "date": "2026-12-15T13:10:39.176Z",
+      "extrait": "Ce jeu de données contient les délibérations du Conseil Municipal de la Ville de Soissons pour l'année 2013, accompagnées des notes explicatives de synthèse en format PDF. Chaque délibération présente un numéro d’acte,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Relate : Neo4j mise sur une base de données graphes à destination des agents IA",
+      "lien": "https://www.lemagit.fr/actualites/366655807/Relate-Neo4j-mise-sur-une-base-de-donnees-graphes-a-destination-des-agents-IA",
+      "date": "2026-12-15T12:55:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Rapport social unique",
+      "lien": "https://www.cnil.fr/fr/rapport-social-unique",
+      "date": "2026-12-15T12:00:00.000Z",
+      "extrait": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL.",
+      "source_id": "cnil",
+      "source": "CNIL",
+      "themes": [
+        "reglementation"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "macOS 27.3 Released With More Granular Permissions for AI Agents and Other Apps",
+      "lien": "https://joho-todai.com/en/macos-27-3-ai-agent-permissions/",
+      "date": "2026-12-15T11:42:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Données de l'étude « L'eau des data centers » : data centers, eau, électricité et climat par pays",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-de-letude-leau-des-data-centers-data-centers-eau-electricite-et-climat-par-pays",
+      "date": "2026-12-15T11:34:26.750Z",
+      "extrait": "Fichiers de données utilisés dans l'application R Shiny « L'eau des data centers » : https://datacente.shinyapps.io/eau-datacenters-sae501/ Les données viennent de plusieurs organismes. Chaque fichier garde sa source…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Cloudflare Introduces Cloudflare Everywhere to Run Workers Outside Its Network",
+      "lien": "https://joho-todai.com/en/cloudflare-everywhere-workers-outside-network/",
+      "date": "2026-12-15T09:52:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Dossier re:Invent26 : AWS veut démontrer qu’il est davantage un artisan de l’IA",
+      "lien": "https://www.lemagit.fr/essentialguide/Dossier-reInvent26-AWS-veut-demontrer-quil-est-davantage-un-artisan-de-lIA",
+      "date": "2026-12-15T09:41:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
+      "lien": "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-lachat/",
+      "date": "2026-12-15T07:58:11.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
     {
       "titre": "OpenAI Introduces Skydive to Control Macs by Voice: Click Response Up to 26 Times as Fast in Tests",
       "lien": "https://joho-todai.com/en/openai-skydive-voice-control-mac-26x-faster/",
@@ -14,6 +282,71 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-15T02:36:19.880Z"
+    },
+    {
+      "titre": "Making Healthcare Pricing Data Accessible in the Browser",
+      "lien": "https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html",
+      "date": "2026-12-15T00:00:00.000Z",
+      "extrait": "[Felix Haba](https://www.felixhaba.com/), an independent developer passionate about healthcare economics, transformed the US government's fragmented Transparency in Coverage dataset into AccessMRF—a browser-accessible,…",
+      "source_id": "duckdb",
+      "source": "DuckDB, blog",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Positron December Release Highlights",
+      "lien": "https://opensource.posit.co/blog/2026-12-15_positron-2026-12-release/",
+      "date": "2026-12-15T00:00:00.000Z",
+      "extrait": "Note Positron is Posit&rsquo;s new, next-generation IDE for data science. Positron is designed to be an extensible, polyglot tool for exploring data and reproducible authoring in Python, SQL, R, and more. Welcome back…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "purrr 1.3.0",
+      "lien": "https://opensource.posit.co/blog/2026-12-15_purrr-1-3-0/",
+      "date": "2026-12-15T00:00:00.000Z",
+      "extrait": "We&rsquo;re delighted to announce the release of purrr 1.3.0! purrr enhances R&rsquo;s functional programming toolkit with a complete and consistent set of tools for working with functions and vectors. You can install…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Quarto 2: Preview Share",
+      "lien": "https://opensource.posit.co/blog/2026-12-15_quarto-2-preview-share/",
+      "date": "2026-12-15T00:00:00.000Z",
+      "extrait": "This is the latest in a series of posts about the design and features of Quarto 2, the ground-up rewrite of the Quarto CLI in Rust (previously: What&rsquo;s next: Quarto 2 and Quarto 2: Parsing and Source Maps ).…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
+    },
+    {
+      "titre": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "lien": "https://huggingface.co/blog/diffusersjs",
+      "date": "2026-12-15T00:00:00.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-16T02:37:12.390Z"
     },
     {
       "titre": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
