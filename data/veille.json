@@ -1,6 +1,154 @@
 {
-  "genere_le": "2026-12-16T17:32:49.467Z",
+  "genere_le": "2026-12-17T13:43:35.378Z",
   "items": [
+    {
+      "titre": "Excel Rolls Out a Way to Undo Individual Copilot Edits",
+      "lien": "https://joho-todai.com/en/excel-copilot-undo-edits-individually/",
+      "date": "2026-12-17T12:41:03.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "Séries longues de l'ITB-GI (militaires des armées, gendarmerie) 2014–2026 T3",
+      "lien": "https://www.data.gouv.fr/datasets/series-longues-de-litb-gi-militaires-des-armees-gendarmerie-2014-2026-t3",
+      "date": "2026-12-17T09:38:25.913Z",
+      "extrait": "Ce jeu de données présente les séries longues trimestrielles de l'indice de traitement brut – grille indiciaire (ITB-GI) pour les militaires des armées (ITB-GI-M), les militaires de la gendarmerie nationale (ITB-GI-G)…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+      "lien": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
+      "date": "2026-12-17T08:42:00.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "PCRS Métropole de Lyon - Format DXF - Téléchargement par commune",
+      "lien": "https://www.data.gouv.fr/datasets/pcrs-metropole-de-lyon-format-dxf-telechargement-par-commune",
+      "date": "2026-12-17T08:30:30.217Z",
+      "extrait": "Données PCRS au format DXF, téléchargeables à l’échelle d’une commune ou d’un arrondissement, dans le système de coordonnées RGF93 v1 / CC46 (EPSG:3946). Pour pouvoir consulter la donnée avec fluidité, les données sont…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "Plans guide 2026 des communes de la Métropole de Lyon",
+      "lien": "https://www.data.gouv.fr/datasets/plans-guide-2026-des-communes-de-la-metropole-de-lyon",
+      "date": "2026-12-17T08:30:27.234Z",
+      "extrait": "Fichiers pdf non structurés des plans guide des communes de la Métropole de Lyon et des arrondissements de la ville de Lyon. L'index des rues utilise un quadrillage communautaire. Les principaux lieux publics sont…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "Pompes à vélo en libre-service de la Métropole de Lyon",
+      "lien": "https://www.data.gouv.fr/datasets/pompes-a-velo-en-libre-service-de-la-metropole-de-lyon",
+      "date": "2026-12-17T08:30:24.808Z",
+      "extrait": "La Métropole de Lyon déploie des stations de gonflage et de réparation sur son territoire. Celles-ci sont implantées sur l'espace public ou dans les parcs de stationnement, selon plusieurs modalités. Elles peuvent être…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "PCRS Métropole de Lyon - Format DXF - Téléchargement par dalle",
+      "lien": "https://www.data.gouv.fr/datasets/pcrs-metropole-de-lyon-format-dxf-telechargement-par-dalle",
+      "date": "2026-12-17T08:30:22.355Z",
+      "extrait": "Données PCRS au format DXF, téléchargeables par dalle, dans le système de coordonnées RGF93 v1 / CC46 (EPSG:3946). Pour pouvoir consulter la donnée avec fluidité, les données sont scindées en dalles de 500 m x 500 m.…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "Référentiel national des bâtiments (RNB) sur le territoire de la Métropole de Lyon",
+      "lien": "https://www.data.gouv.fr/datasets/referentiel-national-des-batiments-rnb-sur-le-territoire-de-la-metropole-de-lyon",
+      "date": "2026-12-17T08:30:19.796Z",
+      "extrait": "Le Référentiel National des Bâtiments (RNB) est un service public numérique, qui répertorie l'ensemble des bâtiments du territoire national et leur associe un identifiant unique et pérenne, appelé ID-RNB. Les bâtiments…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "Stop Asking Coworkers to Verify Long AI Drafts: A Claude Output Debate Grows on Hacker News",
+      "lien": "https://joho-todai.com/en/claude-ai-output-verification-hacker-news-debate/",
+      "date": "2026-12-17T06:11:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "Google Unveils Gemini Titanium for Cyber Defense: Researchers Find More Than 100 Unknown Vulnerabilities in 48 Hours",
+      "lien": "https://joho-todai.com/en/google-gemini-titanium-cyber-defense-ai-100-vulnerabilities/",
+      "date": "2026-12-17T03:32:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "Datasette Enrichments (Datasette Advent Day 16)",
+      "lien": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "date": "2026-12-16T23:54:15.000Z",
+      "extrait": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
     {
       "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
       "lien": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
@@ -83,6 +231,32 @@
       "vu_le": "2026-12-16T17:32:49.467Z"
     },
     {
+      "titre": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
+      "lien": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
+      "date": "2026-12-16T14:15:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "Data Marketplace : Huwise organise la cohabitation des humains et des agents IA",
+      "lien": "https://www.lemagit.fr/actualites/366655997/Data-Marketplace-Huwise-organise-la-cohabitation-des-humains-et-des-agents-IA",
+      "date": "2026-12-16T13:29:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
       "titre": "Compromised DEUTZ Diagnostic Software Updater Affects Over 1,000 Devices, With Suspected AI Involvement",
       "lien": "https://joho-todai.com/en/deutz-engine-diagnostic-software-update-breach-1000-units/",
       "date": "2026-12-16T13:16:00.000Z",
@@ -95,6 +269,32 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-16T17:32:49.467Z"
+    },
+    {
+      "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+      "lien": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
+      "date": "2026-12-16T12:28:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "Agents IA, comment les déployer sans casser son entreprise",
+      "lien": "https://www.lemagit.fr/conseil/Agents-IA-comment-les-deployer-sans-casser-son-entreprise",
+      "date": "2026-12-16T12:27:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-17T13:43:35.378Z"
     },
     {
       "titre": "Hugging Face Memo Series",
@@ -7750,204 +7950,6 @@
       "extrait": "Tip Our (Sara and Simon&rsquo;s) writing is published as an RSS feed at https://opensource.posit.co/tags/ai-newsletter/index.xml . If you&rsquo;d like to get emails when we post , paste the feed URL into a free…",
       "source_id": "posit-open-source",
       "source": "Posit, blog open source",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-      "lien": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-      "date": "2026-11-06T00:00:00.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-      "lien": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-      "date": "2026-11-05T19:35:16.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Ordre du jour de la séance plénière du 5 novembre 2026",
-      "lien": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-5-novembre-2026",
-      "date": "2026-11-05T12:00:00.000Z",
-      "extrait": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 5 novembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Rejeu de session : ces outils qui enregistrent votre activité en ligne",
-      "lien": "https://www.cnil.fr/fr/rejeu-de-session-vos-droits",
-      "date": "2026-11-05T12:00:00.000Z",
-      "extrait": "Lorsque vous naviguez sur Internet ou que vous utilisez une application sur votre téléphone, vos actions peuvent être enregistrées par ce que l’on appelle des outils de rejeu de session. À quoi servent-ils et quels…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Outils de rejeu de session : la CNIL publie sa recommandation pour guider les acteurs",
-      "lien": "https://www.cnil.fr/fr/rejeu-de-session-recommandation",
-      "date": "2026-11-05T12:00:00.000Z",
-      "extrait": "La CNIL publie une recommandation relative aux outils de rejeu de session permettant le suivi et l'analyse du comportement en ligne des utilisateurs. L’objectif est d’aider les acteurs qui conçoivent ces outils et ceux…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "How JetBrains Built Cross-Database Queries into DataGrip with DuckDB",
-      "lien": "https://duckdb.org/2026/11/05/jetbrains-datagrip.html",
-      "date": "2026-11-05T00:00:00.000Z",
-      "extrait": "JetBrains users had long asked to join data across different database connections in a single query. Rather than build its own cross-database query engine, JetBrains embedded DuckDB in DataGrip, using DuckDB’s custom…",
-      "source_id": "duckdb",
-      "source": "DuckDB, blog",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "mizu: thread-speed parallel R and Python over shared memory",
-      "lien": "https://opensource.posit.co/blog/2026-11-05_mizu-0-1-0/",
-      "date": "2026-11-05T00:00:00.000Z",
-      "extrait": "Resampling is an expensive part of modelling work. Fit the same model hundreds of times over, so you attempt to do them in parallel over a pool of workers. However the speedup you get is usually much less than…",
-      "source_id": "posit-open-source",
-      "source": "Posit, blog open source",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-      "lien": "https://huggingface.co/blog/phonon-tts",
-      "date": "2026-11-05T00:00:00.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "datasette-llm 0.1a10",
-      "lien": "https://simonwillison.net/2026/Nov/4/datasette-llm/",
-      "date": "2026-11-04T15:26:02.000Z",
-      "extrait": "Release: datasette-llm 0.1a10 Fixes a bug that affected my agent.datasette.io demo site, where the set of available LLM models was not correctly restricted to just those in the configuration. Tags: datasette , llm",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Privacy for Kids : le CEPD lance une plateforme dédiée à la vie privée des enfants",
-      "lien": "https://www.cnil.fr/fr/cepd-privacy-for-kids",
-      "date": "2026-11-04T12:00:00.000Z",
-      "extrait": "Le Comité européen de la protection des données (CEPD), en lien avec différentes autorités de protection de données, dont la CNIL, lance sa plateforme Privacy for kids dédiée à l’éducation au numérique.",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "datasette-apps 0.3a0",
-      "lien": "https://simonwillison.net/2026/Nov/4/datasette-apps/",
-      "date": "2026-11-04T00:29:36.000Z",
-      "extrait": "Release: datasette-apps 0.3a0 Datasette Apps adds support for hosting and editing custom HTML applications inside of Datasette. These can be created by hand, but it's easier to create them using LLMs via Datasette…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Bring your own agent to Positron with the Positron MCP",
-      "lien": "https://opensource.posit.co/blog/2026-11-04_positron-mcp/",
-      "date": "2026-11-04T00:00:00.000Z",
-      "extrait": "We&rsquo;re very proud of Posit Assistant , our own agentic harness for data science. It&rsquo;s designed to be easy to use and cost efficient , and it is deeply integrated into Positron and RStudio. However, in the…",
-      "source_id": "posit-open-source",
-      "source": "Posit, blog open source",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Community Voices: Interview with Thomas J. Fan, scikit-learn core maintainer",
-      "lien": "https://blog.scikit-learn.org/team/community-voices-thomasjfan/",
-      "date": "2026-11-04T00:00:00.000Z",
-      "extrait": "Author: Cailean Osborne",
-      "source_id": "scikit-learn",
-      "source": "scikit-learn, blog",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "datasette-agent 0.5a0",
-      "lien": "https://simonwillison.net/2026/Nov/3/datasette-agent/",
-      "date": "2026-11-03T23:13:45.000Z",
-      "extrait": "Release: datasette-agent 0.5a0 This is a significant release of Datasette Agent . The most notable new feature is called the panel - it lets the agent chat open and then sit next to pages from Datasette, for example a…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Bringing Local Analytics to the Quant's Desktop",
-      "lien": "https://duckdb.org/2026/11/03/bringing-local-analytics-to-the-quants-desktop.html",
-      "date": "2026-11-03T00:00:00.000Z",
-      "extrait": "After years building kdb+-based data platforms for banks and hedge funds, Ryan Hamilton wanted an analytical engine he could recommend to smaller teams without specialized infrastructure or expensive licensing. DuckDB…",
-      "source_id": "duckdb",
-      "source": "DuckDB, blog",
       "themes": [
         "outils"
       ],
