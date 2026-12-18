@@ -1,6 +1,219 @@
 {
-  "genere_le": "2026-12-17T13:43:35.378Z",
+  "genere_le": "2026-12-18T13:17:52.690Z",
   "items": [
+    {
+      "titre": "Plan Corps de Rue Simplifié",
+      "lien": "https://www.data.gouv.fr/datasets/plan-corps-de-rue-simplifie",
+      "date": "2026-12-18T12:59:05.944Z",
+      "extrait": "Le PCRS est une **[image aérienne de haute précision](https://mapeo.calvados.fr/carto/pcrs/comparateur_ortho_pcrs3.html)**. La résolution est à 5 centimètres, cela signifie qu'un pixel sur l'image représente en réalité…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+      "lien": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+      "date": "2026-12-18T12:00:00.000Z",
+      "extrait": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article&nbsp;10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les…",
+      "source_id": "cnil",
+      "source": "CNIL",
+      "themes": [
+        "reglementation"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2174",
+      "date": "2026-12-18T10:35:53.874Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2173",
+      "date": "2026-12-18T10:35:47.730Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2172",
+      "date": "2026-12-18T09:55:50.683Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2171",
+      "date": "2026-12-18T09:55:23.086Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2170",
+      "date": "2026-12-18T09:54:40.850Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "AI Search Survey Covers 10,344 Domains, Finds 12.2% of Scored Sites Block Training Crawlers",
+      "lien": "https://joho-todai.com/en/ai-search-domain-survey-12-2-percent-learning-refusal/",
+      "date": "2026-12-18T08:46:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+      "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
+      "date": "2026-12-18T08:26:00.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Pangram Mislabels 763 Human-Written Words as 100% AI-Generated, Triggering a $2,500 Bounty",
+      "lien": "https://joho-todai.com/en/ai-detection-pangram-misidentifies-human-763-words-bug-bounty-2500/",
+      "date": "2026-12-18T08:09:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Unblender Runs Blender 4.3.0 Locally in the Browser",
+      "lien": "https://joho-todai.com/en/unblender-blender-4-3-0-browser-local-execution/",
+      "date": "2026-12-18T06:23:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "lien": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "date": "2026-12-18T05:00:13.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+      "lien": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
+      "date": "2026-12-18T04:25:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "lien": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "date": "2026-12-17T21:14:21.000Z",
+      "extrait": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "lien": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "2026-12-17T19:24:18.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "lien": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "2026-12-17T17:52:43.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
     {
       "titre": "Excel Rolls Out a Way to Undo Individual Copilot Edits",
       "lien": "https://joho-todai.com/en/excel-copilot-undo-edits-individually/",
@@ -14,6 +227,32 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "Ordre du jour de la séance plénière du 17 décembre 2026",
+      "lien": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
+      "date": "2026-12-17T12:00:00.000Z",
+      "extrait": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 17 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
+      "source_id": "cnil",
+      "source": "CNIL",
+      "themes": [
+        "reglementation"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Comment une architecture cloud native gère le stockage persistant",
+      "lien": "https://www.lemagit.fr/conseil/Comment-une-architecture-cloud-native-gere-le-stockage-persistant",
+      "date": "2026-12-17T10:25:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-18T13:17:52.690Z"
     },
     {
       "titre": "Séries longues de l'ITB-GI (militaires des armées, gendarmerie) 2014–2026 T3",
@@ -134,6 +373,59 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-17T13:43:35.378Z"
+    },
+    {
+      "titre": "datasette-enrichments-re2 0.2a0",
+      "lien": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "date": "2026-12-17T01:02:01.000Z",
+      "extrait": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "mlfeatures and scikit-learn: pipelines, cross-validation, and tuning",
+      "lien": "https://opensource.posit.co/blog/2026-12-17_mlfeatures-with-scikit-learn/",
+      "date": "2026-12-17T00:00:00.000Z",
+      "extrait": "In the previous post we looked at mlfeatures on its own. How it worked and what it could do by itself. We expect that most of the time when you are using mlfeatures, you will be using it alongside other libraries. One…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "SQL support in Positron",
+      "lien": "https://opensource.posit.co/blog/2026-12-17_positron-sql/",
+      "date": "2026-12-17T00:00:00.000Z",
+      "extrait": "Note Positron is Posit&rsquo;s next-generation IDE for data science. Positron is designed to be an extensible, polyglot tool for exploring data and reproducible authoring in Python, SQL, R, and more. Positron used to…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "lien": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "date": "2026-12-17T00:00:00.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
     },
     {
       "titre": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -467,6 +759,19 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-16T17:32:49.467Z"
+    },
+    {
+      "titre": "Community Voices: Interview with Dea María Léon, scikit-learn core contributor",
+      "lien": "https://blog.scikit-learn.org/team/community-voices-deamarialeon/",
+      "date": "2026-12-16T00:00:00.000Z",
+      "extrait": "Author: Cailean Osborne",
+      "source_id": "scikit-learn",
+      "source": "scikit-learn, blog",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-18T13:17:52.690Z"
     },
     {
       "titre": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -7654,307 +7959,6 @@
       ],
       "langue": "fr",
       "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-      "lien": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-      "date": "2026-11-09T12:34:29.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "Cybersécurité des collectivités territoriales : la CNIL prononce dix sanctions",
-      "lien": "https://www.cnil.fr/fr/sanctions-cybersecurite-collectivites-territoriales",
-      "date": "2026-11-09T12:00:00.000Z",
-      "extrait": "En novembre 2026, la CNIL a prononcé dix sanctions simplifiées à l’encontre de collectivités territoriales et d’un établissement public, pour des manquements relatifs à la cybersécurité.",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "L’IA devrait supprimer entre « 5 % et 15 % » des effectifs, pas 25 % comme chez Microsoft",
-      "lien": "https://www.lemagit.fr/actualites/366654653/LIA-devrait-supprimer-entre-5-et-15-des-effectifs-pas-25-comme-chez-Microsoft",
-      "date": "2026-11-09T11:12:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "Puces IA : l’EFSA se crée pour que le Chips Act de l’UE fonctionne enfin",
-      "lien": "https://www.lemagit.fr/actualites/366654012/Puces-IA-lEFSA-se-cree-pour-que-le-Chips-Act-de-lUE-fonctionne-enfin",
-      "date": "2026-11-09T00:30:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "parse_number() as a SQLite extension: C vs Rust",
-      "lien": "https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/",
-      "date": "2026-11-08T22:26:00.000Z",
-      "extrait": "Research: parse_number() as a SQLite extension: C vs Rust I was out walking the dog when I got curious about how easy/difficult it would be to write a SQLite C extension that adds a parse_number() function for turning…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages",
-      "lien": "https://simonwillison.net/2026/Nov/7/link-rel-next/",
-      "date": "2026-11-07T23:57:46.000Z",
-      "extrait": "datasette #3046: Don&#x27;t serve link: rel=next HTTP headers to Firefox for HTML pages I was looking at the Firefox network panel today when I noticed that requests to a Datasette table page were triggering an HTTP…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-08T13:51:22.867Z"
-    },
-    {
-      "titre": "Baromètre mensuel des prix de la recharge rapide en France",
-      "lien": "https://www.data.gouv.fr/datasets/barometre-mensuel-des-prix-de-la-recharge-rapide-en-france",
-      "date": "2026-11-07T06:46:50.120Z",
-      "extrait": "Prix médian au kWh de la recharge rapide en France, chaque mois, relevé par **Kargit**, planificateur de trajets électriques ([kargit.fr](https://kargit.fr)). Pour chaque série : nombre de bornes, prix médian, 1er et…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-08T13:51:22.867Z"
-    },
-    {
-      "titre": "Scento perfume notes dataset: 244 designer and niche perfumes with notes, scent families and seasons",
-      "lien": "https://www.data.gouv.fr/datasets/scento-perfume-notes-dataset-244-designer-and-niche-perfumes-with-notes-scent-families-and-seasons",
-      "date": "2026-11-06T18:23:21.955Z",
-      "extrait": "# Scento perfume notes dataset Scento is an online perfume decant shop in Paris, France, and this dataset lists 244 designer and niche perfumes from 70 houses with their top, heart and base notes, scent family,…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-07T13:33:07.731Z"
-    },
-    {
-      "titre": "ToyBlocks: A controlled world for robot learning and evaluation",
-      "lien": "https://huggingface.co/blog/allenai/toyblocks",
-      "date": "2026-11-06T14:00:48.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Disponibilité en France des services et fonctionnalités d'IA grand public",
-      "lien": "https://www.data.gouv.fr/datasets/disponibilite-en-france-des-services-et-fonctionnalites-dia-grand-public",
-      "date": "2026-11-06T13:42:34.289Z",
-      "extrait": "Ce jeu de données indique, pour 16 services ou fonctionnalités d'IA grand public, s'ils sont disponibles pour les utilisateurs en France (oui / non / partiel). Chaque ligne s'appuie sur la page officielle de l'éditeur…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-07T13:33:07.731Z"
-    },
-    {
-      "titre": "Baromètre BikUp de la location de vélos entre particuliers et professionnels – 2026",
-      "lien": "https://www.data.gouv.fr/datasets/barometre-bikup-de-la-location-de-velos-entre-particuliers-et-professionnels-2026",
-      "date": "2026-11-06T12:15:27.766Z",
-      "extrait": "BikUp est une plateforme française de location de vélos entre particuliers et professionnels ( ). Ce jeu de données présente les principaux indicateurs de son baromètre 2026 : prix de location par type de vélo, par…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Votes à l'Assemblée nationale : scrutins publics depuis 2020, résultats et décomptes",
-      "lien": "https://www.data.gouv.fr/datasets/votes-a-lassemblee-nationale-scrutins-publics-depuis-2020-resultats-et-decomptes",
-      "date": "2026-11-06T12:07:09.291Z",
-      "extrait": "Scrutins publics de l'Assemblée nationale depuis janvier 2020 (15e, 16e et 17e législatures) : date, objet du vote, résultat, nombre de voix pour, contre, abstentions et non-votants, avec le lien vers la page…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Liste des députés français : groupes, partis, départements et circonscriptions",
-      "lien": "https://www.data.gouv.fr/datasets/liste-des-deputes-francais-groupes-partis-departements-et-circonscriptions",
-      "date": "2026-11-06T12:04:47.581Z",
-      "extrait": "Liste des députés de l'Assemblée nationale, en exercice et anciens : nom, fonction, groupe parlementaire, parti, département, région, circonscription, législature, dates de mandat, lien vers la fiche de l'Assemblée…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Recherches internes : quelles sont les obligations pour les professionnels de santé ?",
-      "lien": "https://www.cnil.fr/fr/recherches-internes-sante-quelles-obligations",
-      "date": "2026-11-06T12:00:00.000Z",
-      "extrait": "Votre établissement emploie des professionnels de santé qui mènent des recherches internes&nbsp;? La CNIL rappelle les règles.",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Oui, l’IA agentique accélère le passage à Rust, mais attention aux déconvenues",
-      "lien": "https://www.lemagit.fr/actualites/366653933/Oui-lIA-agentique-accelere-le-passage-a-Rust-mais-attention-aux-deconvenues",
-      "date": "2026-11-06T11:35:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Prix du quotidien en France : carburant, courses, loyers, Smic et consommation des ménages",
-      "lien": "https://www.data.gouv.fr/datasets/prix-du-quotidien-en-france-carburant-courses-loyers-smic-et-consommation-des-menages",
-      "date": "2026-11-06T10:59:28.290Z",
-      "extrait": "60 séries de l'Insee sur la vie quotidienne des Français, mois par mois : prix du gazole et de l'essence, fioul, gaz, baguette de pain, fruits et légumes, services et artisans, prix par poste de dépense, consommation…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Candidats à l'élection présidentielle 2027 : liste, partis et sources",
-      "lien": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-partis-et-sources",
-      "date": "2026-11-06T10:57:00.097Z",
-      "extrait": "Liste des candidatures à l'élection présidentielle française de 2027 : candidats déclarés, pressentis ou sous réserve, avec leur parti, leur famille politique, la date d'annonce et la source de chaque information. La…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Lois et projets de loi expliqués : contenu, arguments pour et contre, avancement au Parlement",
-      "lien": "https://www.data.gouv.fr/datasets/lois-et-projets-de-loi-expliques-contenu-arguments-pour-et-contre-avancement-au-parlement",
-      "date": "2026-11-06T10:54:26.833Z",
-      "extrait": "Grands textes de loi débattus au Parlement français (Assemblée nationale et Sénat), expliqués simplement : résumé, contenu, arguments des partisans et des opposants attribués à leurs auteurs, état d'avancement et…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "Navigateur d’entreprise sécurisé ou extensions de sécurité : comment choisir",
-      "lien": "https://www.lemagit.fr/conseil/Navigateur-dentreprise-securise-ou-extensions-de-securite-comment-choisir",
-      "date": "2026-11-06T08:43:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "IA agentique et programmation réactive : pourquoi Mistral AI acquiert SkipLabs",
-      "lien": "https://www.lemagit.fr/actualites/366653932/IA-agentique-et-programmation-reactive-pourquoi-Mistral-AI-acquiert-SkipLabs",
-      "date": "2026-11-06T06:57:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "L’heure est l’élagage des projets IA peu fructueux",
-      "lien": "https://www.lemagit.fr/actualites/366653918/Lheure-est-lelagage-des-projets-IA-peu-fructueux",
-      "date": "2026-11-06T04:18:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-07T13:33:07.731Z"
-    },
-    {
-      "titre": "AIOps pour le réseau : les entreprises s’y font, à tâtons",
-      "lien": "https://www.lemagit.fr/actualites/366653814/AIOps-pour-le-reseau-les-entreprises-sy-font-a-tatons",
-      "date": "2026-11-06T00:20:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-06T22:16:02.675Z"
-    },
-    {
-      "titre": "How to monitor costs with Posit Assistant",
-      "lien": "https://opensource.posit.co/blog/2026-11-06_ai-newsletter/",
-      "date": "2026-11-06T00:00:00.000Z",
-      "extrait": "Tip Our (Sara and Simon&rsquo;s) writing is published as an RSS feed at https://opensource.posit.co/tags/ai-newsletter/index.xml . If you&rsquo;d like to get emails when we post , paste the feed URL into a free…",
-      "source_id": "posit-open-source",
-      "source": "Posit, blog open source",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-06T22:16:02.675Z"
     }
   ]
 }
