@@ -1,6 +1,195 @@
 {
-  "genere_le": "2026-12-18T13:17:52.690Z",
+  "genere_le": "2026-12-19T12:43:37.103Z",
   "items": [
+    {
+      "titre": "Google Unveils Gemini Helium: Default Settings Match Its Predecessor’s Best Score With Over 40% Fewer Output Tokens",
+      "lien": "https://joho-todai.com/en/google-gemini-helium-40-percent-output-tokens/",
+      "date": "2026-12-19T12:06:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "As Cyberattacks Mount, Some Executives Urge Staff to Print Critical Information",
+      "lien": "https://joho-todai.com/en/executives-print-sensitive-data-paper-cyber-attacks/",
+      "date": "2026-12-19T09:54:59.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "GitHub AI Scan Distinguishes Weak Cryptography From Code to Review for Post-Quantum Migration",
+      "lien": "https://joho-todai.com/en/github-ai-scan-weak-cryptography-quantum-resistant-migration/",
+      "date": "2026-12-19T08:09:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "Palmarès 2026 des cabinets d’expertise comptable – Couverture par commune et département",
+      "lien": "https://www.data.gouv.fr/datasets/palmares-2026-des-cabinets-dexpertise-comptable-couverture-par-commune-et-departement",
+      "date": "2026-12-18T23:22:56.511Z",
+      "extrait": "Quels territoires sont représentés dans le palmarès 2026 des cabinets d’expertise comptable de l’Observatoire Skoria ? Les deux tables recensent les établissements admissibles, les candidats disposant d’au moins 20…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "Indice de Richesse Annuelle d’un Territoire – Relatif (IRAT-R, France = 100) des communes, EPCI, départements et régions, 2012–2025",
+      "lien": "https://www.data.gouv.fr/datasets/indice-de-richesse-annuelle-dun-territoire-relatif-irat-r-france-100-des-communes-epci-departements-et-regions-2012-2025",
+      "date": "2026-12-18T21:48:42.468Z",
+      "extrait": "L’Indice de Richesse Annuelle d’un Territoire – Relatif (IRAT-R) de chaque commune, intercommunalité (EPCI et EPT), département et région de France, chaque année de 2012 à 2026. Indicateur OASE. La richesse par…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "Décès et taux de mortalité par département, série mensuelle consolidée",
+      "lien": "https://www.data.gouv.fr/datasets/deces-et-taux-de-mortalite-par-departement-serie-mensuelle-consolidee",
+      "date": "2026-12-18T21:42:34.907Z",
+      "extrait": "Série **consolidée et mise à jour chaque mois** des décès par département, avec le taux de mortalité et des indicateurs d'offre de soins, réunis dans des fichiers CSV simples à réutiliser. ### Pourquoi ce jeu de…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "lien": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "date": "2026-12-18T21:31:00.000Z",
+      "extrait": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "Indice de Bien-Être Territorial (IBET) des communes, EPCI, départements et régions, 2008–2024",
+      "lien": "https://www.data.gouv.fr/datasets/indice-de-bien-etre-territorial-ibet-des-communes-epci-departements-et-regions-2008-2024",
+      "date": "2026-12-18T20:57:41.340Z",
+      "extrait": "L’Indice de Bien-Être Territorial (IBET) de chaque commune, intercommunalité (EPCI et EPT), département et région de France, chaque année de 2008 à 2024. C’est un indicateur OASE construit comme un IDH élargi. **13…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "datasette-import-from-url 0.1a1",
+      "lien": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "date": "2026-12-18T19:58:31.000Z",
+      "extrait": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "datasette-open-data-search 0.1a0",
+      "lien": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "date": "2026-12-18T19:54:46.000Z",
+      "extrait": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "Galaxies Gaia avec redshift et coordonnées 3D héliocentriques",
+      "lien": "https://www.data.gouv.fr/datasets/galaxies-gaia-avec-redshift-et-coordonnees-3d-heliocentriques",
+      "date": "2026-12-18T19:38:22.637Z",
+      "extrait": "Ce jeu de données place en trois dimensions, autour du Soleil, les galaxies détectées par le satellite Gaia de l'Agence spatiale européenne pour lesquelles Gaia a estimé un redshift. Il est destiné à la visualisation…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "Mots inventés qui sonnent français, avec leurs définitions inventées",
+      "lien": "https://www.data.gouv.fr/datasets/mots-inventes-qui-sonnent-francais-avec-leurs-definitions-inventees",
+      "date": "2026-12-18T19:28:28.268Z",
+      "extrait": "Ce jeu de données rassemble 18 670 mots qui n'existent pas en français mais qui en ont l'air : ils respectent l'orthographe et les sonorités de la langue, et pourraient figurer dans un dictionnaire. Ils ont été générés…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "ijson-pyodide 3.6.0.post1",
+      "lien": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "date": "2026-12-18T17:30:39.000Z",
+      "extrait": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
+      "lien": "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive",
+      "date": "2026-12-18T14:55:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
     {
       "titre": "Plan Corps de Rue Simplifié",
       "lien": "https://www.data.gouv.fr/datasets/plan-corps-de-rue-simplifie",
@@ -26,6 +215,32 @@
       ],
       "langue": "fr",
       "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "Revoir le webinaire - La procédure de sanction simplifiée",
+      "lien": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+      "date": "2026-12-18T12:00:00.000Z",
+      "extrait": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplifiée.",
+      "source_id": "cnil",
+      "source": "CNIL",
+      "themes": [
+        "reglementation"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-19T12:43:37.103Z"
+    },
+    {
+      "titre": "IAM : 6 tendances à surveiller en 2027",
+      "lien": "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027",
+      "date": "2026-12-18T11:59:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-19T12:43:37.103Z"
     },
     {
       "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
@@ -173,6 +388,19 @@
       ],
       "langue": "fr",
       "vu_le": "2026-12-18T13:17:52.690Z"
+    },
+    {
+      "titre": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "lien": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "2026-12-18T00:00:00.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-19T12:43:37.103Z"
     },
     {
       "titre": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
@@ -7738,227 +7966,6 @@
       ],
       "langue": "fr",
       "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Puces IA : Google élargit sa gamme de TPU, pour les entreprises",
-      "lien": "https://www.lemagit.fr/actualites/366653955/Puces-IA-Google-elargit-sa-gamme-de-TPU-pour-les-entreprises",
-      "date": "2026-11-10T02:00:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Part de superficie forestière avec observation d'une espèce envahissante",
-      "lien": "https://www.data.gouv.fr/datasets/part-de-superficie-forestiere-avec-observation-dune-espece-envahissante",
-      "date": "2026-11-10T01:55:59.250Z",
-      "extrait": "--- 🚧 **INDICATEUR EN COURS DE REVUE** 🚧 👀 Aidez-nous à le fiabiliser : faites nous part de vos retours dans l'onglet **« Discussions »**. --- Cet indicateur mesure la part de la superficie forestière sur laquelle…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Consommation de bois pour le chauffage par type de chaufferie et type de combustible",
-      "lien": "https://www.data.gouv.fr/datasets/consommation-de-bois-pour-le-chauffage-par-type-de-chaufferie-et-type-de-combustible",
-      "date": "2026-11-10T01:55:13.404Z",
-      "extrait": "--- 🚧 **INDICATEUR EN COURS DE REVUE** 🚧 👀 Aidez-nous à le fiabiliser : faites nous part de vos retours dans l'onglet **« Discussions »**. --- Cet indicateur mesure la consommation de bois destiné au chauffage,…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Concentration de polluants dans l'air",
-      "lien": "https://www.data.gouv.fr/datasets/concentration-de-polluants-dans-lair",
-      "date": "2026-11-10T01:55:09.574Z",
-      "extrait": "--- 🚧 **INDICATEUR EN COURS DE REVUE** 🚧 👀 Aidez-nous à le fiabiliser : faites nous part de vos retours dans l'onglet **« Discussions »**. --- Cet indicateur permet de caractériser l'évolution de la pollution…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Répartition des allocataires du revenu de solidarité active et de la prime d'activité par EPCI en Bretagne",
-      "lien": "https://www.data.gouv.fr/datasets/repartition-des-allocataires-du-revenu-de-solidarite-active-et-de-la-prime-dactivite-par-epci-en-bretagne",
-      "date": "2026-11-10T00:00:46.159Z",
-      "extrait": "Bénéficiaires au titre de décembre du revenu de solidartité active (RSA) ou de la prime d'activité (PA) à l'échelle EPCI depuis 2020 selon le type de prestations. Ce jeu présente les foyers allocataires, les personnes…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Ducks in a Column",
-      "lien": "https://duckdb.org/2026/11/10/ducks-in-a-column.html",
-      "date": "2026-11-10T00:00:00.000Z",
-      "extrait": "DuckDB is fast among other reasons because it stores data by column, so a query reads only the columns it names. This post covers DuckDB features that take advantage of that design choice: querying files in place,…",
-      "source_id": "duckdb",
-      "source": "DuckDB, blog",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Decision Models in Hugging Face",
-      "lien": "https://huggingface.co/blog/decision",
-      "date": "2026-11-10T00:00:00.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Pay for Hugging Face Hub with your Google Cloud Account",
-      "lien": "https://huggingface.co/blog/hub-gcp-marketplace",
-      "date": "2026-11-10T00:00:00.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-11T14:42:58.462Z"
-    },
-    {
-      "titre": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context",
-      "lien": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
-      "date": "2026-11-09T15:05:57.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "Comment Binance s’est fait voler plusieurs milliards",
-      "lien": "https://www.lemagit.fr/actualites/366654657/Comment-Binance-sest-fait-voler-plusieurs-milliards",
-      "date": "2026-11-09T13:17:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Piratage des systèmes de réfrigération : l’enquête s’oriente vers Téhéran",
-      "lien": "https://www.lemagit.fr/actualites/366654713/Piratage-des-systemes-de-refrigeration-lenquete-soriente-vers-Teheran",
-      "date": "2026-11-09T13:13:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Saint Brieuc Armor Agglomération - Prescriptions surfaciques se superposant au PLUi",
-      "lien": "https://www.data.gouv.fr/datasets/saint-brieuc-armor-agglomeration-prescriptions-surfaciques-se-superposant-au-plui",
-      "date": "2026-11-09T13:00:48.419Z",
-      "extrait": "Prescriptions surfaciques se superposant au zonage PLUi",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "Saint Brieuc Armor Agglomération - Prescriptions linéaires se superposant au PLUi",
-      "lien": "https://www.data.gouv.fr/datasets/saint-brieuc-armor-agglomeration-prescriptions-lineaires-se-superposant-au-plui",
-      "date": "2026-11-09T13:00:38.228Z",
-      "extrait": "Prescriptions linéaires se superposant au zonage PLUi",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "Saint Brieuc Armor Agglomération - Prescriptions ponctuelles se superposant au PLUi",
-      "lien": "https://www.data.gouv.fr/datasets/saint-brieuc-armor-agglomeration-prescriptions-ponctuelles-se-superposant-au-plui",
-      "date": "2026-11-09T12:59:59.244Z",
-      "extrait": "Prescriptions ponctuelles se superposant au zonage PLUi",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "Saint Brieuc Armor Agglomération - Informations surfaciques annexées au PLUi",
-      "lien": "https://www.data.gouv.fr/datasets/saint-brieuc-armor-agglomeration-informations-surfaciques-annexees-au-plui",
-      "date": "2026-11-09T12:59:32.920Z",
-      "extrait": "Informations surfaciques annexées au PLUi",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "Saint Brieuc Armor Agglomération - Table décrivant le PLUi",
-      "lien": "https://www.data.gouv.fr/datasets/saint-brieuc-armor-agglomeration-table-decrivant-le-plui",
-      "date": "2026-11-09T12:58:54.734Z",
-      "extrait": "Cette table décrit le PLUi (état, historique des procédures ...)",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-09T16:51:50.432Z"
-    },
-    {
-      "titre": "Saint Brieuc Armor Agglomération - Table listant les communes couvertes par le PLUi",
-      "lien": "https://www.data.gouv.fr/datasets/saint-brieuc-armor-agglomeration-table-listant-les-communes-couvertes-par-le-plui",
-      "date": "2026-11-09T12:58:08.561Z",
-      "extrait": "La table dresse la liste des communes couvertes par le document d'urbanisme opposable.",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-09T16:51:50.432Z"
     }
   ]
 }
