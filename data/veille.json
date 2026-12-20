@@ -1,6 +1,140 @@
 {
-  "genere_le": "2026-12-19T12:43:37.103Z",
+  "genere_le": "2026-12-20T12:49:31.355Z",
   "items": [
+    {
+      "titre": "ASOS Used Some AI-Generated Models Without Labeling Them. Agencies Want Disclosure Required",
+      "lien": "https://joho-todai.com/en/asos-ai-generated-models-undisclosed-agencies-demand-transparency/",
+      "date": "2026-12-20T06:32:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-20T12:49:31.355Z"
+    },
+    {
+      "titre": "AI-Enabled Cyberattacks Strain Incident Response Capacity as Sophos Work Hours Rise 63% Year Over Year",
+      "lien": "https://joho-todai.com/en/ai-cyberattack-response-time-sophos-63-percent-increase/",
+      "date": "2026-12-20T06:23:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-20T12:49:31.355Z"
+    },
+    {
+      "titre": "AI-Era Graduate Hiring Shifts as Some Indian Universities Estimate IT Recruitment Fell by Up to 50%",
+      "lien": "https://joho-todai.com/en/ai-era-new-graduate-hiring-shifts-india-universities-it-recruitment/",
+      "date": "2026-12-20T06:13:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-20T12:49:31.355Z"
+    },
+    {
+      "titre": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "lien": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "date": "2026-12-19T23:56:01.000Z",
+      "extrait": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-20T12:49:31.355Z"
+    },
+    {
+      "titre": "Malus CO₂ des voitures particulières en France – barèmes WLTP 2026 et 2027 et écarts par gramme",
+      "lien": "https://www.data.gouv.fr/datasets/malus-co2-des-voitures-particulieres-en-france-baremes-wltp-2026-et-2027-et-ecarts-par-gramme",
+      "date": "2026-12-19T23:32:55.620Z",
+      "extrait": "Contrôlé le 19 décembre 2026. Production privée de MeilleureCarteGrise.fr (éditeur : C.B.S NETWORKING), sans lien avec l'administration. Les montants sont ceux de la loi ; seule leur mise en table est de notre fait. ##…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-20T12:49:31.355Z"
+    },
+    {
+      "titre": "Examen civique 2026 : questions officielles avec réponses et explications (carte de séjour pluriannuelle, carte de résident, naturalisation)",
+      "lien": "https://www.data.gouv.fr/datasets/examen-civique-2026-questions-officielles-avec-reponses-et-explications-carte-de-sejour-pluriannuelle-carte-de-resident-naturalisation",
+      "date": "2026-12-19T19:48:50.179Z",
+      "extrait": "L'examen civique est obligatoire depuis le 1er janvier 2026 pour une première carte de séjour pluriannuelle, une carte de résident ou la naturalisation (arrêté du 10 octobre 2025). C'est un QCM de 40 questions en 45…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-20T12:49:31.355Z"
+    },
+    {
+      "titre": "Examen civique : liste des questions de connaissance publiée par le ministère de l'Intérieur, carte de résident et carte de séjour pluriannuelle (CSV par thème)",
+      "lien": "https://www.data.gouv.fr/datasets/examen-civique-liste-des-questions-de-connaissance-publiee-par-le-ministere-de-linterieur-carte-de-resident-et-carte-de-sejour-pluriannuelle-csv-par-theme",
+      "date": "2026-12-19T18:09:44.819Z",
+      "extrait": "Les 400 questions de connaissance publiées par le ministère de l'Intérieur pour l'examen civique : 209 pour la carte de résident (CR) et 191 pour la carte de séjour pluriannuelle (CSP), en un seul fichier CSV, une…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-20T12:49:31.355Z"
+    },
+    {
+      "titre": "Ruptures de carburant par département (France)",
+      "lien": "https://www.data.gouv.fr/datasets/ruptures-de-carburant-par-departement-france",
+      "date": "2026-12-19T16:10:48.797Z",
+      "extrait": "Relevé **quotidien des ruptures de carburant par département** (gazole, SP95, SP98, E10, E85, GPLc), France métropolitaine et outre-mer. ### Pourquoi ce jeu de données Le flux officiel des prix à la pompe ne donne que…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-20T12:49:31.355Z"
+    },
+    {
+      "titre": "Prix moyens quotidiens des carburants par département (France, depuis 2007)",
+      "lien": "https://www.data.gouv.fr/datasets/prix-moyens-quotidiens-des-carburants-par-departement-france-depuis-2007",
+      "date": "2026-12-19T15:31:20.799Z",
+      "extrait": "Séries **quotidiennes** des prix moyens des carburants (gazole, SP95, SP98, E10, E85, GPLc), pour la France entière et **par département, depuis 2007**. ### Pourquoi ce jeu de données Les données officielles des prix à…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-20T12:49:31.355Z"
+    },
+    {
+      "titre": "DPE au 1er janvier 2027 : les diagnostics qui gagnent une lettre, commune par commune",
+      "lien": "https://www.data.gouv.fr/datasets/dpe-au-1er-janvier-2027-les-diagnostics-qui-gagnent-une-lettre-commune-par-commune",
+      "date": "2026-12-19T12:23:40.920Z",
+      "extrait": "Pour chaque commune, le nombre de diagnostics de performance énergétique (DPE) de logements encore valables, et le nombre de ceux dont l’étiquette s’améliore au **1er janvier 2027**, quand le coefficient qui convertit…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-20T12:49:31.355Z"
+    },
     {
       "titre": "Google Unveils Gemini Helium: Default Settings Match Its Predecessor’s Best Score With Over 40% Fewer Output Tokens",
       "lien": "https://joho-todai.com/en/google-gemini-helium-40-percent-output-tokens/",
@@ -7836,136 +7970,6 @@
       ],
       "langue": "fr",
       "vu_le": "2026-11-11T14:42:58.462Z"
-    },
-    {
-      "titre": "PPRN : Zonages réglementaires des plans de prévention des risques naturels inondation de SAINT PRIVAT (Ardèche)",
-      "lien": "https://www.data.gouv.fr/datasets/pprn-zonages-reglementaires-des-plans-de-prevention-des-risques-naturels-inondation-de-saint-privat-ardeche",
-      "date": "2026-11-10T17:03:47.147Z",
-      "extrait": "Pour les PPR naturels, le code de l'environnement définit deux catégories de zones (L562-1) : les zones exposées aux risques et les zones qui ne sont pas directement exposées aux risques mais sur lesquelles des mesures…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-11T14:42:58.462Z"
-    },
-    {
-      "titre": "PPRN : Zonages réglementaires des plans de prévention des risques naturels inondation de LIMONY (Ardèche)",
-      "lien": "https://www.data.gouv.fr/datasets/pprn-zonages-reglementaires-des-plans-de-prevention-des-risques-naturels-inondation-de-limony-ardeche",
-      "date": "2026-11-10T17:03:40.194Z",
-      "extrait": "Pour les PPR naturels, le code de l'environnement définit deux catégories de zones (L562-1) : les zones exposées aux risques et les zones qui ne sont pas directement exposées aux risques mais sur lesquelles des mesures…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-11T14:42:58.462Z"
-    },
-    {
-      "titre": "PPRN : Zonages réglementaires des plans de prévention des risques naturels inondation de SAINT ÉTIENNE DE FONTBELLON (Ardèche)",
-      "lien": "https://www.data.gouv.fr/datasets/pprn-zonages-reglementaires-des-plans-de-prevention-des-risques-naturels-inondation-de-saint-etienne-de-fontbellon-ardeche",
-      "date": "2026-11-10T17:03:37.737Z",
-      "extrait": "Pour les PPR naturels, le code de l'environnement définit deux catégories de zones (L562-1) : les zones exposées aux risques et les zones qui ne sont pas directement exposées aux risques mais sur lesquelles des mesures…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-11T14:42:58.462Z"
-    },
-    {
-      "titre": "Certifications Qualiopi par catégorie d'action de formation",
-      "lien": "https://www.data.gouv.fr/datasets/certifications-qualiopi-par-categorie-daction-de-formation",
-      "date": "2026-11-10T15:35:27.858Z",
-      "extrait": "Nombre d'organismes certifiés Qualiopi par catégorie d'action au 3 novembre 2026 : actions de formation, bilans de compétences, validation des acquis de l'expérience, actions de formation par apprentissage. Un même…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-11T14:42:58.462Z"
-    },
-    {
-      "titre": "ANSM Open Data",
-      "lien": "https://www.data.gouv.fr/datasets/ansm-open-data",
-      "date": "2026-11-10T14:43:37.979Z",
-      "extrait": "Données ouvertes de l'ANSM (travaux en cours, ne pas utiliser)",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Étude : les RSSI sous pression avec l’adoption rapide de l’IA",
-      "lien": "https://www.lemagit.fr/actualites/366654681/Etude-les-RSSI-sous-pression-avec-ladoption-rapide-de-lIA",
-      "date": "2026-11-10T13:11:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-11T14:42:58.462Z"
-    },
-    {
-      "titre": "Défibrillateurs Automatisés Externes - Seine-Saint-Denis - données OSM",
-      "lien": "https://www.data.gouv.fr/datasets/defibrillateurs-automatises-externes-seine-saint-denis-donnees-osm-1",
-      "date": "2026-11-10T12:35:53.394Z",
-      "extrait": "Ce jeu de données géolocalise les Défibrillateurs Automatisés Externes (DAE) en France. Les champs de ce jeu de données respectent le schéma DAE du référentiel des données publiques de…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "La CNIL sera présente au Salon des maires et des collectivités locales 2026",
-      "lien": "https://www.cnil.fr/fr/salon-maires-collectivites-2026",
-      "date": "2026-11-10T12:00:00.000Z",
-      "extrait": "Du 24 au 26 novembre 2026, la CNIL sera présente au Salon des maires et des collectivités locales pour échanger avec les élus et agents territoriaux et répondre à leurs questions.",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-10T15:14:29.567Z"
-    },
-    {
-      "titre": "Analytique : l’écosystème veut « recycler » les GPU délaissés par les fournisseurs de LLM",
-      "lien": "https://www.lemagit.fr/actualites/366654680/Analytique-lecosysteme-veut-recycler-les-GPU-delaisses-par-les-fournisseurs-de-LLM",
-      "date": "2026-11-10T11:01:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-11T14:42:58.462Z"
-    },
-    {
-      "titre": "Subventions aux associations versées en 2025 (Direction générale de la santé)",
-      "lien": "https://www.data.gouv.fr/datasets/subventions-aux-associations-versees-en-2025-direction-generale-de-la-sante",
-      "date": "2026-11-10T09:55:10.062Z",
-      "extrait": "Liste des données essentielles des conventions de subvention aux partenaires associatifs en 2025 de la Direction générale de la santé (DGS) relevant du ministère chargé de la santé. Les données concernent **le seul BOP…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-10T15:14:29.567Z"
     }
   ]
 }
