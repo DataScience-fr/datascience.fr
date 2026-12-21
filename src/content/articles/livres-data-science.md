@@ -1,10 +1,10 @@
 ---
 title: "Les livres pour apprendre la data science, étape par étape"
 description: "Une sélection courte de livres pour apprendre la data science, rangés par étape : bases en Python et en statistiques, machine learning, production et ingénierie IA. Niveau, édition française et version gratuite pour chacun."
-pubDate: 2026-12-11
+pubDate: 2026-12-21
 tags: [apprentissage, livres, python, machine-learning, ia]
 pilier: true
-draft: true
+draft: false
 linkedin: "Les listes de livres de data science sont souvent des empilements de classiques. La nôtre est rangée par étape du parcours, avec le niveau de chaque livre, l’existence ou non d’une édition française, et les versions gratuites et légales quand il y en a."
 ---
 
@@ -69,10 +69,6 @@ livre à lire si les statistiques sont votre point faible.
 
 **Niveau** : débutant à intermédiaire.
 
-**Édition française** : une traduction, « Statistiques pratiques pour les scientifiques des
-données », est proposée sur la plateforme O’Reilly, accessible par abonnement. Nous n’avons
-vérifié ni sa qualité ni sa disponibilité en librairie.
-
 Pour l’ordre d’apprentissage des outils, voir aussi
 [apprendre Python pour la data science](/articles/apprendre-python-data-science).
 
@@ -131,9 +127,6 @@ ajustement fin. Les schémas rendent accessibles des notions souvent présentée
 abstraite.
 
 **Niveau** : intermédiaire.
-
-**Édition française** : une traduction est proposée sur la plateforme O’Reilly, accessible par
-abonnement. Nous n’avons vérifié ni sa qualité ni sa disponibilité en librairie.
 
 ### AI Engineering, Chip Huyen
 
