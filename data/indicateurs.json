@@ -1,9 +1,9 @@
 {
-  "genere_le": "2026-12-14T22:43:00.620Z",
+  "genere_le": "2026-12-21T13:00:31.243Z",
   "datagouv_datascience": {
     "source": "https://www.data.gouv.fr/api/2/datasets/search/",
     "requete": "data science",
-    "total": 126,
+    "total": 127,
     "derniers": [
       {
         "id": "5da92b1b06e3e7517d29a306",

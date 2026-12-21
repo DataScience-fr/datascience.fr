@@ -1,5 +1,17 @@
 [
   {
+    "id": "articles/livres-data-science",
+    "url": "https://datascience.fr/articles/livres-data-science",
+    "date": "2026-12-21",
+    "texte": "Les listes de livres de data science sont souvent des empilements de classiques. La nôtre est rangée par étape du parcours, avec le niveau de chaque livre, l’existence ou non d’une édition française, et les versions gratuites et légales quand il y en a."
+  },
+  {
+    "id": "articles/revue-veille-2026-s52",
+    "url": "https://datascience.fr/articles/revue-veille-2026-s52",
+    "date": "2026-12-21",
+    "texte": "Revue de veille, semaine 52 de 2026\n\nTensorFlow passe en maintenance, tokenizers 1.0 chez Hugging Face, dux pour interroger DuckDB sur son poste, des modèles de fondation pour données tabulaires, et deux jeux de données sur les carburants et les minima de branche.\n\nhttps://datascience.fr/articles/revue-veille-2026-s52"
+  },
+  {
     "id": "articles/revue-veille-2026-s51",
     "url": "https://datascience.fr/articles/revue-veille-2026-s51",
     "date": "2026-12-14",
