@@ -46,6 +46,8 @@ villes: [Paris, Lyon]
 duree: 9 semaines à temps plein    # facultatif : absent si non publié par l’organisme
 duree_semaines: 9              # facultatif, pour trier
 prix_eur: 7900                 # facultatif ; 0 = gratuit ; absent = non communiqué
+prix_mention: ttc              # facultatif : ttc | ht | exonere, tel qu’affiché par l’organisme ; absent = non précisé
+tva_pct: 20                    # facultatif, seulement si l’organisme publie son taux : HT et TTC sont alors affichés tous les deux
 cpf: true                      # facultatif
 niveau_entree: Bases de Python
 diplome: Titre RNCP de niveau 6

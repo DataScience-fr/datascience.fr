@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import FeedLinks from '../../components/FeedLinks.astro';
-import { TYPES, MODALITES, METIERS, prix } from '../../lib/formations';
+import { TYPES, MODALITES, METIERS, prix, montants } from '../../lib/formations';
 import { catalogueFormations } from '../../lib/jsonld';
 
 const formations = (await getCollection('formations')).sort((a, b) => a.data.nom.localeCompare(b.data.nom, 'fr'));
@@ -62,7 +62,7 @@ const partenaires = formations.filter((f) => f.data.partenaire).length;
             data-tri-type={TYPES[f.data.type]}
             data-tri-modalite={MODALITES[f.data.modalite]}
             data-tri-duree={f.data.duree_semaines ?? ''}
-            data-tri-prix={f.data.prix_eur ?? ''}
+            data-tri-prix={montants(f.data).ttc ?? f.data.prix_eur ?? ''}
             data-tri-cpf={f.data.cpf === undefined ? 'zz' : f.data.cpf ? 'oui' : 'non'}
           >
             <td><a href={`/formations/${f.id}`}>{f.data.nom}</a>{f.data.partenaire && <> <span class="tag badge-partenaire" title="Partenariat commercial déclaré">partenaire</span></>}</td>
@@ -70,7 +70,7 @@ const partenaires = formations.filter((f) => f.data.partenaire).length;
             <td>{TYPES[f.data.type]}</td>
             <td>{MODALITES[f.data.modalite]}{f.data.villes.length > 0 && <span class="small muted"><br />{f.data.villes.join(', ')}</span>}</td>
             <td>{f.data.duree ?? <span class="muted">non communiquée</span>}</td>
-            <td>{prix(f.data.prix_eur)}</td>
+            <td>{prix(f.data)}</td>
             <td>{f.data.cpf === undefined ? '?' : f.data.cpf ? 'oui' : 'non'}</td>
           </tr>
         ))}
