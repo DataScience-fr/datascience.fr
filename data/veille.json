@@ -1,6 +1,192 @@
 {
-  "genere_le": "2026-12-21T16:07:09.227Z",
+  "genere_le": "2026-12-22T14:33:46.436Z",
   "items": [
+    {
+      "titre": "Hacker News Users Propose an Additional Front Page Without AI Stories",
+      "lien": "https://joho-todai.com/en/hacker-news-users-propose-alternative-homepage-without-ai/",
+      "date": "2026-12-22T12:24:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "Moonshot AI Announces Kimi K3.2 Flash: One Million Tokens and Planned Output Pricing at 12% of K3.1 Pro",
+      "lien": "https://joho-todai.com/en/moonshot-ai-kimi-k3-2-flash-1-million-tokens/",
+      "date": "2026-12-22T12:11:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "Anthropic Reportedly Expects Substantial Autonomous AI Self-Improvement as Early as Summer 2027",
+      "lien": "https://joho-todai.com/en/anthropic-ai-self-improvement-2027-summer/",
+      "date": "2026-12-22T11:41:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2180",
+      "date": "2026-12-22T10:09:53.983Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2179",
+      "date": "2026-12-22T09:38:36.702Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2178",
+      "date": "2026-12-22T09:37:29.763Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite",
+      "lien": "https://www.lemagit.fr/actualites/366656193/Controle-de-lIA-les-USA-adoptent-une-loi-a-la-severite-inedite",
+      "date": "2026-12-22T09:23:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "Destination des déchets ménagers collectés en région Hauts-de-France",
+      "lien": "https://www.data.gouv.fr/datasets/destination-des-dechets-menagers-collectes-en-region-hauts-de-france",
+      "date": "2026-12-22T00:00:00.000Z",
+      "extrait": "Ce jeu de données présente les filières de traitement vers lesquels sont envoyés les déchets collectés par le service public. Il détail donc, pour la région : - Le type de déchet - La filière destination (Incinération,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB",
+      "lien": "https://duckdb.org/2026/12/22/ziran-adi-duckdb.html",
+      "date": "2026-12-22T00:00:00.000Z",
+      "extrait": "[Marco Zara](https://www.linkedin.com/in/marco-zara-7b852a89/) observed a gap between spreadsheet tools and expensive enterprise analytics platforms. He built [Ziran ADI](https://www.dataziran.com/), a desktop…",
+      "source_id": "duckdb",
+      "source": "DuckDB, blog",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "Masters des IAE : candidats, places, admis et rang du dernier appelé, formation par formation (Mon Master 2024-2026)",
+      "lien": "https://www.data.gouv.fr/datasets/masters-des-iae-candidats-places-admis-et-rang-du-dernier-appele-formation-par-formation-mon-master-2024-2026",
+      "date": "2026-12-21T23:54:02.342Z",
+      "extrait": "Quels sont les masters d'IAE les plus sélectifs ? Ce jeu rassemble, formation par formation, les résultats des IAE sur la plateforme Mon Master pour les campagnes 2024, 2025 et 2026, et les rapproche de ce que chaque…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "Datasette Files (Datasette Advent Day 21)",
+      "lien": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "date": "2026-12-21T20:27:51.000Z",
+      "extrait": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "Tarifs des logiciels de facturation pour auto-entrepreneurs, relevés chaque jour",
+      "lien": "https://www.data.gouv.fr/datasets/tarifs-des-logiciels-de-facturation-pour-auto-entrepreneurs-releves-chaque-jour",
+      "date": "2026-12-21T19:45:10.158Z",
+      "extrait": "Prix hors taxes par mois des formules de logiciels de facturation destinées aux auto-entrepreneurs et aux indépendants, relevés chaque jour sur la page tarifs officielle de chaque éditeur. Au 21 décembre 2026 : 24…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "lien": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-21T18:12:39.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "lien": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-21T17:08:49.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-22T14:33:46.436Z"
+    },
     {
       "titre": "Avenant n°2 au marché d'élaboration du deuxième PAPI MADON",
       "lien": "https://www.data.gouv.fr/datasets/avenant-ndeg2-au-marche-delaboration-du-deuxieme-papi-madon",
@@ -172,6 +358,19 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-21T16:07:09.227Z"
+    },
+    {
+      "titre": "Quarto 1.11.10: security update for quarto preview",
+      "lien": "https://opensource.posit.co/blog/2026-12-21_quarto-preview-security-update/",
+      "date": "2026-12-21T00:00:00.000Z",
+      "extrait": "Quarto 1.11.10 is out. It fixes two security issues in the server that quarto preview starts. The same fix is in the Quarto 1.12 pre-release, starting with 1.12.4. We recommend that all users upgrade. You can get it…",
+      "source_id": "posit-open-source",
+      "source": "Posit, blog open source",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-22T14:33:46.436Z"
     },
     {
       "titre": "The Web Component (Datasette Advent Day 20)",
@@ -7779,201 +7978,6 @@
       ],
       "langue": "fr",
       "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "lien": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "date": "2026-11-13T14:05:22.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "Plan local d'urbanisme (PLU) dématérialisé - commune de Canly - approbation du 23/04/2019 (remplacé)",
-      "lien": "https://www.data.gouv.fr/datasets/plan-local-durbanisme-plu-dematerialise-commune-de-canly-approbation-du-23-04-2019-remplace",
-      "date": "2026-11-13T12:23:27.931Z",
-      "extrait": "Plan Local d'Urbanisme (PLU) dématérialisé de la commune de Canly - Approbation du 23/04/2019. Ce lot informe du droit à bâtir sur la commune de Canly. Ce PLUi/PLU/POS/CC est numérisé conformément aux prescriptions…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "Plan Local d'Urbanisme (PLU) dématérialisé - commune de Canly - approbation du 26/02/2020 (remplacé)",
-      "lien": "https://www.data.gouv.fr/datasets/plan-local-durbanisme-plu-dematerialise-commune-de-canly-approbation-du-26-02-2020-remplace",
-      "date": "2026-11-13T12:23:15.539Z",
-      "extrait": "Plan Local d'Urbanisme (PLU) dématérialisé de la commune de Canly - Approbation du 26/02/2020. Ce lot informe du droit à bâtir sur la commune de Canly. Ce PLUi/PLU/POS/CC est numérisé conformément aux prescriptions…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "Plan Local d'Urbanisme (PLU) dématérialisé - commune de Canly - approbation du 28/03/2024 (remplacé)",
-      "lien": "https://www.data.gouv.fr/datasets/plan-local-durbanisme-plu-dematerialise-commune-de-canly-approbation-du-28-03-2024-remplace",
-      "date": "2026-11-13T12:23:14.022Z",
-      "extrait": "Plan Local d'Urbanisme (PLU) dématérialisé de la commune de Canly - Approbation du 28/03/2024. Ce lot informe du droit à bâtir sur la commune de Canly. Ce PLUi/PLU/POS/CC est numérisé conformément aux prescriptions…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "Plan Local d'Urbanisme (PLU) dématérialisé - commune de Canly - approbation du 26/10/2021 (remplacé)",
-      "lien": "https://www.data.gouv.fr/datasets/plan-local-durbanisme-plu-dematerialise-commune-de-canly-approbation-du-26-10-2021-remplace",
-      "date": "2026-11-13T12:23:09.112Z",
-      "extrait": "Plan Local d'Urbanisme (PLU) dématérialisé de la commune de Canly - Approbation du 26/10/2021. Ce lot informe du droit à bâtir sur la commune de Canly. Ce PLUi/PLU/POS/CC est numérisé conformément aux prescriptions…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "« Les tokens ont un impact important sur les marges des éditeurs » (Jean-Philippe Couturier, Numeum)",
-      "lien": "https://www.lemagit.fr/actualites/366654706/Les-tokens-ont-un-impact-important-sur-nos-marges-brutes-Jean-Philippe-Couturier-Numeum",
-      "date": "2026-11-13T12:00:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "Chez Databricks, l’ontologie n’est pas si automatique",
-      "lien": "https://www.lemagit.fr/actualites/366654799/Chez-Databricks-lontologie-nest-pas-si-automatique",
-      "date": "2026-11-13T11:28:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "Sauvegarde : Commvault enrichit l’intelligence des restaurations",
-      "lien": "https://www.lemagit.fr/actualites/366654776/Sauvegarde-Commvault-enrichit-lintelligence-des-restaurations",
-      "date": "2026-11-13T11:04:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "Analytique : l’écosystème veut « recycler » les GPU délaissés par les fournisseurs de LLM",
-      "lien": "https://www.lemagit.fr/dessin/Analytique-lecosysteme-veut-recycler-les-GPU-delaisses-par-les-fournisseurs-de-LLM",
-      "date": "2026-11-13T04:26:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "lien": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "date": "2026-11-12T19:07:35.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "Red Hat voit l’IA comme un cheval de Troie pour OpenShift",
-      "lien": "https://www.lemagit.fr/actualites/366654664/Red-Hat-voit-lIA-comme-un-cheval-de-Troie-pour-OpenShift",
-      "date": "2026-11-12T13:13:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "Actualité du CEPD : adéquation de la Corée du Sud, versions finales des BCR-ST, et action coordonnée sur le recrutement via IA",
-      "lien": "https://www.cnil.fr/fr/actualite-du-cepd-adequation-de-la-coree-du-sud-versions-finales-des-bcr-st-et-action-coordonnee-sur",
-      "date": "2026-11-12T12:00:00.000Z",
-      "extrait": "Le 10 novembre 2026, le Comité européen de la protection des données (CEPD) a adopté une déclaration sur l’adéquation de la Corée du Sud en matière de protection des données, ses recommandations finales sur les règles…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "Ordre du jour de la séance plénière du 12 novembre 2026",
-      "lien": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-12-novembre-2026",
-      "date": "2026-11-12T12:00:00.000Z",
-      "extrait": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 12 novembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "Opération Endgame : la saison 4 commence avec Gootloader",
-      "lien": "https://www.lemagit.fr/actualites/366654643/Operation-Endgame-la-saison-4-commence-avec-Gootloader",
-      "date": "2026-11-12T11:23:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-13T14:54:34.040Z"
-    },
-    {
-      "titre": "Trafic maritime 2025 (tous navires, navires de pêche, de passagers, cargos, yachts et tankers)",
-      "lien": "https://www.data.gouv.fr/datasets/trafic-maritime-2025-tous-navires-navires-de-peche-de-passagers-cargos-yachts-et-tankers",
-      "date": "2026-11-12T10:00:48.070Z",
-      "extrait": "Densités de navires estimées par maille de 1 minutes pendant l'année 2025 d'après le dispositif AIS (système de géolocalisation automatique des navires), à travers les six catégories de navires issues des données AIS.",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-12T15:36:22.042Z"
     }
   ]
 }
