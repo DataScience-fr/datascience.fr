@@ -100,11 +100,11 @@ print(f"Entraînement : {len(train)} ventes, test : {len(test)} ventes")
 
 ## Une métrique qui a un sens
 
-Les prix vont de 50 000 € à plusieurs millions : une erreur de 20 000 € est énorme sur un studio
-et négligeable sur une villa. On utilise donc des mesures relatives. La **MdAPE** (erreur
-absolue relative médiane) se lit directement : « la moitié des estimations sont à moins de X %
-du prix réel ». On garde aussi l’erreur absolue moyenne en euros, parlante pour un acheteur, et
-le R², classique mais moins intuitif.
+Les prix vont d’environ 50 000 € à plus de deux millions : une erreur de 20 000 € est énorme sur un
+studio et négligeable sur une villa. On utilise donc des mesures relatives. La **MdAPE** (erreur
+absolue relative médiane) se lit directement : « la moitié des estimations sont à moins de X % du
+prix réel ». On garde aussi l’erreur absolue moyenne en euros, parlante pour un acheteur, et le R²,
+classique mais moins intuitif.
 
 
 ```python
@@ -123,8 +123,9 @@ def evaluer(nom, y_vrai, y_pred):
 
 ## La référence simple
 
-Avant tout apprentissage, une règle de trois : le prix médian au mètre carré de la commune et du
-type de bien, observé sur la période d’entraînement, multiplié par la surface. Si le modèle ne
+Avant tout apprentissage, une règle de trois : le prix moyen au mètre carré de la commune et du
+type de bien (total des prix rapporté au total des surfaces), observé sur la période
+d’entraînement, multiplié par la surface. Si le modèle ne
 bat pas cela, il ne sert à rien.
 
 
@@ -153,9 +154,12 @@ resultats
 
 On modélise le **logarithme** du prix : les effets deviennent multiplicatifs (une commune chère
 multiplie le prix, elle ne lui ajoute pas une somme fixe), et les grandes valeurs n’écrasent plus
-l’ajustement. La commune est encodée en indicatrices, les variables numériques sont
-standardisées. Tout tient dans un pipeline scikit-learn, pour que la même préparation s’applique
-au test sans fuite d’information.
+l’ajustement. La commune est encodée en indicatrices. Les surfaces passent elles aussi au logarithme
+(`log1p`, car la surface de terrain vaut souvent zéro), puis toutes les variables numériques sont
+standardisées. Le nombre de pièces, les coordonnées et le mois restent sur leur échelle : le
+logarithme d’une coordonnée n’a pas de sens, et `log1p` échouerait dans l’ouest de la France, où la
+longitude descend sous −1. Tout tient dans un pipeline scikit-learn, pour que la même préparation
+s’applique au test sans fuite d’information.
 
 
 ```python
@@ -167,9 +171,13 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler, FunctionTransfo
 numeriques = ["surface_reelle_bati", "nombre_pieces_principales", "surface_terrain", "longitude", "latitude", "mois"]
 categorielles = ["code_commune", "type_local"]
 
-log_num = make_pipeline(FunctionTransformer(np.log1p), StandardScaler())
+surfaces = ["surface_reelle_bati", "surface_terrain"]
+autres = [v for v in numeriques if v not in surfaces]
+
+log_surfaces = make_pipeline(FunctionTransformer(np.log1p), StandardScaler())
 preparation = ColumnTransformer([
-    ("num", log_num, numeriques),
+    ("surfaces", log_surfaces, surfaces),
+    ("autres", StandardScaler(), autres),
     ("cat", OneHotEncoder(handle_unknown="ignore"), categorielles),
 ])
 
@@ -186,7 +194,7 @@ resultats
 
                                  MdAPE (%)  Part à moins de 10 % (%)  MAE (€)     R²
     Référence commune × surface       17.5                      29.7  59323.0  0.703
-    Régression ridge (log prix)       17.2                      29.9  57727.0  0.725
+    Régression ridge (log prix)       17.2                      30.0  57726.0  0.724
 
 
 
@@ -199,7 +207,9 @@ scikit-learn est aujourd’hui la méthode de référence sur des données tabul
 
 La commune pose un problème pratique : près de trois cents modalités, trop pour un encodage
 catégoriel direct. On la remplace par un **encodage par la cible** : chaque commune devient le
-prix moyen (en logarithme) observé sur ses ventes d’entraînement. Pour ne pas tricher, le
+prix moyen (en logarithme) observé sur ses ventes d’entraînement, sous la forme d’une moyenne
+lissée vers la moyenne générale pour que les communes à peu de ventes ne reposent pas sur
+quelques prix. Pour ne pas tricher, le
 `TargetEncoder` de scikit-learn calcule cet encodage en validation croisée interne : une vente
 n’est jamais encodée avec sa propre valeur.
 
@@ -234,7 +244,7 @@ resultats
 
                                   MdAPE (%)  Part à moins de 10 % (%)  MAE (€)     R²
     Référence commune × surface        17.5                      29.7  59323.0  0.703
-    Régression ridge (log prix)        17.2                      29.9  57727.0  0.725
+    Régression ridge (log prix)        17.2                      30.0  57726.0  0.724
     Gradient boosting (log prix)       14.3                      36.2  51436.0  0.753
 
 

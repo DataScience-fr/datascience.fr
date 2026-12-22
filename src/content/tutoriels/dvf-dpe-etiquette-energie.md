@@ -93,10 +93,12 @@ print(f"{len(ventes)} ventes, {len(adresses)} adresses distinctes")
 
 ## Géocoder par lot avec l’API de la Base Adresse Nationale
 
-L’API accepte un fichier CSV entier en une requête, sans clé. Elle renvoie pour chaque ligne
+Le service de géocodage de la BAN, opéré par la Géoplateforme de l’IGN, accepte un fichier CSV
+entier en une requête, sans clé. Il renvoie pour chaque ligne
 l’adresse normalisée, ses coordonnées, un **score de confiance** et surtout l’**identifiant BAN**,
 qui est aussi présent dans les DPE. On lui indique les colonnes à utiliser et la colonne du code
-postal, qui lève la plupart des ambiguïtés.
+postal, qui lève la plupart des ambiguïtés. Un envoi aussi gros peut échouer sur un hoquet
+réseau : on le réessaie quelques fois avant d’abandonner.
 
 On ne garde que les résultats au niveau du numéro (`housenumber`) avec un score suffisant : une
 adresse résolue seulement à la rue ou à la commune ne permettrait pas de retrouver le bon
@@ -104,16 +106,24 @@ diagnostic.
 
 
 ```python
-tampon = io.BytesIO(adresses.to_csv(index=False).encode("utf-8"))
-reponse = requests.post(
-    "https://api-adresse.data.gouv.fr/search/csv/",
-    files={"data": ("adresses.csv", tampon, "text/csv")},
-    data=[("columns", "adresse"), ("columns", "nom_commune"), ("postcode", "cp"),
-          ("result_columns", "result_id"), ("result_columns", "result_score"),
-          ("result_columns", "result_type"), ("result_columns", "result_status")],
-    headers=UA, timeout=900,
-)
-reponse.raise_for_status()
+URL_GEOCODAGE = "https://data.geopf.fr/geocodage/search/csv"
+contenu_csv = adresses.to_csv(index=False).encode("utf-8")
+parametres = [("columns", "adresse"), ("columns", "nom_commune"), ("postcode", "cp"),
+              ("result_columns", "result_id"), ("result_columns", "result_score"),
+              ("result_columns", "result_type"), ("result_columns", "result_status")]
+for tentative in range(5):
+    try:
+        reponse = requests.post(
+            URL_GEOCODAGE,
+            files={"data": ("adresses.csv", io.BytesIO(contenu_csv), "text/csv")},
+            data=parametres, headers=UA, timeout=900,
+        )
+        reponse.raise_for_status()
+        break
+    except requests.RequestException:
+        if tentative == 4:
+            raise
+        time.sleep(2 ** tentative)
 geocodage = pd.read_csv(io.StringIO(reponse.text), dtype={"cp": str})
 
 print(geocodage["result_type"].value_counts(dropna=False))
@@ -121,9 +131,9 @@ print(f"Score médian : {geocodage['result_score'].median():.2f}")
 ```
 
     result_type
-    housenumber     27803
-    street           2204
-    locality          199
+    housenumber     27804
+    street           2201
+    locality          201
     municipality      149
     NaN                23
     Name: count, dtype: int64
@@ -151,6 +161,12 @@ L’export national des DPE est trop lourd pour un ordinateur portable. L’API 
 filtrer sur le département et de ne demander que les colonnes utiles, par pages de dix mille
 lignes avec un curseur de pagination. Un demi-million de diagnostics pour le Rhône : comptez
 quelques minutes, et prévoyez de réessayer une page qui échoue, les API publiques ont des hoquets.
+
+Le jeu `dpe03existant` ne contient que les diagnostics établis depuis juillet 2021, date
+d’entrée en vigueur de la nouvelle méthode de calcul : une vente dont le seul DPE est plus
+ancien ne trouvera pas de correspondance. La base est aussi mise à jour en continu : en
+relançant le notebook, les effectifs et les résultats qui suivent varieront légèrement par
+rapport à ceux affichés ici.
 
 
 ```python
@@ -184,20 +200,20 @@ print(f"{len(dpe)} diagnostics de logements dans le département")
 dpe["etiquette_dpe"].value_counts().sort_index()
 ```
 
-    505001 diagnostics de logements dans le département
+    513486 diagnostics de logements dans le département
 
 
 
 
 
     etiquette_dpe
-    A      2741
-    B     19691
-    C    217424
-    D    158145
-    E     72086
-    F     22616
-    G     12298
+    A      2838
+    B     20383
+    C    220810
+    D    160736
+    E     73362
+    F     22911
+    G     12446
     Name: count, dtype: int64
 
 
@@ -236,14 +252,14 @@ print(f"  sans identifiant BAN fiable : {ventes['id_ban'].isna().sum()}")
 print(f"  avec identifiant mais sans DPE compatible : {len(with_ban) - len(appariees)}")
 ```
 
-    Ventes appariées à un DPE : 43434 sur 55997 (77.6%)
-      sans identifiant BAN fiable : 4408
-      avec identifiant mais sans DPE compatible : 8155
+    Ventes appariées à un DPE : 43473 sur 55997 (77.6%)
+      sans identifiant BAN fiable : 4402
+      avec identifiant mais sans DPE compatible : 8122
 
 
 Trois ventes sur quatre trouvent leur diagnostic. Les autres sont des adresses mal résolues, des
-logements vendus sans DPE récent, ou des surfaces qui ne concordent pas : le DPE mesure la
-surface habitable, DVF la surface bâtie, et elles diffèrent parfois de plus de 15 %.
+logements vendus sans DPE établi depuis juillet 2021, ou des surfaces qui ne concordent pas : le DPE
+mesure la surface habitable, DVF la surface bâtie, et elles diffèrent parfois de plus de 15 %.
 
 ## Première question : la décote des passoires thermiques
 
@@ -266,13 +282,13 @@ decote.round(3)
 
                    ventes  ratio_median  ecart_vs_D_%
     etiquette_dpe                                    
-    A                  73         1.172          23.6
-    B                 875         1.117          17.8
-    C               15375         1.092          15.2
-    D               12902         0.948           0.0
-    E                5827         0.896          -5.5
-    F                1695         0.897          -5.4
-    G                 606         0.904          -4.6
+    A                  74         1.178          24.2
+    B                 877         1.120          18.1
+    C               15383         1.092          15.2
+    D               12921         0.948           0.0
+    E                5830         0.895          -5.5
+    F                1696         0.896          -5.5
+    G                 610         0.904          -4.7
 
 
 
@@ -295,19 +311,21 @@ fig.tight_layout()
 
 
     
-![png](/tutoriels/dvf-dpe-etiquette-energie/dvf-dpe-etiquette-energie_12_0.png)
+![Diagramme en barres : écart au prix médian au mètre carré de la commune selon l’étiquette DPE, appartements du Rhône vendus de 2023 à 2025 ; les étiquettes A à C sont au-dessus de la médiane, D à G en dessous](/tutoriels/dvf-dpe-etiquette-energie/dvf-dpe-etiquette-energie_12_0.png)
     
 
 
-À commune égale, l’écart entre un appartement classé C et un appartement classé E ou F se compte
-en dizaines de pourcents. L’étiquette capture aussi l’âge et la qualité du bâti, pas seulement
-l’énergie ; la comparaison ne dit pas ce que rapporterait une rénovation. Mais elle dit ce que le
-marché paie, et c’est précisément ce qu’un modèle de prix doit apprendre.
+À commune égale, un appartement classé E ou F se vend environ 18 % moins cher au mètre carré qu’un
+appartement classé C (ratios médians de 0,90 contre 1,09). L’étiquette capture aussi l’âge et la
+qualité du bâti, pas seulement l’énergie ; la comparaison ne dit pas ce que rapporterait une
+rénovation. Mais elle dit ce que le marché paie, et c’est précisément ce qu’un modèle de prix doit
+apprendre.
 
 ## Seconde question : l’étiquette améliore-t-elle le modèle ?
 
 On reprend le gradient boosting du tutoriel précédent et on l’entraîne deux fois sur les mêmes
-ventes appariées : sans, puis avec l’étiquette (convertie en rang de A à G) et l’année de
+ventes appariées, limitées à celles dont l’année de construction est connue (environ la moitié) :
+sans, puis avec l’étiquette (convertie en rang de A à G) et l’année de
 construction. Même découpage temporel : 2023 et 2024 pour apprendre, 2025 pour tester.
 
 
@@ -355,15 +373,15 @@ print(f"Entraînement : {len(train)} ventes, test : {len(test)} ventes")
 pd.DataFrame(resultats).T
 ```
 
-    Entraînement : 14317 ventes, test : 7394 ventes
+    Entraînement : 14330 ventes, test : 7406 ventes
 
 
 
 
 
                                              MdAPE (%)  Part à moins de 10 % (%)  MAE (€)
-    Sans étiquette                                13.1                      39.6  45153.0
-    Avec étiquette et année de construction       11.2                      45.8  39421.0
+    Sans étiquette                                13.3                      38.8  45272.0
+    Avec étiquette et année de construction       11.2                      45.5  39367.0
 
 
 

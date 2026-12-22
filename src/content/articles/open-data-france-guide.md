@@ -35,27 +35,30 @@ pays.
 | Producteur | Ce qu’on y trouve | Pour apprendre quoi |
 |---|---|---|
 | **INSEE** | Population, emploi, entreprises ([Sirene](/datasets/sirene)), revenus, logement, découpages géographiques | Statistique descriptive, jointures, données territoriales |
-| **DGFiP via Etalab** | [Demandes de valeurs foncières](/datasets/dvf) | Nettoyage, agrégation, régression, cartographie |
+| **DGFiP (version géolocalisée : data.gouv.fr)** | [Demandes de valeurs foncières](/datasets/dvf) | Nettoyage, agrégation, régression, cartographie |
 | **IGN** | Admin Express (contours administratifs), BD TOPO, orthophotos | Géomatique, jointures spatiales |
 | **Météo-France** | Observations et climatologies, ouvertes depuis 2024 | Séries temporelles |
 | **Ministère de la Transition écologique, ADEME** | Énergie, émissions, diagnostics de performance énergétique | Données environnementales, classification |
 | **Santé publique France, ministère de la Santé** | Indicateurs de santé, données d’urgence | Épidémiologie, séries temporelles |
 | **France Travail** | Offres d’emploi (API), statistiques du marché du travail | Texte, observatoires |
 | **SNCF, RATP, Île-de-France Mobilités** | Horaires, fréquentation, ponctualité | Graphes, séries temporelles |
-| **Base Adresse Nationale** | Toutes les adresses de France, avec une API de géocodage | Géocodage, nettoyage d’adresses |
+| **Base Adresse Nationale** | Toutes les adresses de France, avec une API de géocodage désormais opérée par l’IGN sur la Géoplateforme | Géocodage, nettoyage d’adresses |
 | **Open Food Facts** | Produits alimentaires, base collaborative | Classification, données incomplètes |
 
 ## Les licences, en bref
 
-- **Licence Ouverte 2.0** (Etalab) : la licence par défaut des administrations françaises.
-  Libre réutilisation, y compris commerciale, à condition de citer la source.
+- **Licence Ouverte 2.0** (Etalab) : la licence la plus courante des administrations
+  françaises. Libre réutilisation, y compris commerciale, à condition de citer la source et la
+  date de dernière mise à jour.
 - **ODbL** : utilisée par OpenStreetMap et certaines collectivités. Réutilisation libre, mais
   une base dérivée doit être partagée sous la même licence.
-- **Licences spécifiques** : certaines données (INSEE historiques, données de santé) ont leurs
-  propres conditions. Toujours lire la page du jeu de données.
+- **Licences spécifiques** : certaines données (DVF, données de santé) ont leurs propres
+  conditions d’utilisation. Toujours lire la page du jeu de données.
 
 Pour un projet d’apprentissage ou un portfolio, la Licence Ouverte ne pose aucune contrainte en
-dehors de la mention de la source.
+dehors de la mention de la source. Exception notable : DVF, sous Licence Ouverte, interdit la
+réidentification des personnes et l’indexation des données par les moteurs de recherche ; ne
+publiez pas de ventes individuelles.
 
 ## Télécharger ou interroger
 
@@ -75,7 +78,7 @@ filtrer un CSV sans le télécharger. Une API demande parfois une clé gratuite.
   lignes de bus sont le plus souvent en retard le lundi matin » en est un.
 
 Le [catalogue](/datasets) du site indique, pour chaque jeu de données, un niveau, un volume et
-les pièges connus. Il est lui-même publié en données ouvertes.
+les pièges connus.
 
 ## Pour aller plus loin
 
