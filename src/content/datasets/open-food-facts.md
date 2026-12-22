@@ -23,9 +23,14 @@ classification dont la règle de calcul est publique, donc vérifiable.
 
 ## À savoir avant de charger
 
+- Le CSV est séparé par des tabulations et encodé en UTF-8 : `sep="\t"` avec pandas.
 - Ne jamais charger le CSV complet en mémoire avec pandas sans sélectionner des colonnes ; le
-  Parquet et DuckDB sont faits pour cela.
-- La licence ODbL impose de partager sous la même licence toute base dérivée publiée.
+  Parquet et DuckDB sont faits pour cela. Le Parquet, hébergé sur Hugging Face, est une version
+  simplifiée de l’export JSONL : ses colonnes ne sont pas celles du CSV.
+- La base est sous licence ODbL, qui impose de partager sous la même licence toute base dérivée
+  publiée ; les contenus individuels sont sous DbCL et les photos des produits sous CC BY-SA.
+- Deux versions de l’algorithme du Nutri-Score coexistent (2021 et 2023) : vérifier laquelle a
+  servi à calculer `nutriscore_grade` avant d’en faire une cible de classification.
 - Les champs de catégorie et de marque sont saisis librement : prévoir une normalisation.
 
 ## Usages typiques

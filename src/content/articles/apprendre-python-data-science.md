@@ -58,10 +58,11 @@ les paquets, un outil comme uv ou conda évite la plupart des problèmes d’ins
 | 3 et 4 | pandas : filtrer, grouper, joindre | DVF et les contours communaux |
 | 5 | Visualiser : distributions, séries temporelles, cartes simples | Prix au m² par commune |
 | 6 | Nettoyage réel : doublons, valeurs aberrantes, types | [Sirene](/datasets/sirene), un extrait |
-| 7 | Premier modèle avec scikit-learn | Prédire un prix au m² |
-| 8 | Projet complet publié sur Git | Au choix dans le [catalogue](/datasets) |
+| 7 | Premier modèle avec scikit-learn | Prédire le prix d’un logement |
+| 8 | Projet complet publié sur GitHub ou GitLab | Au choix dans le [catalogue](/datasets) |
 
-Le tutoriel [Premiers pas avec DVF](/tutoriels/premiers-pas-dvf) couvre les semaines 1 à 5.
+Le tutoriel [Premiers pas avec DVF](/tutoriels/premiers-pas-dvf) couvre les semaines 1 et 2 et
+une partie des semaines 3 et 4 (filtrer, grouper).
 
 ## Python ou R ?
 

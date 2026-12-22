@@ -7,7 +7,7 @@ tags: [geographie, cartographie]
 producteur: "Institut national de l’information géographique et forestière (IGN)"
 url: "https://www.data.gouv.fr/datasets/admin-express-admin-express-cog-admin-express-cog-carto-admin-express-cog-carto-pe-admin-express-cog-carto-plus-pe"
 licence: "Licence Ouverte 2.0"
-formats: [Shapefile, WMS]
+formats: [GeoPackage, GeoParquet, Shapefile, WMS, WFS]
 themes: [geographie, territoires]
 niveau: intermediaire
 volume: "Quelques centaines de Mo par millésime ; environ 35 000 communes"
@@ -17,9 +17,10 @@ draft: true
 ## Pourquoi ce jeu de données
 
 Dès qu’un résultat est agrégé par commune ou par département, il faut le dessiner, et pour cela
-il faut les contours. Admin Express est la référence : il suit le Code officiel géographique de
-l’INSEE, ce qui garantit que les codes commune correspondent à ceux des autres jeux de données
-publics, DVF et Sirene compris.
+il faut les contours. Admin Express est la référence. Ses déclinaisons COG et COG CARTO suivent
+le Code officiel géographique de l’INSEE au 1er janvier, ce qui garantit que les codes commune
+correspondent à ceux des autres jeux de données publics, DVF et Sirene compris. L’édition
+ADMIN EXPRESS simple, mensuelle, reflète l’état à la date d’extraction.
 
 ## À savoir avant de charger
 
@@ -27,9 +28,15 @@ publics, DVF et Sirene compris.
   cartes à l’échelle nationale ou régionale ; la version complète est lourde.
 - Les communes changent chaque année (fusions) : prendre le millésime correspondant à l’année
   des données à cartographier, sinon des codes ne correspondront plus.
-- En métropole, les fichiers sont en projection Lambert 93 ; penser à reprojeter en WGS 84 pour les
-  cartes web. GeoPandas lit les fichiers Shapefile directement. Des flux WMS permettent aussi
-  d’afficher les contours sans téléchargement.
+- En métropole, les fichiers sont en projection Lambert 93, et en projections UTM locales outre-mer.
+  Pour les cartes web, reprojeter en WGS 84 ou télécharger directement l’édition WGS 84 qui
+  couvre toute la France.
+- Depuis le millésime 2025, les fichiers sont livrés en GeoPackage, et aussi en GeoParquet pour
+  l’édition WGS 84 de 2026. Le Shapefile s’arrête au millésime 2024. Les archives sont au
+  format .7z : les décompresser avant lecture (par exemple avec py7zr). GeoPandas lit ensuite
+  directement les GeoPackage et GeoParquet.
+- Des flux WMS permettent d’afficher les contours sans téléchargement, et des flux WFS
+  d’interroger les géométries.
 
 ## Usages typiques
 

@@ -23,13 +23,13 @@ d’entraînement n’a rien appris, il a mémorisé.
 ## Un exemple concret
 
 Les [Demandes de valeurs foncières](/datasets/dvf) donnent le prix, la surface, le type et la
-commune de chaque bien vendu en France. Pour estimer le prix d’un appartement, on pourrait écrire
-des règles : tant par mètre carré à Lyon, tant à Villeurbanne, une majoration pour les grandes
-surfaces. Ce serait long, fragile et vite dépassé.
+commune de chaque bien vendu en France, hors Alsace, Moselle et Mayotte. Pour estimer le prix
+d’un logement, on pourrait écrire des règles : tant par mètre carré à Lyon, tant à Villeurbanne,
+une majoration pour les grandes surfaces. Ce serait long, fragile et vite dépassé.
 
-En machine learning, on donne au modèle des centaines de milliers de ventes passées avec leur
-prix. Le modèle apprend les relations entre surface, commune, nombre de pièces, année et prix. On
-teste ensuite sur des ventes mises de côté : si l’erreur médiane est de 14 %, on sait ce que vaut
+En machine learning, on donne au modèle des dizaines de milliers de ventes passées avec leur
+prix. Le modèle apprend les relations entre surface, nombre de pièces, commune, localisation,
+type de bien, mois de la vente et prix. On teste ensuite sur des ventes mises de côté : si l’erreur médiane est de 14 %, on sait ce que vaut
 le modèle. Le tutoriel [Premiers pas avec DVF](/tutoriels/premiers-pas-dvf) prépare les données, et
 [Prédire le prix d’un appartement](/tutoriels/modeliser-prix-dvf) construit ce modèle : son
 erreur relative médiane est d’environ 14 % sur les ventes de 2025 du Rhône.
