@@ -110,3 +110,13 @@ sources:
     # Média tech généraliste : seuls les sujets data et IA sont retenus. Source proposée par le
     # média lui-même le 3 décembre 2026, inclusion gratuite.
     mots_cles: [AI, artificial intelligence, machine learning, deep learning, LLM, language model, neural network, data science, dataset, open data, analytics, statistics, Python, Jupyter, pandas]
+
+  - id: anriku-patterns
+    nom: Anriku Patterns
+    url: https://anriku.com/en/patterns/feed.xml
+    site: https://anriku.com
+    themes: [outils]
+    langue: en
+    max_items: 3
+    extrait: false
+    mots_cles: [bigquery, sql, parquet]
