@@ -79,6 +79,7 @@ interface FormationInfo {
   villes: string[];
   duree?: string;
   prix_eur?: number;
+  prix_mention?: 'ttc' | 'ht' | 'exonere';
   diplome?: string;
   niveau_entree?: string;
 }
@@ -97,7 +98,21 @@ export function formation(f: FormationInfo) {
     educationalCredentialAwarded: f.diplome,
     coursePrerequisites: f.niveau_entree,
     offers: f.prix_eur !== undefined
-      ? { '@type': 'Offer', price: f.prix_eur, priceCurrency: 'EUR', category: f.prix_eur === 0 ? 'Free' : 'Paid', url: f.url }
+      ? {
+          '@type': 'Offer',
+          price: f.prix_eur,
+          priceCurrency: 'EUR',
+          category: f.prix_eur === 0 ? 'Free' : 'Paid',
+          url: f.url,
+          priceSpecification: f.prix_mention
+            ? {
+                '@type': 'PriceSpecification',
+                price: f.prix_eur,
+                priceCurrency: 'EUR',
+                valueAddedTaxIncluded: f.prix_mention !== 'ht',
+              }
+            : undefined,
+        }
       : undefined,
     hasCourseInstance: {
       '@type': 'CourseInstance',

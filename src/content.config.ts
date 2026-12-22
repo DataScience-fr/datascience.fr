@@ -58,6 +58,13 @@ const formations = defineCollection({
     duree: z.string().optional(),
     duree_semaines: z.number().int().positive().optional(),
     prix_eur: z.number().nonnegative().optional(),
+    /**
+     * Ce que représente `prix_eur`, tel que la page de l'organisme l'indique : `ttc`, `ht`, ou
+     * `exonere` (organisme exonéré de TVA, HT = TTC). Absent : mention non précisée par l'organisme.
+     */
+    prix_mention: z.enum(['ttc', 'ht', 'exonere']).optional(),
+    /** Taux de TVA en %, seulement s'il est publié par l'organisme : permet d'afficher HT et TTC. */
+    tva_pct: z.number().min(0).max(100).optional(),
     cpf: z.boolean().optional(),
     niveau_entree: z.string().optional(),
     diplome: z.string().optional(),

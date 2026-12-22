@@ -35,7 +35,7 @@ const jsonLd = [
     <table>
       <tbody>
         <tr><th scope="row">Durée</th><td>{f.duree ?? 'non communiquée'}</td></tr>
-        <tr><th scope="row">Prix</th><td>{prix(f.prix_eur)}</td></tr>
+        <tr><th scope="row">Prix</th><td>{prix(f)}</td></tr>
         <tr><th scope="row">Financement CPF</th><td>{f.cpf === undefined ? 'non renseigné' : f.cpf ? 'éligible' : 'non éligible'}</td></tr>
         {f.villes.length > 0 && <tr><th scope="row">Lieux</th><td>{f.villes.join(', ')}</td></tr>}
         {f.niveau_entree && <tr><th scope="row">Niveau d’entrée</th><td>{f.niveau_entree}</td></tr>}

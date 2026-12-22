@@ -12,6 +12,7 @@ duree: 1 an (M2) ou 2 ans (M1 + M2) selon le niveau d'entrée, à temps plein
 # duree_semaines dérivée du champ duree (1 an(s) × 52), pour le tri du comparateur ; durée de la première modalité citée.
 duree_semaines: 52
 prix_eur: 31540
+prix_mention: ttc # relevé sur la page de l’organisme (voir le commentaire du prix)
 niveau_entree: Bac +3 ou Bac +4 en ingénierie, sciences, mathématiques, statistiques, gestion ou économie ; test de management (GMAT, GRE ou Tage Mage) et test d'anglais exigés
 diplome: Diplôme Bac +5 conférant le grade de master
 metiers: [data-scientist, data-analyst]
