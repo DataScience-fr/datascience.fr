@@ -1,6 +1,167 @@
 {
-  "genere_le": "2026-12-22T14:33:46.436Z",
+  "genere_le": "2026-12-23T14:16:45.626Z",
   "items": [
+    {
+      "titre": "Liste officielle des questions de connaissance - CSP",
+      "lien": "https://www.data.gouv.fr/datasets/liste-officielle-des-questions-de-connaissance-csp",
+      "date": "2026-12-23T09:49:24.994Z",
+      "extrait": "Voici les questions de connaissances qui pourront être posées lors de l'examen civique de niveau carte de séjour pluriannuelle (CSP). L'examen civique comporte également des questions de mises en situation qui ne sont…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
+    {
+      "titre": "AI Enters Emailed Bank Verification Codes Without Permission in Tests of All Eight Models",
+      "lien": "https://joho-todai.com/en/ai-auto-fills-bank-auth-codes-8-ai-models-tested/",
+      "date": "2026-12-23T06:33:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
+    {
+      "titre": "The Register Publishes How Its Rambler Bench Measures Performance With Real-World Tasks",
+      "lien": "https://joho-todai.com/en/the-register-rambler-bench-measurement-method/",
+      "date": "2026-12-23T06:25:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
+    {
+      "titre": "Windows 11 Paint and Notepad AI Features Demand a Paid Subscription Even After Sign-In",
+      "lien": "https://joho-todai.com/en/windows-11-paint-notepad-ai-features-paid-subscription/",
+      "date": "2026-12-23T06:07:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
+    {
+      "titre": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI",
+      "lien": "https://www.lemagit.fr/conseil/OUTSCALE-sur-la-marketplace-AWS-les-points-de-vigilance-juridique-pour-les-DSI",
+      "date": "2026-12-23T03:57:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
+    {
+      "titre": "Sites internet des mairies en Isère, Savoie, Haute-Savoie, Ain et Rhône : relevé 2026",
+      "lien": "https://www.data.gouv.fr/datasets/sites-internet-des-mairies-en-isere-savoie-haute-savoie-ain-et-rhone-releve-2026",
+      "date": "2026-12-23T00:09:30.823Z",
+      "extrait": "Ce jeu de données décrit les sites internet des mairies de 1 721 communes de cinq départements, relevés en décembre 2026. 1 541 communes ont un site déclaré, 1 313 ont été lus. Les résultats sont donnés par…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
+    {
+      "titre": "Prix des sites internet publics dans les marchés publics (2019-2026)",
+      "lien": "https://www.data.gouv.fr/datasets/prix-des-sites-internet-publics-dans-les-marches-publics-2019-2026",
+      "date": "2026-12-23T00:08:04.510Z",
+      "extrait": "Ce jeu de données réunit 112 marchés publics passés pour créer ou refondre un site internet, signés du 1er juillet 2019 au 28 octobre 2026 : 35 par des communes, 33 par des intercommunalités, 44 par d'autres acheteurs…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
+    {
+      "titre": "From SQL Bridge to Agent Infrastructure: DuckDB at Hex",
+      "lien": "https://duckdb.org/2026/12/23/hex-agent-infrastructure.html",
+      "date": "2026-12-23T00:00:00.000Z",
+      "extrait": "[Hex](https://hex.tech/) first adopted DuckDB in 2021 to let analysts query Python DataFrames with SQL. Today, it helps power an AI analytics platform where people across a company can explore data and build apps. With…",
+      "source_id": "duckdb",
+      "source": "DuckDB, blog",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
+    {
+      "titre": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "lien": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "date": "2026-12-22T23:58:27.000Z",
+      "extrait": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
+    {
+      "titre": "datasette-export-database 0.3a3",
+      "lien": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "date": "2026-12-22T23:57:20.000Z",
+      "extrait": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
+    {
+      "titre": "Baromètre des offres d’alternance et de stage publiées sur les sites carrières des entreprises",
+      "lien": "https://www.data.gouv.fr/datasets/barometre-des-offres-dalternance-et-de-stage-publiees-sur-les-sites-carrieres-des-entreprises",
+      "date": "2026-12-22T18:40:51.282Z",
+      "extrait": "Chaque jour, le nombre d'offres d'alternance et de stage que les entreprises publient sur leurs propres sites carrières, relevées par The First Door sur dix logiciels de recrutement (Ashby, Flatchr, Greenhouse, Lever,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
+    {
+      "titre": "Les pensions de retraite des militaires de la gendarmerie en 2025",
+      "lien": "https://www.data.gouv.fr/datasets/les-pensions-de-retraite-des-militaires-de-la-gendarmerie-en-2025",
+      "date": "2026-12-22T15:59:33.617Z",
+      "extrait": "Ce jeu de données rassemble les statistiques relatives aux pensions militaires de retraite des militaires de la gendarmerie nationale en 2025 (avec des séries historiques remontant à 2021), extraites du *Panorama…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-23T14:16:45.626Z"
+    },
     {
       "titre": "Hacker News Users Propose an Additional Front Page Without AI Stories",
       "lien": "https://joho-todai.com/en/hacker-news-users-propose-alternative-homepage-without-ai/",
@@ -42,6 +203,19 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-22T14:33:46.436Z"
+    },
+    {
+      "titre": "SAP rachète le français Pigment pour en faire sa future plateforme de planification de référence",
+      "lien": "https://www.lemagit.fr/actualites/366656156/SAP-rachete-le-francais-Pigment-pour-en-faire-sa-future-plateforme-de-planification-de-reference",
+      "date": "2026-12-22T10:27:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-23T14:16:45.626Z"
     },
     {
       "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
@@ -7806,178 +7980,6 @@
       ],
       "langue": "fr",
       "vu_le": "2026-11-15T14:18:45.428Z"
-    },
-    {
-      "titre": "datasette-vega 0.7",
-      "lien": "https://simonwillison.net/2026/Nov/14/datasette-vega/",
-      "date": "2026-11-14T17:09:09.000Z",
-      "extrait": "Release: datasette-vega 0.7 A new release of Datasette's longest untouched plugin, for rendering charts (using Vega-Lite ) against data in a table or custom query. The last release was in July 2018! I finally bumped it…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-15T14:18:45.428Z"
-    },
-    {
-      "titre": "datasette-cluster-map 0.19",
-      "lien": "https://simonwillison.net/2026/Nov/13/datasette-cluster-map/",
-      "date": "2026-11-13T23:02:45.000Z",
-      "extrait": "Release: datasette-cluster-map 0.19 One of the oldest Datasette plugins, and still one of my favorites. It now works with Datasette 1.0a42, and depends on the new datasette-leaflet to ensure OpenStreetMap tiles are…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "datasette-leaflet 0.3",
-      "lien": "https://simonwillison.net/2026/Nov/13/datasette-leaflet/",
-      "date": "2026-11-13T22:30:54.000Z",
-      "extrait": "Release: datasette-leaflet 0.3 OpenStreetMap have a very reasonable policy that hits to their hosted tile server should send a referrer header . Datasette table pages used the Referrer-Policy: no-referrer HTTP header,…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "Exonération de CFE par commune en 2026 (zones FRR et quartiers prioritaires)",
-      "lien": "https://www.data.gouv.fr/datasets/exoneration-de-cfe-par-commune-en-2026-zones-frr-et-quartiers-prioritaires",
-      "date": "2026-11-13T19:12:11.383Z",
-      "extrait": "Ce jeu de données indique, pour chacune des 34 873 communes françaises, si une entreprise qui s'y crée en 2026 peut être exonérée de cotisation foncière des entreprises (CFE). Deux dispositifs sont couverts : * France…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "Contours des codes postaux france (Code Officiel Géographique 2026)",
-      "lien": "https://www.data.gouv.fr/datasets/contours-des-codes-postaux-france-code-officiel-geographique-2026",
-      "date": "2026-11-13T18:45:04.728Z",
-      "extrait": "Ce jeu de données propose les contours géographiques des codes postaux de France entière (métropole, départements et régions d'outre-mer, collectivités d'outre-mer), sur la géographie communale au 1er janvier 2026 (COG…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "Wheeltainer rue des chantier ; Le Havre",
-      "lien": "https://www.data.gouv.fr/datasets/wheeltainer-rue-des-chantier-le-havre",
-      "date": "2026-11-13T18:27:25.219Z",
-      "extrait": "Ce jeu de données répond aux spécifications du schéma IRVE statique",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-      "lien": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-      "date": "2026-11-13T18:00:39.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "US Automatic Renewal Laws by State",
-      "lien": "https://www.data.gouv.fr/datasets/us-automatic-renewal-laws-by-state",
-      "date": "2026-11-13T17:10:44.110Z",
-      "extrait": "US Automatic Renewal Laws by State. Postbye ( ) is a subscription-cancellation service and cancellation letter service: name the company you want to leave and Postbye writes a formal cancellation letter, mails it by…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "XYBench: Helping with the problem behind the question",
-      "lien": "https://huggingface.co/blog/allenai/xybench",
-      "date": "2026-11-13T17:02:35.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "Évolution du classement des emplois de sous-préfet depuis 1994",
-      "lien": "https://www.data.gouv.fr/datasets/evolution-du-classement-des-emplois-de-sous-prefet-depuis-1994",
-      "date": "2026-11-13T16:33:42.663Z",
-      "extrait": "Les sous-préfets exercent sur des fonctions et selon des lieux d'affectation variés. L'ensemble de ces postes font l'objet d'un classement prévu par arrêté publié au Journal officiel, classement qui a fortement varié…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "Circonscriptions d’inspection de l’Éducation nationale - Région académique Centre-Val de Loire (académie d’Orléans-Tours)",
-      "lien": "https://www.data.gouv.fr/datasets/circonscriptions-dinspection-de-leducation-nationale-region-academique-centre-val-de-loire-academie-dorleans-tours",
-      "date": "2026-11-13T15:02:28.723Z",
-      "extrait": "**Circonscriptions d’inspection de l’Éducation nationale** situées dans la **région académique Centre-Val de Loire** (académie d’Orléans-Tours). Ce jeu de données regroupe les circonscriptions d’inspection de…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "Anthropic décline Claude Managed Agents en cloud privé et sur site",
-      "lien": "https://www.lemagit.fr/actualites/366654740/Anthropic-decline-Claude-Managed-Agents-en-cloud-prive-et-sur-site",
-      "date": "2026-11-13T15:00:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-14T13:47:34.618Z"
-    },
-    {
-      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
-      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2111",
-      "date": "2026-11-13T14:42:36.004Z",
-      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-13T14:54:34.040Z"
     }
   ]
 }
