@@ -1,6 +1,192 @@
 {
-  "genere_le": "2026-12-23T14:16:45.626Z",
+  "genere_le": "2026-12-24T14:18:39.152Z",
   "items": [
+    {
+      "titre": "Singapore to Charge Megaspeed Amid Suspected Diversion of NVIDIA AI Chips",
+      "lien": "https://joho-todai.com/en/nvidia-ai-chip-diversion-singapore-megaspeed-criminal-charges/",
+      "date": "2026-12-24T13:59:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "SK hynix to Invest $10 Billion in an AI and Semiconductor Fund",
+      "lien": "https://joho-todai.com/en/sk-hynix-ai-semiconductor-fund-10-billion-dollar-investment/",
+      "date": "2026-12-24T07:32:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "SEC Asked Anthropic to Use the Term \"Super Intelligence\" in Its IPO Documents",
+      "lien": "https://joho-todai.com/en/anthropic-sec-demands-superintelligence-terminology/",
+      "date": "2026-12-24T07:15:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
+      "lien": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
+      "date": "2026-12-24T06:33:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "Mises en situation de l'examen civique : exemples originaux corrigés et causes d'erreur (FR/EN/AR)",
+      "lien": "https://www.data.gouv.fr/datasets/mises-en-situation-de-lexamen-civique-exemples-originaux-corriges-et-causes-derreur-fr-en-ar",
+      "date": "2026-12-24T03:33:36.939Z",
+      "extrait": "> **Avertissement :** jeu de données privé et non officiel publié sous **Licence Ouverte / Open Licence 2.0 (Etalab)** par [Examen Civique Prep](https://examenciviqueprep.com/) (sans lien avec le ministère de…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "Datasette Edit (Datasette Advent Day 23)",
+      "lien": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "date": "2026-12-23T23:55:15.000Z",
+      "extrait": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "Seuils des autorisations d'urbanisme par type de projet de maison individuelle",
+      "lien": "https://www.data.gouv.fr/datasets/seuils-des-autorisations-durbanisme-par-type-de-projet-de-maison-individuelle",
+      "date": "2026-12-23T22:52:50.364Z",
+      "extrait": "Ce tableau indique, pour les projets courants d'une maison individuelle, la démarche d'urbanisme demandée selon la surface : aucune formalité, déclaration préalable ou permis de construire. Projets couverts : garage,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "Mentions obligatoires sur les sites des avocats et des notaires (relevé de décembre 2026)",
+      "lien": "https://www.data.gouv.fr/datasets/mentions-obligatoires-sur-les-sites-des-avocats-et-des-notaires-releve-de-decembre-2026",
+      "date": "2026-12-23T22:02:32.453Z",
+      "extrait": "Tableaux agrégés de l'étude StudioJuris sur les mentions des sites d'avocats et de notaires : pour chaque mention, la règle qui la demande, le nombre de sites lus, la part de sites où elle n'a pas été trouvée, la marge…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "Appellations de Bourgogne : textes, climats et règles des 84 AOC (décembre 2026)",
+      "lien": "https://www.data.gouv.fr/datasets/appellations-de-bourgogne-textes-climats-et-regles-des-84-aoc-decembre-2026",
+      "date": "2026-12-23T19:03:23.559Z",
+      "extrait": "Quel texte régit chaque appellation de Bourgogne, depuis quand, et qu'est-ce qui a changé depuis 2011 ? Ce jeu de données accompagne l'étude de l'Observatoire VITACEAE « Les appellations de Bourgogne : 84 AOC, leurs…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "Indice de réparabilité (FNAC DARTY PARTICIPATIONS ET SERVICES)",
+      "lien": "https://www.data.gouv.fr/datasets/indice-de-reparabilite-fnac-darty-participations-et-services-2",
+      "date": "2026-12-23T15:55:39.407Z",
+      "extrait": "Ce jeu de données répond aux spécifications du schéma Indice de réparabilité",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "Isolement des habitations en France métropolitaine (par département et par commune)",
+      "lien": "https://www.data.gouv.fr/datasets/isolement-des-habitations-en-france-metropolitaine-par-departement-et-par-commune",
+      "date": "2026-12-23T15:15:25.890Z",
+      "extrait": "Jeu de données ouvert mesurant, pour chacune des **20,2 millions d'habitations** de France métropolitaine (96 départements, 34 740 communes, données bâti au 26 novembre 2026), la **distance réelle de mur à mur**…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "Infrastructure IA : Corbenic AI lance Galahad pour accélérer le cache",
+      "lien": "https://www.lemagit.fr/actualites/366656027/Infrastructure-IA-Corbenic-AI-lance-Galahad-pour-accelerer-le-cache",
+      "date": "2026-12-23T13:51:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite",
+      "lien": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
+      "date": "2026-12-23T11:47:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "Comment Back Market analyse l’empreinte environnementale de l’IA",
+      "lien": "https://www.lemagit.fr/etude/Comment-Back-Market-estime-lempreinte-environnementale-de-lIA",
+      "date": "2026-12-23T11:24:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-24T14:18:39.152Z"
+    },
     {
       "titre": "Liste officielle des questions de connaissance - CSP",
       "lien": "https://www.data.gouv.fr/datasets/liste-officielle-des-questions-de-connaissance-csp",
@@ -7794,192 +7980,6 @@
       ],
       "langue": "en",
       "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "datasette 1.0a43",
-      "lien": "https://simonwillison.net/2026/Nov/15/datasette/",
-      "date": "2026-11-15T23:20:27.000Z",
-      "extrait": "Release: datasette 1.0a43 I've been leaning hard into Claude Fable 5.2 to help knock things off the 1.0 milestone , which is now 53% complete. The biggest 1.0 item in this release is streaming support for output…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "datasette 0.65.6",
-      "lien": "https://simonwillison.net/2026/Nov/15/datasette-2/",
-      "date": "2026-11-15T23:18:17.000Z",
-      "extrait": "Release: datasette 0.65.6 I backported a minor security fix from 1.0a43: Fixed a security issue where a database registered using add_database(db, name=..., route=...) with a route that differs from its name could be…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "Baromètre des prix de l'assurance de prêt immobilier (délégation d'assurance)",
-      "lien": "https://www.data.gouv.fr/datasets/barometre-des-prix-de-lassurance-de-pret-immobilier-delegation-dassurance",
-      "date": "2026-11-15T22:44:26.112Z",
-      "extrait": "Relevé hebdomadaire des prix de l'assurance de prêt immobilier proposée en délégation d'assurance (contrat d'un assureur autre que la banque), pour 16 profils d'emprunteurs fictifs. Méthode. Chaque semaine, les 16…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "Plateformes agréées de facturation électronique : immatriculations par mois",
-      "lien": "https://www.data.gouv.fr/datasets/plateformes-agreees-de-facturation-electronique-immatriculations-par-mois",
-      "date": "2026-11-15T16:01:36.584Z",
-      "extrait": "Liste des plateformes agréées (ex-PDP) immatriculées par la DGFiP pour la facturation électronique, avec la date d'immatriculation, la ville ou le pays du siège, et la série mensuelle des immatriculations (nombre par…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "Observatoire IA · Présidentielle 2027 : propositions et déclarations des candidats sur l'intelligence artificielle",
-      "lien": "https://www.data.gouv.fr/datasets/observatoire-ia-presidentielle-2027-propositions-et-declarations-des-candidats-sur-lintelligence-artificielle",
-      "date": "2026-11-15T10:51:52.562Z",
-      "extrait": "Base de données neutre des propositions (mesures) et des déclarations des candidats et personnalités pressenties à l'élection présidentielle française de 2027 portant sur l'intelligence artificielle : régulation,…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "Indice Syntec : valeurs mensuelles 2020-2026 (indice révisé et valeur des contrats antérieurs à août 2022)",
-      "lien": "https://www.data.gouv.fr/datasets/indice-syntec-valeurs-mensuelles-2020-2026-indice-revise-et-valeur-des-contrats-anterieurs-a-aout-2022",
-      "date": "2026-11-15T10:14:02.731Z",
-      "extrait": "Valeurs mensuelles de l'indice Syntec de janvier 2020 à septembre 2026 (81 mois), telles que publiées par la Fédération Syntec (syntec.fr, relevé le 14 novembre 2026). L'indice Syntec sert à réviser le prix des…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "datasette-apps 0.4a0",
-      "lien": "https://simonwillison.net/2026/Nov/15/datasette-apps/",
-      "date": "2026-11-15T04:02:45.000Z",
-      "extrait": "Release: datasette-apps 0.4a0 Datasette Apps are sandboxed HTML and JavaScript applications that live inside Datasette - think Claude Artifacts, but these ones can run SQL queries against your data. 0.4a0 adds support…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "Votes nominatifs à l’Assemblée nationale — 19 scrutins de la XVIIe législature (Douze Repères)",
-      "lien": "https://www.data.gouv.fr/datasets/votes-nominatifs-a-lassemblee-nationale-19-scrutins-de-la-xviie-legislature-douze-reperes",
-      "date": "2026-11-15T03:17:21.675Z",
-      "extrait": "Extrait structuré de 19 scrutins publics nominatifs de la XVIIe législature, préparé par Douze Repères à partir des archives JSON de l’Assemblée nationale. Il couvre 585 personnes ayant participé à au moins quatre des…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-15T14:18:45.428Z"
-    },
-    {
-      "titre": "datasette-llm 0.1a11",
-      "lien": "https://simonwillison.net/2026/Nov/14/datasette-llm/",
-      "date": "2026-11-14T23:59:28.000Z",
-      "extrait": "Release: datasette-llm 0.1a11 datasette-llm is the intermediate plugin for Datasette that supports configuring LLMs for use with other Datasette plugins. This release adds support for OpenAI-compatible endpoints, so…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-15T14:18:45.428Z"
-    },
-    {
-      "titre": "Prix des voitures d'occasion par département, à voiture égale",
-      "lien": "https://www.data.gouv.fr/datasets/prix-des-voitures-doccasion-par-departement-a-voiture-egale",
-      "date": "2026-11-14T20:50:39.144Z",
-      "extrait": "Pour chaque département (métropole et outre-mer) et chaque région : écart de prix des voitures d'occasion face à la moyenne nationale à voiture égale (même modèle, âge, kilométrage, motorisation et type de vendeur,…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-15T14:18:45.428Z"
-    },
-    {
-      "titre": "Indice Karoto des prix de l'occasion en France et en Allemagne",
-      "lien": "https://www.data.gouv.fr/datasets/indice-karoto-des-prix-de-loccasion-en-france-et-en-allemagne",
-      "date": "2026-11-14T20:46:42.610Z",
-      "extrait": "Statistiques calculées chaque nuit par Karoto à partir des annonces de voitures d'occasion en ligne en France et en Allemagne, dédoublonnées (une voiture publiée sur plusieurs sites ne compte qu'une fois). Trois…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-15T14:18:45.428Z"
-    },
-    {
-      "titre": "Programmes présidentielle 2027 : qui a publié son programme, quand, et les mesures par thème (Swipe Your President)",
-      "lien": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-      "date": "2026-11-14T19:20:56.958Z",
-      "extrait": "**Swipe Your President**, la boussole électorale de la présidentielle 2027 ([swipeyourpresident.com](https://swipeyourpresident.com/?utm_source=datagouv&utm_campaign=datagouv-programmes)), suit **les programmes des…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-15T14:18:45.428Z"
-    },
-    {
-      "titre": "Comparer les candidats à la présidentielle 2027 : qui est d'accord avec qui, taux d'accord thème par thème (Swipe Your President)",
-      "lien": "https://www.data.gouv.fr/datasets/comparer-les-candidats-a-la-presidentielle-2027-qui-est-daccord-avec-qui-taux-daccord-theme-par-theme-swipe-your-president",
-      "date": "2026-11-14T19:01:17.458Z",
-      "extrait": "**Swipe Your President**, la boussole électorale de la présidentielle 2027 ([swipeyourpresident.com](https://swipeyourpresident.com/?utm_source=datagouv&utm_campaign=datagouv-accords)), publie ici **le taux d'accord…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-15T14:18:45.428Z"
-    },
-    {
-      "titre": "Sondages présidentielle 2027 : médiane des intentions de vote au premier tour par candidat, tendance et historique (Swipe Your President)",
-      "lien": "https://www.data.gouv.fr/datasets/sondages-presidentielle-2027-mediane-des-intentions-de-vote-au-premier-tour-par-candidat-tendance-et-historique-swipe-your-president",
-      "date": "2026-11-14T19:00:29.238Z",
-      "extrait": "**Swipe Your President**, la boussole électorale de la présidentielle 2027 ([swipeyourpresident.com](https://swipeyourpresident.com/?utm_source=datagouv&utm_campaign=datagouv-sondages)), publie ici la **médiane des…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-15T14:18:45.428Z"
     }
   ]
 }
