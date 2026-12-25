@@ -1,6 +1,128 @@
 {
-  "genere_le": "2026-12-24T14:18:39.152Z",
+  "genere_le": "2026-12-25T14:15:16.589Z",
   "items": [
+    {
+      "titre": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "lien": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "date": "2026-12-25T11:31:54.000Z",
+      "extrait": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-25T14:15:16.589Z"
+    },
+    {
+      "titre": "Students Debating Oppositional AI ArgueSpark Expressed 11.5x More Disagreement Than With Peers",
+      "lien": "https://joho-todai.com/en/arguesparkstudents-debate-ai-11-5x-disagreement/",
+      "date": "2026-12-25T04:51:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-25T14:15:16.589Z"
+    },
+    {
+      "titre": "U.S. Lawmaker Prepares Bill to Disable Advanced AI Chips Without Renewed Licenses",
+      "lien": "https://joho-todai.com/en/lawmakers-halt-unlicensed-advanced-ai-chips-bill/",
+      "date": "2026-12-25T04:43:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-25T14:15:16.589Z"
+    },
+    {
+      "titre": "Anonymous Report Scans 193 Literary Journals for AI: Nearly Half of 120 Flagged Works Came From Five Writers",
+      "lien": "https://joho-todai.com/en/ai-detects-193-literary-magazines-120-suspected-works-half/",
+      "date": "2026-12-25T04:38:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-25T14:15:16.589Z"
+    },
+    {
+      "titre": "Examen civique : questions de connaissance des listes officielles CSP et CR, avec thème, date de vérification et lien vers l’explication",
+      "lien": "https://www.data.gouv.fr/datasets/examen-civique-questions-de-connaissance-des-listes-officielles-csp-et-cr-avec-theme-date-de-verification-et-lien-vers-lexplication",
+      "date": "2026-12-24T23:37:24.741Z",
+      "extrait": "Jeu de données préparé par Deux Rives (https://deuxrives-civique.fr/), site indépendant de préparation à l’examen civique. **Deux Rives n’est pas un service officiel et n’est pas affilié au ministère de l’Intérieur ni…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-25T14:15:16.589Z"
+    },
+    {
+      "titre": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "lien": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "date": "2026-12-24T22:58:15.000Z",
+      "extrait": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-25T14:15:16.589Z"
+    },
+    {
+      "titre": "Marchés publics de travaux publics en France : attributions par métier, territoire et année",
+      "lien": "https://www.data.gouv.fr/datasets/marches-publics-de-travaux-publics-en-france-attributions-par-metier-territoire-et-annee",
+      "date": "2026-12-24T22:34:22.682Z",
+      "extrait": "Combien de marchés de terrassement, de voirie, d’assainissement, de démolition et d’ouvrages d’art sont attribués en France ? Où, à quel moment de l’année, et combien d’offres reçoivent-ils ? Ces deux fichiers…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-25T14:15:16.589Z"
+    },
+    {
+      "titre": "Grèves aériennes en Europe et retards de vols France–Royaume-Uni (VolClaim, 2026)",
+      "lien": "https://www.data.gouv.fr/datasets/greves-aeriennes-en-europe-et-retards-de-vols-france-royaume-uni-volclaim-2026",
+      "date": "2026-12-24T16:05:43.678Z",
+      "extrait": "VolClaim publie chaque mois, au format CSV, le bilan des grèves aériennes recensées sur des vols en France et en Europe (une ligne par mouvement : dates de début et de fin, lieu, type de mouvement, dernier statut…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-25T14:15:16.589Z"
+    },
+    {
+      "titre": "Numéro de téléphone sur les sites des petites entreprises : par métier et par département",
+      "lien": "https://www.data.gouv.fr/datasets/numero-de-telephone-sur-les-sites-des-petites-entreprises-par-metier-et-par-departement",
+      "date": "2026-12-24T15:18:27.414Z",
+      "extrait": "Part des pages d'accueil d'artisans, de commerces et de cabinets qui n'affichent aucun numéro de téléphone, qui en affichent un sans lien d'appel, ou qui ont un lien d'appel. ## Résultats au 24 décembre 2026 - **13,6…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-25T14:15:16.589Z"
+    },
     {
       "titre": "Singapore to Charge Megaspeed Amid Suspected Diversion of NVIDIA AI Chips",
       "lien": "https://joho-todai.com/en/nvidia-ai-chip-diversion-singapore-megaspeed-criminal-charges/",
@@ -14,6 +136,32 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
+      "lien": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+      "date": "2026-12-24T11:20:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-25T14:15:16.589Z"
+    },
+    {
+      "titre": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
+      "lien": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
+      "date": "2026-12-24T10:09:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-25T14:15:16.589Z"
     },
     {
       "titre": "SK hynix to Invest $10 Billion in an AI and Semiconductor Fund",
@@ -68,6 +216,32 @@
       ],
       "langue": "fr",
       "vu_le": "2026-12-24T14:18:39.152Z"
+    },
+    {
+      "titre": "Installations_terminales_embranchees_2026_R24",
+      "lien": "https://www.data.gouv.fr/datasets/installations-terminales-embranchees-2026-r24",
+      "date": "2026-12-24T00:00:00.000Z",
+      "extrait": "Type d'activités et état des installations terminales embranchées (ITE) pour le transport de marchandises depuis une emprise privée.",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-25T14:15:16.589Z"
+    },
+    {
+      "titre": "Cours_marchandises_2026_R24_diffusion",
+      "lien": "https://www.data.gouv.fr/datasets/cours-marchandises-2026-r24-diffusion",
+      "date": "2026-12-24T00:00:00.000Z",
+      "extrait": "Cours de marchandises rail-route en Centre-Val de Loire",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-25T14:15:16.589Z"
     },
     {
       "titre": "Datasette Edit (Datasette Advent Day 23)",
@@ -7806,180 +7980,6 @@
       ],
       "langue": "fr",
       "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "DuckDB User Group Workshop on AI-Powered Review Analysis with Hugging Face",
-      "lien": "https://duckdb.org/2026/11/17/duckdb-user-group-workshop-ai-powered-review-analysis.html",
-      "date": "2026-11-17T00:00:00.000Z",
-      "extrait": "On 11 November 2026, the DuckDB User Group held its first workshop in Amsterdam, together with Hugging Face. Pratik Patel from Hugging Face led the session.",
-      "source_id": "duckdb",
-      "source": "DuckDB, blog",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "llm 0.37.3",
-      "lien": "https://simonwillison.net/2026/Nov/16/llm/",
-      "date": "2026-11-16T23:57:26.000Z",
-      "extrait": "Release: llm 0.37.3 A bug fix release for LLM , mainly to cover a problem with the most recent Homebrew package of the software. Homebrew now ships the latest SQLite, 3.54.1 , which includes a fix that broke LLM's…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "OpenAI, Cursor et la clause invisible",
-      "lien": "https://www.actuia.com/actualite/openai-cursor-et-la-clause-invisible/",
-      "date": "2026-11-16T15:00:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "NIS 2 : avant le vote du 17 novembre, ce qui est acquis et ce qui peut tomber",
-      "lien": "https://www.actuia.com/actualite/nis-2-avant-le-vote-du-17-novembre-ce-qui-est-acquis-et-ce-qui-peut-tomber/",
-      "date": "2026-11-16T13:30:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "L'introduction en Bourse d'Anthropic à l'épreuve de l'affaire Nvidia",
-      "lien": "https://www.actuia.com/actualite/lintroduction-en-bourse-danthropic-a-lepreuve-de-laffaire-nvidia/",
-      "date": "2026-11-16T11:49:56.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "IA : les États-Unis veulent laisser les modèles jouer en paix",
-      "lien": "https://www.lemagit.fr/actualites/366654711/IA-les-Etats-Unis-veulent-laisser-les-modeles-jouer-en-paix",
-      "date": "2026-11-16T11:14:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "IA : la dépendance en accéléré (étude)",
-      "lien": "https://www.lemagit.fr/actualites/366654834/IA-la-dependance-en-accelere-etude",
-      "date": "2026-11-16T10:23:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "Formulaires CERFA de Service-Public.gouv.fr",
-      "lien": "https://www.data.gouv.fr/datasets/formulaires-cerfa-de-service-public-gouv-fr",
-      "date": "2026-11-16T09:57:56.835Z",
-      "extrait": "La Direction de l’information légale et administrative (DILA) gère l’attribution des numéros CERFA aux formulaires administratifs, leurs notices et annexes. Elle les enregistre et les met à disposition ou les référence…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "La démission de Jensen Huang pourrait sonner la fin des néoclouds",
-      "lien": "https://www.lemagit.fr/actualites/366654781/La-demission-de-Jensen-Huang-pourrait-sonner-la-fin-des-neoclouds",
-      "date": "2026-11-16T08:15:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "IA : Gemini 4 Hydrogen pèche (lui aussi) par gourmandise",
-      "lien": "https://www.lemagit.fr/actualites/366654780/IA-Gemini-4-Hydrogen-peche-lui-aussi-par-gourmandise",
-      "date": "2026-11-16T07:22:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "Sites internet des mairies françaises : outils, versions de PHP et de Joomla par département (relevé de novembre 2026)",
-      "lien": "https://www.data.gouv.fr/datasets/sites-internet-des-mairies-francaises-outils-versions-de-php-et-de-joomla-par-departement-releve-de-novembre-2026",
-      "date": "2026-11-16T00:44:02.573Z",
-      "extrait": "Relevé fait les 15 et 16 novembre 2026 sur les sites internet que les mairies françaises déclarent dans l’annuaire officiel de l’administration (api-lannuaire.service-public.fr) : 35 733 fiches « mairie », 20 865 sites…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-16T16:24:56.511Z"
-    },
-    {
-      "titre": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-      "lien": "https://huggingface.co/blog/openrouter",
-      "date": "2026-11-16T00:00:00.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "datasette-maplibre 0.1a0",
-      "lien": "https://simonwillison.net/2026/Nov/15/datasette-maplibre/",
-      "date": "2026-11-15T23:58:36.000Z",
-      "extrait": "Release: datasette-maplibre 0.1a0 The first new Datasette geospatial plugin in quite a while! This one combines the excellent MapLibre GL library with OpenFreeMap , the free vector map server operated by Zsolt Ero (you…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-16T16:24:56.511Z"
     }
   ]
 }
