@@ -1,6 +1,100 @@
 {
-  "genere_le": "2026-12-25T14:15:16.589Z",
+  "genere_le": "2026-12-26T13:40:30.076Z",
   "items": [
+    {
+      "titre": "Will AI Companies Develop Responsibly? 62–80% Across Six Western Countries Are Skeptical",
+      "lien": "https://joho-todai.com/en/ai-companies-responsible-development-skepticism-62-80-percent/",
+      "date": "2026-12-26T13:05:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-26T13:40:30.076Z"
+    },
+    {
+      "titre": "Put Generative AI to Work Reviving Classic Software: An Amiga-Like Linux Desktop Is One Proposal",
+      "lien": "https://joho-todai.com/en/generative-ai-amiga-linux-retro-software/",
+      "date": "2026-12-26T11:23:47.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-26T13:40:30.076Z"
+    },
+    {
+      "titre": "North Korean Hackers Used US AI to Steal Data From Over 1,400 People, Including Breaches of Binance Executives' PCs",
+      "lien": "https://joho-todai.com/en/north-korea-hackers-steal-1400-personal-data-binance-executives/",
+      "date": "2026-12-26T07:53:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-26T13:40:30.076Z"
+    },
+    {
+      "titre": "Prix immobilier au m² par commune : maisons et appartements, ventes DVF jusqu'au 1er semestre 2026",
+      "lien": "https://www.data.gouv.fr/datasets/prix-immobilier-au-m2-par-commune-maisons-et-appartements-ventes-dvf-jusquau-1er-semestre-2026",
+      "date": "2026-12-26T01:04:59.464Z",
+      "extrait": "Prix médians au m² des maisons et des appartements dans 6 412 communes françaises, calculés à partir des ventes réelles de la base Demandes de valeurs foncières (DVF) de la DGFiP. Les arrondissements de Paris, Lyon et…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-26T13:40:30.076Z"
+    },
+    {
+      "titre": "Plafonds de ressources HLM et seuils du surloyer, par zone et catégorie de ménage",
+      "lien": "https://www.data.gouv.fr/datasets/plafonds-de-ressources-hlm-et-seuils-du-surloyer-par-zone-et-categorie-de-menage",
+      "date": "2026-12-25T23:14:19.953Z",
+      "extrait": "Plafonds de ressources annuelles pour obtenir un logement social (HLM), et revenu à partir duquel un locataire paie un surloyer (supplément de loyer de solidarité). Un seul fichier CSV, une ligne par année, zone,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-26T13:40:30.076Z"
+    },
+    {
+      "titre": "Observatoire de la cybermenace en France : chiffres sourcés 2025 (ANSSI, CNIL, Cybermalveillance, Gendarmerie, ENISA)",
+      "lien": "https://www.data.gouv.fr/datasets/observatoire-de-la-cybermenace-en-france-chiffres-sources-2025-anssi-cnil-cybermalveillance-gendarmerie-enisa",
+      "date": "2026-12-25T21:42:40.669Z",
+      "extrait": "Compilation de 28 indicateurs publics sur la cybermenace en France et en Europe en 2025. Chaque ligne reprend un chiffre publié par un organisme public (ANSSI, CNIL, Cybermalveillance.gouv.fr, Gendarmerie nationale,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-26T13:40:30.076Z"
+    },
+    {
+      "titre": "Calendrier de l'élection présidentielle 2027 : dates du premier tour, du second tour, inscriptions, procurations et parrainages",
+      "lien": "https://www.data.gouv.fr/datasets/calendrier-de-lelection-presidentielle-2027-dates-du-premier-tour-du-second-tour-inscriptions-procurations-et-parrainages",
+      "date": "2026-12-25T17:16:37.086Z",
+      "extrait": "**Premier tour de la présidentielle 2027 le dimanche 11 avril 2027, second tour le dimanche 25 avril 2027** (dates annoncées par l'Élysée le 23 décembre 2026, à confirmer par le décret de convocation des électeurs,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-26T13:40:30.076Z"
+    },
     {
       "titre": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "lien": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
@@ -14,6 +108,46 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-25T14:15:16.589Z"
+    },
+    {
+      "titre": "Appels d'offres publics ouverts par métier et par département",
+      "lien": "https://www.data.gouv.fr/datasets/appels-doffres-publics-ouverts-par-metier-et-par-departement",
+      "date": "2026-12-25T11:14:51.511Z",
+      "extrait": "Le nombre d'appels d'offres publics ouverts aujourd'hui, pour chaque métier et chaque département, avec le nombre d'avis des douze derniers mois et de contrats attribués des trente-six derniers mois. Le second fichier…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-26T13:40:30.076Z"
+    },
+    {
+      "titre": "Marchés publics attribués par métier et par département : chiffres clés sur trois ans",
+      "lien": "https://www.data.gouv.fr/datasets/marches-publics-attribues-par-metier-et-par-departement-chiffres-cles-sur-trois-ans",
+      "date": "2026-12-25T11:07:53.954Z",
+      "extrait": "Pour chaque métier et chaque département : nombre de contrats attribués sur les trois dernières années, montant total, montant médian et quartiles, nombre d'acheteurs et d'entreprises retenues, part des procédures…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-26T13:40:30.076Z"
+    },
+    {
+      "titre": "datasette-sparklines 0.1",
+      "lien": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "date": "2026-12-25T08:57:27.000Z",
+      "extrait": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-26T13:40:30.076Z"
     },
     {
       "titre": "Students Debating Oppositional AI ArgueSpark Expressed 11.5x More Disagreement Than With Peers",
@@ -7844,139 +7978,6 @@
       "source": "data.gouv.fr, nouveaux jeux de données",
       "themes": [
         "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
-      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2119",
-      "date": "2026-11-17T14:48:09.650Z",
-      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
-      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2118",
-      "date": "2026-11-17T14:48:09.643Z",
-      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "Immatriculations de véhicules en Provence-Alpes-Côte d'Azur",
-      "lien": "https://www.data.gouv.fr/datasets/immatriculations-de-vehicules-en-provence-alpes-cote-dazur",
-      "date": "2026-11-17T14:07:17.068Z",
-      "extrait": "Les données d’immatriculations comptabilisent les certificats d’immatriculation non provisoire de véhicules neufs ou d’occasion liés à un changement de propriétaire. Elles sont issues du répertoire statistique des…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "Enquête sur la commercialisation des logements neufs - Données trimestrielles pour les collectivités de Provence-Alpes-Côte d'Azur",
-      "lien": "https://www.data.gouv.fr/datasets/enquete-sur-la-commercialisation-des-logements-neufs-donnees-trimestrielles-pour-les-collectivites-de-provence-alpes-cote-dazur",
-      "date": "2026-11-17T13:19:14.884Z",
-      "extrait": "L’enquête sur la commercialisation des logements neufs (ECLN) est réalisée trimestriellement auprès des promoteurs. Elle vise à suivre la commercialisation des logements neufs destinés à la vente aux particuliers. Les…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "Modèles d'IA : le tarif baisse, la tâche coûte plus cher",
-      "lien": "https://www.actuia.com/actualite/modeles-dia-le-tarif-baisse-la-tache-coute-plus-cher/",
-      "date": "2026-11-17T13:00:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "Comment l’Insee est passé au MLOps",
-      "lien": "https://www.lemagit.fr/etude/Comment-lInsee-est-passe-au-MLOps",
-      "date": "2026-11-17T12:08:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "La CNIL a prononcé 38 nouvelles sanctions en procédure simplifiée depuis juin 2026",
-      "lien": "https://www.cnil.fr/fr/38-sanctions-simplifiees",
-      "date": "2026-11-17T12:00:00.000Z",
-      "extrait": "Cookies, sécurité des données, prospection commerciale, non-coopération&nbsp;: entre juin et octobre 2026, la CNIL a prononcé 38&nbsp;nouvelles sanctions dans le cadre de la procédure simplifiée, dont 23 ont pour…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "Remanence lève 30 millions de dollars pour entraîner des modèles sur les traces d'agents",
-      "lien": "https://www.actuia.com/actualite/remanence-leve-30-millions-de-dollars-pour-entrainer-des-modeles-sur-les-traces-dagents/",
-      "date": "2026-11-17T11:14:57.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "La Fondation Sopra Steria ouvre un prix de 100 000 euros sur l'IA et les apprentissages",
-      "lien": "https://www.actuia.com/actualite/ia-et-apprentissages-la-fondation-sopra-steria-ouvre-un-prix-de-100-000-euros/",
-      "date": "2026-11-17T09:38:10.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "Gouvernance des agents IA : Axway destine Amplify aux secteurs régulés",
-      "lien": "https://www.lemagit.fr/actualites/366654671/Gouvernance-des-agents-IA-Axway-destine-Amplify-aux-secteurs-regules",
-      "date": "2026-11-17T01:41:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
       ],
       "langue": "fr",
       "vu_le": "2026-11-17T16:28:42.864Z"
