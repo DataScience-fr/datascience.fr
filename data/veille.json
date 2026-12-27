@@ -1,6 +1,113 @@
 {
-  "genere_le": "2026-12-26T13:40:30.076Z",
+  "genere_le": "2026-12-27T13:55:02.433Z",
   "items": [
+    {
+      "titre": "German Residents Oppose 300 MW AI Data Center Plan in a Water Protection Area",
+      "lien": "https://joho-todai.com/en/ai-data-center-300mw-germany-water-protection-opposition/",
+      "date": "2026-12-27T13:04:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-27T13:55:02.433Z"
+    },
+    {
+      "titre": "Debut Fiction Prize Entries Surge: What Is Generative AI's Role? Bungei Editors Read About 300 Works Each",
+      "lien": "https://joho-todai.com/en/novel-newcomer-awards-submissions-surge-ai-impact/",
+      "date": "2026-12-27T13:00:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-27T13:55:02.433Z"
+    },
+    {
+      "titre": "PlayStation Privacy Policy Explicitly Lists AI Training as a Use of Personal Information",
+      "lien": "https://joho-todai.com/en/playstation-privacy-policy-ai-training-personal-data/",
+      "date": "2026-12-27T12:19:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-27T13:55:02.433Z"
+    },
+    {
+      "titre": "Mesures des lois françaises et leur état d'application",
+      "lien": "https://www.data.gouv.fr/datasets/mesures-des-lois-francaises-et-leur-etat-dapplication",
+      "date": "2026-12-27T02:14:18.237Z",
+      "extrait": "Chaque texte examiné par l'Assemblée nationale est découpé en mesures, une par article. Ce jeu de données donne, pour 3 181 mesures, leur état réel d'application. Ce que contient le fichier : une ligne par mesure, 15…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-27T13:55:02.433Z"
+    },
+    {
+      "titre": "Pharmacopée technique : monographies de substances (β-NMN, astaxanthine, L-ergothionéine, PQQ disodique)",
+      "lien": "https://www.data.gouv.fr/datasets/pharmacopee-technique-monographies-de-substances-b-nmn-astaxanthine-l-ergothioneine-pqq-disodique",
+      "date": "2026-12-27T00:30:25.092Z",
+      "extrait": "Monographies techniques de substances vérifiées à la source le 27 décembre 2026 (version 1.3.0). Fichier JSON de 4 monographies (β-NMN CAS 1094-61-7, astaxanthine CAS 472-61-7, L-ergothionéine CAS 497-30-3, PQQ…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-27T13:55:02.433Z"
+    },
+    {
+      "titre": "Indice BEE du coût du chauffage — mensuel",
+      "lien": "https://www.data.gouv.fr/datasets/indice-bee-du-cout-du-chauffage-mensuel",
+      "date": "2026-12-26T22:35:21.673Z",
+      "extrait": "Coût annuel du chauffage d'un logement de référence (100 m², 12 000 kWh utiles/an) et d'un bâtiment tertiaire (1 000 m² de bureaux, 70 000 kWh utiles/an) selon l'énergie : pompe à chaleur air/eau, granulés de bois,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-27T13:55:02.433Z"
+    },
+    {
+      "titre": "Offres gratuites des plateformes agréées de facturation électronique pour les micro-entreprises",
+      "lien": "https://www.data.gouv.fr/datasets/offres-gratuites-des-plateformes-agreees-de-facturation-electronique-pour-les-micro-entreprises",
+      "date": "2026-12-26T19:58:39.838Z",
+      "extrait": "Sept offres à 0 € proposées par des plateformes agréées de facturation électronique, relevées une par une sur la page publique de chaque éditeur. Le fichier indique ce que chaque offre annonce pour une micro-entreprise…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-27T13:55:02.433Z"
+    },
+    {
+      "titre": "Annuaire géographique des entreprises de transport de voyageurs par taxi et VTC en France",
+      "lien": "https://www.data.gouv.fr/datasets/annuaire-geographique-des-entreprises-de-transport-de-voyageurs-par-taxi-et-vtc-en-france",
+      "date": "2026-12-26T17:57:11.460Z",
+      "extrait": "En décembre 2026, cet annuaire recense 15 970 établissements de 15 897 entreprises dans 107 communes françaises. Il permet de comparer les implantations administratives par commune. Les 104 communes initiales…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-27T13:55:02.433Z"
+    },
     {
       "titre": "Will AI Companies Develop Responsibly? 62–80% Across Six Western Countries Are Skeptical",
       "lien": "https://joho-todai.com/en/ai-companies-responsible-development-skepticism-62-80-percent/",
@@ -7875,112 +7982,6 @@
       ],
       "langue": "en",
       "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-      "lien": "https://huggingface.co/blog/moe-expert-streaming",
-      "date": "2026-11-18T00:00:00.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "Calendrier fiscal et social des dirigeant.e.s de TPE-PME (décembre 2026 - décembre 2027)",
-      "lien": "https://www.data.gouv.fr/datasets/calendrier-fiscal-et-social-des-dirigeant-e-s-de-tpe-pme-decembre-2026-decembre-2027",
-      "date": "2026-11-17T22:02:25.693Z",
-      "extrait": "Les principales échéances fiscales et sociales d'une TPE-PME française, de décembre 2026 à décembre 2027 : CFE, TVA, impôt sur les sociétés, DSN, liasse fiscale, approbation et dépôt des comptes, déclarations des…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Nombre annuel de jours très chauds",
-      "lien": "https://www.data.gouv.fr/datasets/nombre-annuel-de-jours-tres-chauds",
-      "date": "2026-11-17T19:58:37.159Z",
-      "extrait": "--- 🚧 **INDICATEUR EN COURS DE REVUE** 🚧 👀 Aidez-nous à le fiabiliser : faites nous part de vos retours dans l'onglet **« Discussions »**. --- Cet indicateur compte le nombre de jours par an où la température…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Nombre annuel de nuits chaudes",
-      "lien": "https://www.data.gouv.fr/datasets/nombre-annuel-de-nuits-chaudes",
-      "date": "2026-11-17T19:58:32.572Z",
-      "extrait": "--- 🚧 **INDICATEUR EN COURS DE REVUE** 🚧 👀 Aidez-nous à le fiabiliser : faites nous part de vos retours dans l'onglet **« Discussions »**. --- Cet indicateur compte le nombre de nuits par an où la température…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-      "lien": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-      "date": "2026-11-17T16:48:33.000Z",
-      "extrait": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I've released a complete rewrite of Datasette Lite using service workers, and it's now almost…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Stations de comptage routier de la Savoie",
-      "lien": "https://www.data.gouv.fr/datasets/stations-de-comptage-routier-de-la-savoie-1",
-      "date": "2026-11-17T15:42:00.616Z",
-      "extrait": "Cartographie des stations de comptages routiers de Savoie comprenant entre 2 et 3 mesures par station du nombre de véhicules et de poids lourds.",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "Data centers : le non des urnes américaines, 46 fois sur 47",
-      "lien": "https://www.actuia.com/actualite/data-centers-le-non-des-urnes-americaines-46-fois-sur-47/",
-      "date": "2026-11-17T15:30:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
-    },
-    {
-      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
-      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2117",
-      "date": "2026-11-17T14:48:09.651Z",
-      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-17T16:28:42.864Z"
     }
   ]
 }
