@@ -1,6 +1,6 @@
 ---
 title: "Répertoire national des élus"
-description: "La liste de tous les élus de France, du conseiller municipal au député, avec mandat, fonction, date de naissance et catégorie socio-professionnelle. Un jeu de données modeste pour apprendre le nettoyage de données nominatives."
+description: "La liste de tous les élus de France, du conseiller municipal au député, avec mandat, fonction, date de naissance et catégorie socio-professionnelle. Un jeu de données modeste pour apprendre à agréger des données nominatives sans exposer les personnes."
 pubDate: 2026-11-07
 updatedDate: 2026-11-13
 tags: [politique, qualite-des-donnees]
@@ -17,13 +17,13 @@ draft: true
 ## Pourquoi ce jeu de données
 
 Un fichier simple en apparence : une ligne par mandat et par fonction (un élu qui cumule deux
-fonctions apparaît deux fois dans le même fichier). Mais les noms sont saisis à la main, les
-catégories socio-professionnelles suivent une nomenclature (la PCS 2003 de l’INSEE, sur
-déclaration de l’élu) et une même personne apparaît dans plusieurs fichiers. Les dates sont au
-format ISO (AAAA-MM-JJ) depuis la mise à jour du 20 novembre 2026. On y apprend à nettoyer des
-chaînes, à calculer des âges, à
-dédupliquer et à agréger par territoire. Et les questions sont parlantes : âge moyen des maires,
-parité par taille de commune, cumul des mandats.
+fonctions apparaît deux fois dans le même fichier). Les catégories socio-professionnelles
+suivent une nomenclature (la PCS 2003 de l’INSEE, sur déclaration de l’élu) et les dates sont au
+format ISO (AAAA-MM-JJ) depuis la mise à jour du 20 novembre 2026. On y apprend à calculer des
+âges, à lire une nomenclature et à agréger par territoire, en restant dans un seul fichier à la
+fois : rapprocher les personnes d’un fichier à l’autre n’est pas nécessaire. Les questions sont
+parlantes : parité selon la fonction ou la taille de la commune, âge moyen des maires ou des
+conseillers selon la fonction, catégories socio-professionnelles les plus représentées.
 
 ## À savoir avant de charger
 

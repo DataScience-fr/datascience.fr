@@ -19,8 +19,8 @@ draft: true
 La BAN est l’infrastructure invisible de la plupart des jointures en France. Un fichier de ventes
 immobilières, de diagnostics énergétiques, d’établissements ou d’accidents contient une adresse ;
 la BAN la transforme en coordonnées et en identifiant d’adresse (la clé d’interopérabilité), que
-d’autres jeux de données reprennent directement. C’est aussi l’exemple parfait pour apprendre à
-géocoder proprement : adresses mal écrites, numéros absents, homonymies.
+d’autres jeux de données reprennent directement. On y apprend aussi à géocoder proprement,
+en affrontant les cas difficiles : adresses mal écrites, numéros absents, homonymies.
 
 ## À savoir avant de charger
 

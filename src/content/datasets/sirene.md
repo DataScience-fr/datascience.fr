@@ -16,8 +16,8 @@ draft: false
 ## Pourquoi ce jeu de données
 
 Sirene est la colonne vertébrale de l’économie française en données : tout autre jeu de données
-qui parle d’entreprises peut lui être joint par le numéro SIREN ou SIRET. C’est un excellent
-terrain pour apprendre les jointures, le traitement de gros fichiers et le géocodage.
+qui parle d’entreprises peut lui être joint par le numéro SIREN ou SIRET. On y apprend
+les jointures, le traitement de gros fichiers et le géocodage.
 
 ## À savoir avant de charger
 

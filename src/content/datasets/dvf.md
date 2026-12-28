@@ -1,6 +1,6 @@
 ---
 title: "Demandes de valeurs foncières (DVF)"
-description: "Toutes les ventes immobilières en France depuis 2014, avec prix, surface, type de bien et localisation. Le jeu de données idéal pour débuter en analyse et en modélisation."
+description: "Toutes les ventes immobilières en France depuis 2014, avec prix, surface, type de bien et localisation. Des données réelles et abondantes pour débuter en analyse et en modélisation."
 pubDate: 2026-11-06
 updatedDate: 2026-11-13
 tags: [immobilier, geographie]
