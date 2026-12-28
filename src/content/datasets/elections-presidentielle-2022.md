@@ -1,6 +1,6 @@
 ---
 title: "Résultats de l’élection présidentielle de 2022 par commune"
-description: "Les résultats définitifs des deux tours (un jeu distinct par tour sur data.gouv.fr), par commune et par bureau de vote. Des données simples et connues de tous, parfaites pour s’entraîner à nettoyer un tableau large et à cartographier."
+description: "Les résultats définitifs des deux tours (un jeu distinct par tour sur data.gouv.fr), par commune et par bureau de vote. Des données que tout le monde sait lire, pour s’entraîner à nettoyer un tableau large et à cartographier."
 pubDate: 2026-11-07
 updatedDate: 2026-11-13
 tags: [elections, territoires]
@@ -16,8 +16,8 @@ draft: true
 
 ## Pourquoi ce jeu de données
 
-Tout le monde comprend un résultat électoral, ce qui en fait un excellent support pour apprendre
-la préparation des données : le fichier est « large », avec un bloc de colonnes répété par
+Tout le monde comprend un résultat électoral : l’attention peut donc aller entièrement à la
+préparation des données. Le fichier est « large », avec un bloc de colonnes répété par
 candidat, qu’il faut transformer en format long avant toute analyse. Joint aux populations et aux
 revenus de l’INSEE, il devient un cas d’analyse territoriale complet.
 

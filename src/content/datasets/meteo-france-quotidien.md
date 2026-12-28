@@ -1,6 +1,6 @@
 ---
 title: "Données climatologiques quotidiennes de Météo-France"
-description: "Températures, précipitations, vent et ensoleillement mesurés chaque jour par les stations de Météo-France, parfois depuis le XIXe siècle. Le jeu de données idéal pour les séries temporelles."
+description: "Températures, précipitations, vent et ensoleillement mesurés chaque jour par les stations de Météo-France, parfois depuis le XIXe siècle. Des décennies de mesures quotidiennes pour pratiquer les séries temporelles."
 pubDate: 2026-11-07
 updatedDate: 2026-11-13
 tags: [meteo, series-temporelles]
@@ -17,8 +17,8 @@ draft: true
 ## Pourquoi ce jeu de données
 
 Mises en ligne fin 2023 et librement réutilisables depuis le 1er janvier 2024, les données de
-Météo-France sont propres, bien documentées, longues dans le
-temps et parlantes pour tout le monde. On y apprend les séries temporelles sans douleur :
+Météo-France sont bien documentées, longues dans le temps et
+parlantes pour tout le monde. On y pratique les séries temporelles :
 saisonnalité, tendance, valeurs manquantes, agrégation par mois ou par an, comparaison entre
 stations.
 

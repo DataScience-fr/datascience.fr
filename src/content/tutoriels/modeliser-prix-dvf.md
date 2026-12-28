@@ -263,8 +263,11 @@ Trois lectures du tableau :
   bien, la présence d’un ascenseur ou d’un balcon, le diagnostic énergétique. DVF ne les contient
   pas. Un meilleur algorithme sur les mêmes colonnes n’y changera pas grand-chose.
 
-Le graphique suivant montre le prix estimé contre le prix réel, en échelle logarithmique. Les
-points alignés sur la diagonale sont bien estimés ; le nuage s’élargit sur les petits prix, où
+Le graphique suivant compare le prix estimé au prix réel, en échelle logarithmique. Plutôt qu’un
+point par vente, il compte les ventes dans des cases hexagonales : plus la case est foncée, plus
+elle contient de ventes (couleurs en échelle logarithmique, pour voir aussi les zones peu denses). Les cases de moins de cinq ventes ne sont pas affichées, pour ne montrer
+aucune vente isolée (les conditions d’utilisation de DVF interdisent toute réidentification). Les
+cases alignées sur la diagonale sont bien estimées ; la bande s’élargit sur les petits prix, où
 une cave vendue avec l’appartement ou une vente familiale pèsent lourd en proportion.
 
 
@@ -272,8 +275,13 @@ une cave vendue avec l’appartement ou une vente familiale pèsent lourd en pro
 import matplotlib.pyplot as plt
 
 fig, ax = plt.subplots(figsize=(6.4, 6.4))
-ax.scatter(test[cible], pred_hgb, s=4, alpha=0.25, color="#1b5e9c", edgecolors="none")
 lim = (3e4, 3e6)
+# Densité plutôt que nuage : aucune vente individuelle n'apparaît, et les cases
+# de moins de cinq ventes (mincnt) ne sont pas dessinées.
+cases = ax.hexbin(test[cible], pred_hgb, gridsize=40, xscale="log", yscale="log",
+                  extent=(np.log10(lim[0]), np.log10(lim[1]), np.log10(lim[0]), np.log10(lim[1])),
+                  mincnt=5, bins="log", cmap="Blues", linewidths=0)
+fig.colorbar(cases, ax=ax, shrink=0.8, label="Nombre de ventes par case (échelle log)")
 ax.plot(lim, lim, color="#555555", linewidth=1, linestyle="--", label="estimation = prix réel")
 ax.set(xscale="log", yscale="log", xlim=lim, ylim=lim,
        xlabel="Prix réel (€)", ylabel="Prix estimé (€)",
@@ -287,7 +295,7 @@ fig.tight_layout()
 
 
     
-![Nuage de points : prix estimé en fonction du prix réel, ventes 2025 du Rhône, échelle logarithmique, points proches de la diagonale](/tutoriels/modeliser-prix-dvf/modeliser-prix-dvf_14_0.png)
+![Carte de densité : prix estimé en fonction du prix réel, ventes 2025 du Rhône, échelle logarithmique ; les cases les plus denses suivent la diagonale et la dispersion augmente sur les petits prix](/tutoriels/modeliser-prix-dvf/modeliser-prix-dvf_14_0.png)
     
 
 
