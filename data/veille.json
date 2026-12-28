@@ -1,6 +1,153 @@
 {
-  "genere_le": "2026-12-27T13:55:02.433Z",
+  "genere_le": "2026-12-28T17:12:12.477Z",
   "items": [
+    {
+      "titre": "609 Employees From 24 Banks Try AI Sales Role-Play Competition About 4,100 Times",
+      "lien": "https://joho-todai.com/en/bank-employees-ai-sales-roleplay-challenge-4100-rounds/",
+      "date": "2026-12-28T14:26:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-28T17:12:12.477Z"
+    },
+    {
+      "titre": "Seoul Plans AI-Assisted Written-Answer Grading in All Schools by 2030",
+      "lien": "https://joho-todai.com/en/seoul-ai-grading-middle-high-schools-2030/",
+      "date": "2026-12-28T14:08:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-28T17:12:12.477Z"
+    },
+    {
+      "titre": "Meta AI Crawler Makes 1.29 Million Requests to Site Blocking All Crawlers, With No robots.txt Fetches in 32 Days",
+      "lien": "https://joho-todai.com/en/meta-ai-crawler-1-29-million-unauthorized-accesses/",
+      "date": "2026-12-28T11:07:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-28T17:12:12.477Z"
+    },
+    {
+      "titre": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »",
+      "lien": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
+      "date": "2026-12-28T08:55:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-28T17:12:12.477Z"
+    },
+    {
+      "titre": "Lexique trilingue de l'examen civique français (FR / EN / AR) : 60 notions clés sourcées",
+      "lien": "https://www.data.gouv.fr/datasets/lexique-trilingue-de-lexamen-civique-francais-fr-en-ar-60-notions-cles-sourcees",
+      "date": "2026-12-28T05:54:09.454Z",
+      "extrait": "# Lexique trilingue de l'examen civique français (FR / EN / AR) — 60 notions clés sourcées > **Avertissement :** jeu de données privé et non officiel publié sous **Licence Ouverte / Open Licence 2.0 (Etalab)** par…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-28T17:12:12.477Z"
+    },
+    {
+      "titre": "Nutra-Forensics-Bench — Recensement NIH DSLD (121 959 étiquettes actives) et benchmark d'audit LLM/MCP",
+      "lien": "https://www.data.gouv.fr/datasets/nutra-forensics-bench-recensement-nih-dsld-121-959-etiquettes-actives-et-benchmark-daudit-llm-mcp",
+      "date": "2026-12-28T00:40:44.690Z",
+      "extrait": "Données agrégées issues du recensement intégral de l'archive publique NIH ODS DSLD (121 959 étiquettes actives sur 214 780 archivées : mélanges propriétaires, sels minéraux non divulgués, écart transatlantique EFSA UL…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-28T17:12:12.477Z"
+    },
+    {
+      "titre": "Taxonomie forensique AP-M (AP-M01 à AP-M42) — Référentiel des mécanismes d'asymétrie documentaire des compléments alimentaires",
+      "lien": "https://www.data.gouv.fr/datasets/taxonomie-forensique-ap-m-ap-m01-a-ap-m42-referentiel-des-mecanismes-dasymetrie-documentaire-des-complements-alimentaires",
+      "date": "2026-12-28T00:39:00.379Z",
+      "extrait": "Référentiel ouvert (CC BY 4.0) de 42 spécifications documentaires et analytiques réparties en 6 piliers (dosage et stœchiométrie, analyses et COA, preuves cliniques, physique galénique et emballage, réglementation…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-28T17:12:12.477Z"
+    },
+    {
+      "titre": "OpenCOA v1.0 — Schéma JSON ouvert pour les certificats d'analyse (COA ISO/IEC 17025) de compléments alimentaires",
+      "lien": "https://www.data.gouv.fr/datasets/opencoa-v1-0-schema-json-ouvert-pour-les-certificats-danalyse-coa-iso-iec-17025-de-complements-alimentaires",
+      "date": "2026-12-28T00:35:37.909Z",
+      "extrait": "Spécification ouverte et schéma JSON (CC BY 4.0) pour structurer et vérifier les certificats d'analyse (COA ISO/IEC 17025) sur lots finis de compléments alimentaires : distinction produit fini vs matière première,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-28T17:12:12.477Z"
+    },
+    {
+      "titre": "Indice européen des prix médians de coworking et bureaux privés",
+      "lien": "https://www.data.gouv.fr/datasets/indice-europeen-des-prix-medians-de-coworking-et-bureaux-prives",
+      "date": "2026-12-27T22:12:46.429Z",
+      "extrait": "Jeu de données ouvert comparatif des prix médians mensuels (en EUR) des bureaux privés et espaces de travail flexibles dans sept grandes villes européennes, publié par [CoworkingView](https://coworkingview.com/)…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-28T17:12:12.477Z"
+    },
+    {
+      "titre": "Points de vente et événements de jeux de cartes à collectionner (TCG) par département en France – 2026",
+      "lien": "https://www.data.gouv.fr/datasets/points-de-vente-et-evenements-de-jeux-de-cartes-a-collectionner-tcg-par-departement-en-france-2026",
+      "date": "2026-12-27T22:06:25.161Z",
+      "extrait": "Ce jeu de données présente la répartition géographique des points de vente et des événements consacrés aux jeux de cartes à collectionner (Trading Card Games) référencés par CardAround en France. Il couvre les 101…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-28T17:12:12.477Z"
+    },
+    {
+      "titre": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+      "lien": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+      "date": "2026-12-27T15:54:17.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-28T17:12:12.477Z"
+    },
     {
       "titre": "German Residents Oppose 300 MW AI Data Center Plan in a Water Protection Area",
       "lien": "https://joho-todai.com/en/ai-data-center-300mw-germany-water-protection-opposition/",
@@ -7834,153 +7981,6 @@
         "ia"
       ],
       "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-      "lien": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-      "date": "2026-11-18T15:00:23.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "The PSF end-of-year fundraiser",
-      "lien": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/",
-      "date": "2026-11-18T14:44:48.000Z",
-      "extrait": "The PSF end-of-year fundraiser With my Python Software Foundation board director hat on: we've launched our end-of-year fundraiser for the non-profit that supports Python development and the Python community. If your…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Jeu de données sur l'inclusion numérique en Deux-Sèvres 2026",
-      "lien": "https://www.data.gouv.fr/datasets/jeu-de-donnees-sur-linclusion-numerique-en-deux-sevres-2026",
-      "date": "2026-11-18T14:15:23.740Z",
-      "extrait": "Données relatives au réseau inclusion numérique : Maisons France Services, Médiateurs numériques, Wi-fi publique, FAB-LAB, mises à disposition de matériels, mairies, médiathèques, CSC, Maisons des Solidarités,…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Seuls 18 % des Chief AI Officers contrôlent les investissements en IA, selon IBM",
-      "lien": "https://www.actuia.com/actualite/seuls-18-des-chief-ai-officers-controlent-les-investissements-en-ia-selon-ibm/",
-      "date": "2026-11-18T13:00:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Le Groupe VYV et la CNIL publient « La Voix des jeunesses » : une enquête pour éclairer les usages de l’IA conversationnelle",
-      "lien": "https://www.cnil.fr/fr/ia-conversationnelle-la-voix-des-jeunesses",
-      "date": "2026-11-18T12:00:00.000Z",
-      "extrait": "Alors que près d’un jeune sur deux se confie à une IA sur des sujets intimes, avec le livret «&nbsp;La Voix des jeunesses&nbsp;», le Groupe VYV, premier acteur mutualiste de santé et de protection sociale en France, et…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Conservation des mots de passe clients en clair : la CNIL prononce une sanction de 5 millions d’euros",
-      "lien": "https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros",
-      "date": "2026-11-18T12:00:00.000Z",
-      "extrait": "En novembre 2026, la CNIL a infligé une sanction de 5&nbsp;millions d’euros à une société en raison de l’insuffisance des mesures prises pour assurer la sécurité des données de ses clients et d’une durée excessive de…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Microsoft mise sur ses modèles et ses puces maison à Ignite",
-      "lien": "https://www.actuia.com/actualite/microsoft-mise-sur-ses-modeles-et-ses-puces-maison-a-ignite/",
-      "date": "2026-11-18T11:00:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Zone de préemption ENS",
-      "lien": "https://www.data.gouv.fr/datasets/zone-de-preemption-ens",
-      "date": "2026-11-18T10:17:37.613Z",
-      "extrait": "Secteurs géographiques sur lesquels le Département a instauré un droit de préemption au titre de la politique Espaces Naturels Sensibles. Chaque secteur est constitué d'une description de ses caractéristiques…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "L'Appel de Paris laisse aux développeurs le pouvoir d'arrêter leurs IA",
-      "lien": "https://www.actuia.com/actualite/lappel-de-paris-laisse-aux-developpeurs-le-pouvoir-darreter-leurs-ia/",
-      "date": "2026-11-18T09:00:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Résultats des élections municipales 2026 - Soissons",
-      "lien": "https://www.data.gouv.fr/datasets/resultats-des-elections-municipales-2026-soissons",
-      "date": "2026-11-18T07:57:53.557Z",
-      "extrait": "Ce jeu de données fournit les résultats des élections municipales 2026 à Soissons, détaillés par bureau de vote. Il intègre les éventuelles évolutions des périmètres et dénominations des bureaux entre les scrutins.",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
-    },
-    {
-      "titre": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-      "lien": "https://huggingface.co/blog/rumble-2-flash",
-      "date": "2026-11-18T00:00:00.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
       "vu_le": "2026-11-18T15:58:21.448Z"
     }
   ]
