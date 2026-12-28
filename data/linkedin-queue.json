@@ -1,5 +1,11 @@
 [
   {
+    "id": "articles/revue-veille-2026-s53",
+    "url": "https://datascience.fr/articles/revue-veille-2026-s53",
+    "date": "2026-12-28",
+    "texte": "Revue de veille, semaine 53 de 2026\n\nUn label européen pour les sous-traitants RGPD, les prix au m² par commune tirés des ventes DVF, l’application des lois mesure par mesure, et SAP qui rachète le français Pigment.\n\nhttps://datascience.fr/articles/revue-veille-2026-s53"
+  },
+  {
     "id": "articles/livres-data-science",
     "url": "https://datascience.fr/articles/livres-data-science",
     "date": "2026-12-21",
@@ -69,7 +75,7 @@
     "id": "datasets/dvf",
     "url": "https://datascience.fr/datasets/dvf",
     "date": "2026-11-06",
-    "texte": "Demandes de valeurs foncières (DVF)\n\nToutes les ventes immobilières en France depuis 2014, avec prix, surface, type de bien et localisation. Le jeu de données idéal pour débuter en analyse et en modélisation.\n\nhttps://datascience.fr/datasets/dvf"
+    "texte": "Demandes de valeurs foncières (DVF)\n\nToutes les ventes immobilières en France depuis 2014, avec prix, surface, type de bien et localisation. Des données réelles et abondantes pour débuter en analyse et en modélisation.\n\nhttps://datascience.fr/datasets/dvf"
   },
   {
     "id": "datasets/sirene",
