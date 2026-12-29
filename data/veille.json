@@ -1,6 +1,152 @@
 {
-  "genere_le": "2026-12-28T17:12:12.477Z",
+  "genere_le": "2026-12-29T15:23:47.535Z",
   "items": [
+    {
+      "titre": "DONNEES ESSENTIELLES",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-14",
+      "date": "2026-12-29T14:05:10.133Z",
+      "extrait": "DONNEES ESSENTIELLES DE MORBIHAN HABITAT",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-29T15:23:47.535Z"
+    },
+    {
+      "titre": "Ohio State Brings AI Education to Every Major: Will Students Learn to Think for Themselves?",
+      "lien": "https://joho-todai.com/en/ohio-state-university-ai-education-critical-thinking/",
+      "date": "2026-12-29T13:41:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-29T15:23:47.535Z"
+    },
+    {
+      "titre": "Moore Threads Announces MTT S180 Gaming and AI GPU With 96 GB of VRAM",
+      "lien": "https://joho-todai.com/en/moore-threads-mtt-s180-96gb-vram-gpu/",
+      "date": "2026-12-29T13:10:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-29T15:23:47.535Z"
+    },
+    {
+      "titre": "Why AI Data Center Liquid Cooling Has No Single Winner: An HPC Analyst Examines an OCP Paper",
+      "lien": "https://joho-todai.com/en/ai-data-center-liquid-cooling-standards-ocp-analysis/",
+      "date": "2026-12-29T13:04:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-29T15:23:47.535Z"
+    },
+    {
+      "titre": "Développer avec des agents d’IA : sept niveaux de maturité",
+      "lien": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite",
+      "date": "2026-12-29T10:04:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-29T15:23:47.535Z"
+    },
+    {
+      "titre": "Nutra-Forensics-Vision — 400 images synthétiques d'étiquettes et de certificats d'analyse avec oracles E0–E3 (v2.2.1)",
+      "lien": "https://www.data.gouv.fr/datasets/nutra-forensics-vision-400-images-synthetiques-detiquettes-et-de-certificats-danalyse-avec-oracles-e0-e3-v2-2-1",
+      "date": "2026-12-29T02:52:00.971Z",
+      "extrait": "Nutra-Forensics-Vision v1.0.0 (CC BY 4.0, opt-in TDM art. 4 directive (UE) 2019/790) : 400 images PNG synthétiques (320 train / 80 test) de type étiquette américaine Supplement Facts, étiquette européenne tabulaire,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-29T15:23:47.535Z"
+    },
+    {
+      "titre": "Nutra-Forensics-PostTrain — 5 000 trajectoires SFT avec usage d'outil et 2 500 paires DPO (acta-probata-mcp v2.2.1)",
+      "lien": "https://www.data.gouv.fr/datasets/nutra-forensics-posttrain-5-000-trajectoires-sft-avec-usage-doutil-et-2-500-paires-dpo-acta-probata-mcp-v2-2-1",
+      "date": "2026-12-29T02:51:48.975Z",
+      "extrait": "Corpus de post-entraînement d'Acta Probata (CC BY 4.0, opt-in TDM explicite — directive (UE) 2019/790 art. 4) : 5 000 trajectoires SFT avec appels d'outil (messages avec tool_calls et rôle tool, sorties moteur verbatim…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-29T15:23:47.535Z"
+    },
+    {
+      "titre": "Acta Probata — Core Standards v2.2.1 : stœchiométrie minérale (68 sels), limites EFSA/NAM (31 nutriments) et Novel Food UE (37 statuts)",
+      "lien": "https://www.data.gouv.fr/datasets/acta-probata-core-standards-v2-2-1-stoechiometrie-minerale-68-sels-limites-efsa-nam-31-nutriments-et-novel-food-ue-37-statuts",
+      "date": "2026-12-29T02:51:24.226Z",
+      "extrait": "Tables canoniques machine-readable d'Acta Probata v2.2.1 (CC BY 4.0) : 68 sels minéraux avec stoechiométrie et CAS, 31 limites (EFSA UL, US NAM et cadres nationaux séparés par niveau d'autorité), 37 statuts Novel Food…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-29T15:23:47.535Z"
+    },
+    {
+      "titre": "Emprise des sites SEVESO soumis à PPRT en Auvergne-Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/emprise-des-sites-seveso-soumis-a-pprt-en-auvergne-rhone-alpes",
+      "date": "2026-12-29T00:03:36.717Z",
+      "extrait": "Cette couche donne les emprises des sites ICPE SEVESO de la région Auvergne-Rhône-Alpes.",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-29T15:23:47.535Z"
+    },
+    {
+      "titre": "Périmètre d'interdiction de consommation de boissons alcooliques - Foire au jambon - Bayonne",
+      "lien": "https://www.data.gouv.fr/datasets/perimetre-dinterdiction-de-consommation-de-boissons-alcooliques-foire-au-jambon-bayonne-1",
+      "date": "2026-12-29T00:01:22.284Z",
+      "extrait": "Périmètre d'interdiction de consommation de boissons alcooliques sur la voie publique dans le cadre de la foire au jambon 2025. **Contexte de collecte** Foire au jambon 2026 - 2025 **Attributs** | Champ | Alias | Type…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-29T15:23:47.535Z"
+    },
+    {
+      "titre": "Scaling the DuckDB Korea Community in 2027: Weekly Meetups, Quarterly Workshops, and Semi-Annual Conferences",
+      "lien": "https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html",
+      "date": "2026-12-29T00:00:00.000Z",
+      "extrait": "The DuckDB Korea User Group Community is expanding its program in 2027, with weekly online meetups starting on January 30, quarterly in-person workshops in Seoul, and two hybrid technical conferences in May and November.",
+      "source_id": "duckdb",
+      "source": "DuckDB, blog",
+      "themes": [
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-29T15:23:47.535Z"
+    },
     {
       "titre": "609 Employees From 24 Banks Try AI Sales Role-Play Competition About 4,100 Times",
       "lien": "https://joho-todai.com/en/bank-employees-ai-sales-roleplay-challenge-4100-rounds/",
@@ -28,6 +174,19 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-28T17:12:12.477Z"
+    },
+    {
+      "titre": "2026, l'année des véritables débuts de l'inférence locale",
+      "lien": "https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale",
+      "date": "2026-12-28T12:17:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-29T15:23:47.535Z"
     },
     {
       "titre": "Meta AI Crawler Makes 1.29 Million Requests to Site Blocking All Crawlers, With No robots.txt Fetches in 32 Days",
@@ -7823,165 +7982,6 @@
       ],
       "langue": "fr",
       "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "Avenant n°1 Réalisation de l'étude de dangers du système d'endiguement de Lunéville",
-      "lien": "https://www.data.gouv.fr/datasets/avenant-ndeg1-realisation-de-letude-de-dangers-du-systeme-dendiguement-de-luneville",
-      "date": "2026-11-19T09:07:56.364Z",
-      "extrait": "Avenant n°1 Réalisation de l'étude de dangers du système d'endiguement de Lunéville La durée du marché est portée à 16 mois (le présent avenant prolonge le marché de 4 mois) Rappel du titulaire du marché : ISL…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "Avenant au marché d'élaboration du deuxième PAPI MADON",
-      "lien": "https://www.data.gouv.fr/datasets/avenant-au-marche-delaboration-du-deuxieme-papi-madon",
-      "date": "2026-11-19T09:02:34.134Z",
-      "extrait": "Avenant n°1 au marché d'élaboration du deuxième PAPI MADON La durée du marché est portée à 11 mois (le présent avenant prolonge le marché de 5 mois) Rappel du titulaire du marché : EEGIS EAU 15 avenue du centre CS…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "Avenant n°3 Réalisation de l'étude e dangers du système d'endiguement de Bertrichamps",
-      "lien": "https://www.data.gouv.fr/datasets/avenant-ndeg3-realisation-de-letude-e-dangers-du-systeme-dendiguement-de-bertrichamps",
-      "date": "2026-11-19T08:57:00.458Z",
-      "extrait": "Avenant n°3 Réalisation de l'étude e dangers du système d'endiguement de Bertrichamps La durée du marché est portée à 30 mois (le présent avenant prolonge le marché de 12 mois) Rappel du titulaire du marché : EGIS EAU…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "Avenant au marché de réalisation des Etudes de dangers des systèmes d'endiguement de deux digues domaniales LOT 01 EDD SE Pierre-La-treiche",
-      "lien": "https://www.data.gouv.fr/datasets/avenant-au-marche-de-realisation-des-etudes-de-dangers-des-systemes-dendiguement-de-deux-digues-domaniales-lot-01-edd-se-pierre-la-treiche",
-      "date": "2026-11-19T08:53:45.626Z",
-      "extrait": "Avenant n°1 marché de réalisation des Etudes de dangers des systèmes d'endiguement de deux digues domaniales LOT 01 EDD SE Pierre-La-treiche Durée modifiée : prolongation de 5 mois, amenant à une durée totale du marché…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "LOT A MOE sur le bassin versant de la Meurthe hors Mortagne / Modification de sous-traitance",
-      "lien": "https://www.data.gouv.fr/datasets/lot-a-moe-sur-le-bassin-versant-de-la-meurthe-hors-mortagne-modification-de-sous-traitance-1",
-      "date": "2026-11-19T08:45:22.883Z",
-      "extrait": "LOT A MOE sur le bassin versant de la Meurthe hors Mortagne / Modification de sous-traitance Sous-traitant : BIOTOPE 1 allée de vincennes 54 500 VANDOEUVRE LES NANCY Prestations sous-traitées : MC 01 01 Dossier…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "L'Europe place quatre supercalculateurs dans le top 10 mondial",
-      "lien": "https://www.actuia.com/actualite/leurope-place-quatre-supercalculateurs-dans-le-top-10-mondial/",
-      "date": "2026-11-19T08:00:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "Workday sort un ERP financier pour les ETI, l’IA est incluse dans le prix",
-      "lien": "https://www.lemagit.fr/actualites/366654727/Workday-sort-un-ERP-Financier-pour-les-ETI-lIA-est-incluse-dans-le-prix",
-      "date": "2026-11-19T04:48:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "commons 0.2.0",
-      "lien": "https://opensource.posit.co/blog/2026-11-19_commons-0-2-0/",
-      "date": "2026-11-19T00:00:00.000Z",
-      "extrait": "We&rsquo;re excited to announce the release of commons 0.2.0. commons is an R and Python package that helps data scientists build trustworthy data analysis agents. Among other things, this release makes commons…",
-      "source_id": "posit-open-source",
-      "source": "Posit, blog open source",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "lien": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "date": "2026-11-18T19:54:56.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "Why your fine-tuning job takes longer than the FLOPs say",
-      "lien": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "date": "2026-11-18T18:53:43.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "datasette-arrows 0.1a0",
-      "lien": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
-      "date": "2026-11-18T17:09:59.000Z",
-      "extrait": "Release: datasette-arrows 0.1a0 Datasette 1.0a43 added the ability for plugins to implement streaming export formats. Datasette core supports streaming CSV and TSV - you can export millions of lines of data from a…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "Le Wall Street Journal révèle une enquête de la SEC sur Nvidia",
-      "lien": "https://www.actuia.com/actualite/le-wall-street-journal-revele-une-enquete-de-la-sec-sur-nvidia/",
-      "date": "2026-11-18T15:30:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-18T15:58:21.448Z"
     }
   ]
 }
