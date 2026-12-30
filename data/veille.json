@@ -1,6 +1,140 @@
 {
-  "genere_le": "2026-12-29T15:23:47.535Z",
+  "genere_le": "2026-12-30T14:40:32.789Z",
   "items": [
+    {
+      "titre": "Will AI Reduce External Library Dependencies? Why CoreUI’s Founder Is Building In-House",
+      "lien": "https://joho-todai.com/en/ai-external-library-dependency-coreui-founder-custom-development/",
+      "date": "2026-12-30T14:15:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-30T14:40:32.789Z"
+    },
+    {
+      "titre": "Google to End Pixel’s AI Camera Coach on January 31, 2027",
+      "lien": "https://joho-todai.com/en/google-pixel-camera-coach-ending-january-31-2027/",
+      "date": "2026-12-30T13:01:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-30T14:40:32.789Z"
+    },
+    {
+      "titre": "Subventions versées par l'EFS Nouvelle-Aquitaine en 2026",
+      "lien": "https://www.data.gouv.fr/datasets/subventions-versees-par-lefs-nouvelle-aquitaine-en-2026",
+      "date": "2026-12-30T12:56:29.803Z",
+      "extrait": "subventions versées par l'EFS Nouvelle-Aquitaine en 2026",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-30T14:40:32.789Z"
+    },
+    {
+      "titre": "South Korea Issues Emergency Guidance on AI Calls to Public Agencies, Allowing Repeated Inquiries to Be Ended After Warning",
+      "lien": "https://joho-todai.com/en/south-korea-ai-agent-phone-calls-emergency-guidelines/",
+      "date": "2026-12-30T12:49:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-30T14:40:32.789Z"
+    },
+    {
+      "titre": "Données essentielles des marchés publics - Région Auvergne Rhône-Alpes",
+      "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-des-marches-publics-region-auvergne-rhone-alpes-2181",
+      "date": "2026-12-30T09:23:29.068Z",
+      "extrait": "L'arrêté du 14 avril 2017 (https://www.legifrance.gouv.fr/eli/arrete/2017/4/14/ECFM1637256A/jo/texte), modifié par l'arrêté du 27 juillet 2018…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-30T14:40:32.789Z"
+    },
+    {
+      "titre": "DAS Téléphonie mobile",
+      "lien": "https://www.data.gouv.fr/datasets/das-telephonie-mobile",
+      "date": "2026-12-30T09:18:18.158Z",
+      "extrait": "Retrouvez ici toutes les mesures de DAS (débit d’absorption spécifique) réalisées depuis 2012. L’ANFR souhaite ainsi mieux informer le public de son activité de contrôle régulier de l’exposition aux ondes…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-30T14:40:32.789Z"
+    },
+    {
+      "titre": "Domaines .fr : hébergeurs, messageries, DNS, protection DMARC et domaines sosies",
+      "lien": "https://www.data.gouv.fr/datasets/domaines-fr-hebergeurs-messageries-dns-protection-dmarc-et-domaines-sosies",
+      "date": "2026-12-30T02:33:29.869Z",
+      "extrait": "Totaux calculés par Holofin sur les domaines .fr actifs (4,88 millions au 29 décembre 2026) : hébergeurs, messageries, fournisseurs DNS, bureaux d'enregistrement, pays du siège des fournisseurs, politique DMARC par…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-30T14:40:32.789Z"
+    },
+    {
+      "titre": "Grands votes de l'Assemblée nationale : résultat et position de chaque groupe depuis octobre 2024",
+      "lien": "https://www.data.gouv.fr/datasets/grands-votes-de-lassemblee-nationale-resultat-et-position-de-chaque-groupe-depuis-octobre-2024",
+      "date": "2026-12-30T02:31:37.840Z",
+      "extrait": "Une ligne par grand vote de l'Assemblée nationale depuis le 8 octobre 2024 (17e législature) : votes sur l'ensemble d'un texte ou sur une partie du budget, motions de rejet, motions de censure et votes de confiance.…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-30T14:40:32.789Z"
+    },
+    {
+      "titre": "IRVE statique (SYS)",
+      "lien": "https://www.data.gouv.fr/datasets/irve-statique-sys",
+      "date": "2026-12-30T01:05:16.081Z",
+      "extrait": "Ce jeu de données répond aux spécifications du schéma IRVE statique",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-30T14:40:32.789Z"
+    },
+    {
+      "titre": "Datasette video advent calendar retrospective",
+      "lien": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "date": "2026-12-29T20:24:35.000Z",
+      "extrait": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made…",
+      "source_id": "simon-willison",
+      "source": "Simon Willison, carnet",
+      "themes": [
+        "ia",
+        "outils"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-30T14:40:32.789Z"
+    },
     {
       "titre": "DONNEES ESSENTIELLES",
       "lien": "https://www.data.gouv.fr/datasets/donnees-essentielles-14",
@@ -7847,141 +7981,6 @@
       ],
       "langue": "en",
       "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "lien": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "date": "2026-11-20T00:00:00.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "lien": "https://huggingface.co/blog/inkling2mini",
-      "date": "2026-11-20T00:00:00.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-21T14:56:01.851Z"
-    },
-    {
-      "titre": "Comparatif des prix, durées et émissions de CO₂ entre les aéroports parisiens et Paris : transports publics, taxi et VTC",
-      "lien": "https://www.data.gouv.fr/datasets/comparatif-des-prix-durees-et-emissions-de-co2-entre-les-aeroports-parisiens-et-paris-transports-publics-taxi-et-vtc",
-      "date": "2026-11-19T22:59:38.143Z",
-      "extrait": "**Ce jeu de données compare les différentes façons de rejoindre Paris depuis les aéroports Paris-Charles de Gaulle (CDG), Paris-Orly (ORY) et Paris-Beauvais (BVA) : transports publics, taxi, VTC à la demande et VTC…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "PostgreSQL 19 Released",
-      "lien": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-      "date": "2026-11-19T20:43:57.000Z",
-      "extrait": "PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Compteurs Tempo et EJP en France par jour, par puissance et par région (2018-2026)",
-      "lien": "https://www.data.gouv.fr/datasets/compteurs-tempo-et-ejp-en-france-par-jour-par-puissance-et-par-region-2018-2026",
-      "date": "2026-11-19T19:31:55.184Z",
-      "extrait": "Combien de foyers ont choisi Tempo ? Nombre de compteurs résidentiels au profil Tempo (RES3) et au profil EJP (RES4) chaque jour depuis le 1er janvier 2018, par puissance souscrite, et par région depuis le 1er janvier…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Microsoft lance une initiative pour rendre les agents d'IA vérifiables",
-      "lien": "https://www.actuia.com/actualite/microsoft-lance-une-initiative-pour-rendre-les-agents-dia-verifiables/",
-      "date": "2026-11-19T18:00:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Le standard ANS fait du nom de domaine l'identité des agents IA",
-      "lien": "https://www.actuia.com/actualite/le-standard-ans-fait-du-nom-de-domaine-lidentite-des-agents-ia/",
-      "date": "2026-11-19T16:00:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "Quartiers prioritaires de la politique de la ville (QPV) avec contours GeoJSON - Région Centre-Val de Loire",
-      "lien": "https://www.data.gouv.fr/datasets/quartiers-prioritaires-de-la-politique-de-la-ville-qpv-avec-contours-geojson-region-centre-val-de-loire",
-      "date": "2026-11-19T13:17:36.564Z",
-      "extrait": "**Quartiers prioritaires de la politique de la ville (QPV)** situés en **région Centre-Val de Loire**, avec leurs contours au format GeoJSON. Ce jeu de données regroupe les quartiers prioritaires de la politique de la…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "Cohere s'appuie sur HCLTech pour son IA souveraine en Allemagne",
-      "lien": "https://www.actuia.com/actualite/cohere-sappuie-sur-hcltech-pour-son-ia-souveraine-en-allemagne/",
-      "date": "2026-11-19T12:30:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-19T16:03:47.296Z"
-    },
-    {
-      "titre": "Anthropic fixe son prix d'introduction à 83 dollars et grossit son offre",
-      "lien": "https://www.actuia.com/actualite/anthropic-fixe-son-prix-dintroduction-a-83-dollars-et-grossit-son-offre/",
-      "date": "2026-11-19T10:42:47.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-19T16:03:47.296Z"
     }
   ]
 }
