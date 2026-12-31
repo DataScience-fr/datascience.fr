@@ -1,6 +1,165 @@
 {
-  "genere_le": "2026-12-30T14:40:32.789Z",
+  "genere_le": "2026-12-31T14:52:42.739Z",
   "items": [
+    {
+      "titre": "NVIDIA Reportedly Investing About ¥1.1 Trillion in Samsung Electro-Mechanics Substrate Expansion, With Dedicated AI Chip Lines",
+      "lien": "https://joho-todai.com/en/nvidia-samsung-1-1-trillion-yen-ai-semiconductor/",
+      "date": "2026-12-31T14:10:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Localisation des bornes déchets (Points d'Apports Volontaires - PAV)",
+      "lien": "https://www.data.gouv.fr/datasets/localisation-des-bornes-dechets-points-dapports-volontaires-pav",
+      "date": "2026-12-31T13:19:22.853Z",
+      "extrait": "Ce jeu de données recense les **points d'apport volontaire (PAV)** implantés sur le territoire de Grand Poitiers : les bornes de collecte en libre accès dans lesquelles les habitants déposent leurs déchets, qu'il…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Italy Reports 1,422 Cyber Incidents With Impact, Up From 137 a Year Earlier, Citing AI in Vulnerability Exploitation",
+      "lien": "https://joho-todai.com/en/italy-cyber-attacks-surge-137-to-1422-ai-vulnerability-exploitation/",
+      "date": "2026-12-31T13:03:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Anthropic Reportedly Blocked a Breach Around the Time Google Had Gemini 4 Code Stolen",
+      "lien": "https://joho-todai.com/en/anthropic-blocks-breach-gemini-4-code-theft/",
+      "date": "2026-12-31T12:51:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Salaires : combien a rapporté l’IA en 2026 ?",
+      "lien": "https://www.lemagit.fr/actualites/366656252/Salaires-combien-a-rapporte-lIA-en-2026",
+      "date": "2026-12-31T08:48:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Puces IA : Broadcom et OCI s’adonnent aussi aux financements circulaires",
+      "lien": "https://www.lemagit.fr/actualites/366656031/Puces-AI-Broadcom-et-OCI-sadonnent-aussi-aux-financements-circulaires",
+      "date": "2026-12-31T08:23:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Stockage : le Fibre Channel se met au RDMA pour rester dans la course",
+      "lien": "https://www.lemagit.fr/actualites/366656180/Stockage-le-Fibre-Channel-se-met-au-RDMA-pour-rester-dans-la-course",
+      "date": "2026-12-31T06:49:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Chiffre d'affaires médian de 64 métiers selon la taille de l'équipe",
+      "lien": "https://www.data.gouv.fr/datasets/chiffre-daffaires-median-de-64-metiers-selon-la-taille-de-lequipe",
+      "date": "2026-12-30T22:27:23.638Z",
+      "extrait": "Chiffre d’affaires annuel hors taxes de 64 métiers (commerce, artisanat, restauration, santé, services), d’après les comptes publiés par des sociétés. ## Contenu Une ligne par métier : * médiane et quartiles pour 1 ou…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Passoires énergétiques (DPE F et G) et prix au m², par commune et par département",
+      "lien": "https://www.data.gouv.fr/datasets/passoires-energetiques-dpe-f-et-g-et-prix-au-m2-par-commune-et-par-departement",
+      "date": "2026-12-30T21:22:24.452Z",
+      "extrait": "Combien de logements classés F ou G dans une commune, et à quel prix s'y vendent les appartements et les maisons ? Ce jeu croise les diagnostics de performance énergétique publiés par l'ADEME depuis juillet 2021 et les…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Recours contre une lettre 48SI (permis invalidé) : issues et durées par tribunal (2025-2026)",
+      "lien": "https://www.data.gouv.fr/datasets/recours-contre-une-lettre-48si-permis-invalide-issues-et-durees-par-tribunal-2025-2026",
+      "date": "2026-12-30T19:43:14.424Z",
+      "extrait": "Issue et durée de 3 487 recours contre une décision « 48SI », qui constate la perte de validité du permis de conduire pour solde de points nul, terminés devant les tribunaux administratifs entre janvier 2025 et…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Trop-perçus de la CAF devant les tribunaux administratifs : issues des recours (2025-2026)",
+      "lien": "https://www.data.gouv.fr/datasets/trop-percus-de-la-caf-devant-les-tribunaux-administratifs-issues-des-recours-2025-2026",
+      "date": "2026-12-30T19:41:07.290Z",
+      "extrait": "Issue et durée de 10 640 recours portant sur un trop-perçu de RSA, de prime d’activité ou d’aide au logement versé par une caisse d’allocations familiales (CAF), terminés devant les tribunaux administratifs entre…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Présidentielle 2027 : positions de dix candidats sur 80 mesures, avec leurs sources",
+      "lien": "https://www.data.gouv.fr/datasets/presidentielle-2027-positions-de-dix-candidats-sur-80-mesures-avec-leurs-sources",
+      "date": "2026-12-30T19:39:25.426Z",
+      "extrait": "Ce jeu de données compare les dix principaux candidats à l’élection présidentielle de 2027 sur les **80 mêmes mesures**, réparties en dix thèmes : retraites, impôts et pouvoir d’achat, économie et budget, immigration,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-31T14:52:42.739Z"
+    },
     {
       "titre": "Will AI Reduce External Library Dependencies? Why CoreUI’s Founder Is Building In-House",
       "lien": "https://joho-todai.com/en/ai-external-library-dependency-coreui-founder-custom-development/",
@@ -14,6 +173,19 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-30T14:40:32.789Z"
+    },
+    {
+      "titre": "Intégration : Boomi tente de s’adapter à l’IA souveraine et locale",
+      "lien": "https://www.lemagit.fr/actualites/366656124/Integration-Boomi-tente-de-sadapter-a-lIA-souveraine-et-locale",
+      "date": "2026-12-30T13:20:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2026-12-31T14:52:42.739Z"
     },
     {
       "titre": "Google to End Pixel’s AI Camera Coach on January 31, 2027",
@@ -7810,176 +7982,6 @@
         "reglementation"
       ],
       "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "48e Assemblée mondiale pour la protection de la vie privée (GPA)",
-      "lien": "https://www.cnil.fr/fr/48e-gpa",
-      "date": "2026-11-20T12:00:00.000Z",
-      "extrait": "L’Assemblée mondiale pour la protection de la vie privée (ou Global Privacy Assembly), qui rassemble plus de 130 autorités de protection des données de plus de 80 pays, a adopté cinq résolutions dont deux sur…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Pixels de suivi dans les courriels : la CNIL sollicite un premier retour d’expérience sur sa recommandation",
-      "lien": "https://www.cnil.fr/fr/recommandation-pixels-retour-dexperience",
-      "date": "2026-11-20T12:00:00.000Z",
-      "extrait": "Le 14 avril 2026, la CNIL a publié sa recommandation sur les pixels de suivi dans les courriels. Elle invite désormais les acteurs concernés, expéditeurs de messages et fournisseurs de solutions, à effectuer un retour…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Sanofi nettoie son SIRH pour y lâcher ses agents IA",
-      "lien": "https://www.lemagit.fr/etude/Sanofi-nettoie-son-SIRH-avant-dy-lacher-ses-agents-IA",
-      "date": "2026-11-20T11:17:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-21T14:56:01.851Z"
-    },
-    {
-      "titre": "OVHai Workspace : la suite collaborative nourrit la feuille de route IA d’OVHcloud",
-      "lien": "https://www.lemagit.fr/actualites/366655152/OVHai-Workspace-la-suite-collaborative-nourrit-la-feuille-de-route-IA-dOVHcloud",
-      "date": "2026-11-20T10:54:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-21T14:56:01.851Z"
-    },
-    {
-      "titre": "Contours des circonscriptions d’inspection du 1er degré - Région académique Centre-Val de Loire (académie d’Orléans-Tours)",
-      "lien": "https://www.data.gouv.fr/datasets/contours-des-circonscriptions-dinspection-du-1er-degre-region-academique-centre-val-de-loire-academie-dorleans-tours",
-      "date": "2026-11-20T10:29:17.258Z",
-      "extrait": "**Contours des circonscriptions d’inspection du premier degré** (hors ASH et privé sous contrat) situées dans la **région académique Centre-Val de Loire** (académie d’Orléans-Tours) au format GeoJSON. Ce jeu de données…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Styliser son raisonnement rend un modèle d'IA moins surveillable",
-      "lien": "https://www.actuia.com/actualite/styliser-son-raisonnement-rend-un-modele-dia-moins-surveillable/",
-      "date": "2026-11-20T06:30:00.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Reconnaissances de catastrophe naturelle par commune en Guadeloupe et en Martinique",
-      "lien": "https://www.data.gouv.fr/datasets/reconnaissances-de-catastrophe-naturelle-par-commune-en-guadeloupe-et-en-martinique",
-      "date": "2026-11-20T04:29:50.260Z",
-      "extrait": "Extrait, commune par commune, des reconnaissances de l'état de catastrophe naturelle en Guadeloupe (32 communes) et en Martinique (34 communes), par type de risque, avec la zone de sismicité de chaque commune. Au…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Reconnaissances de catastrophe naturelle « sécheresse » par commune en Île-de-France",
-      "lien": "https://www.data.gouv.fr/datasets/reconnaissances-de-catastrophe-naturelle-secheresse-par-commune-en-ile-de-france",
-      "date": "2026-11-20T04:29:15.825Z",
-      "extrait": "Extrait, commune par commune, des reconnaissances de l'état de catastrophe naturelle pour la sécheresse (mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols) concernant les 1…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "LLM : avec Olala, OVH se prépare à se jeter dans le grand bain",
-      "lien": "https://www.lemagit.fr/actualites/366655032/LLM-avec-Olala-OVH-se-prepare-a-se-jeter-dans-le-grand-bain",
-      "date": "2026-11-20T02:23:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Espace Naturel Protégé - ENP",
-      "lien": "https://www.data.gouv.fr/datasets/espace-naturel-protege-enp",
-      "date": "2026-11-20T00:07:56.438Z",
-      "extrait": "Une espace naturel protégé est une zone désignée ou gérée dans un cadre international, communautaire, national ou local en vue d'atteindre des objectifs spécifiques de conservation du patrimoine naturel, des…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "Announcing DuckDB 2.0.1 LTS",
-      "lien": "https://duckdb.org/2026/11/20/announcing-duckdb-201.html",
-      "date": "2026-11-20T00:00:00.000Z",
-      "extrait": "Today we are releasing DuckDB 2.0.1, the first patch release of our 2.0 LTS line. This release ships bugfixes, performance improvements, and security patches. In addition, a capability is added to define custom…",
-      "source_id": "duckdb",
-      "source": "DuckDB, blog",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "censored 0.4.0",
-      "lien": "https://opensource.posit.co/blog/2026-11-20_censored-0-4-0/",
-      "date": "2026-11-20T00:00:00.000Z",
-      "extrait": "Intro We&rsquo;re tickled pink to announce the release of censored 0.4.0. censored is a parsnip extension package for time-to-event aka survival models. You can install it from CRAN with: install.packages ( \"censored\"…",
-      "source_id": "posit-open-source",
-      "source": "Posit, blog open source",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "S7 1.0.0",
-      "lien": "https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/",
-      "date": "2026-11-20T00:00:00.000Z",
-      "extrait": "We&rsquo;re excited to announce that S7 1.0.0 is now available on CRAN! S7 is an object-oriented programming system for R that combines the approachable style of S3 with the explicit structure of S4. It gives you…",
-      "source_id": "posit-open-source",
-      "source": "Posit, blog open source",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
       "vu_le": "2026-11-20T15:45:21.408Z"
     }
   ]
