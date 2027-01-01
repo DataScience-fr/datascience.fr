@@ -1,6 +1,126 @@
 {
-  "genere_le": "2026-12-31T14:52:42.739Z",
+  "genere_le": "2027-01-01T15:19:57.594Z",
   "items": [
+    {
+      "titre": "OpenAI and Other AI Labs Commission Outside Safety Audits, U.S. Intelligence Director Says",
+      "lien": "https://joho-todai.com/en/openai-ai-safety-external-audit-us-intelligence-director/",
+      "date": "2027-01-01T12:36:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2027-01-01T15:19:57.594Z"
+    },
+    {
+      "titre": "Reimagined Windows XP Bliss Wallpaper Draws About 4.9 Million Views and Persistent AI Suspicions",
+      "lien": "https://joho-todai.com/en/windows-xp-grassland-wallpaper-4-9-million-views-ai-concerns/",
+      "date": "2027-01-01T11:38:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2027-01-01T15:19:57.594Z"
+    },
+    {
+      "titre": "Looking Beyond Unavailable GPUs: Where Four AI Accelerator Companies Stand",
+      "lien": "https://joho-todai.com/en/gpu-unavailable-ai-accelerator-alternatives/",
+      "date": "2027-01-01T11:17:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2027-01-01T15:19:57.594Z"
+    },
+    {
+      "titre": "Part des véhicules à faibles émissions dans le renouvellement d'un parc (BALAS)",
+      "lien": "https://www.data.gouv.fr/datasets/part-des-vehicules-a-faibles-emissions-dans-le-renouvellement-dun-parc-balas",
+      "date": "2026-12-31T19:54:33.379Z",
+      "extrait": "Ce jeu de données répond aux spécifications du schéma Part des véhicules à faibles émissions dans le renouvellement d'un parc",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-01T15:19:57.594Z"
+    },
+    {
+      "titre": "Délais de notification d’un incident, texte par texte",
+      "lien": "https://www.data.gouv.fr/datasets/delais-de-notification-dun-incident-texte-par-texte",
+      "date": "2026-12-31T15:13:47.822Z",
+      "extrait": "Qui notifie, à qui et dans quel délai un incident, une vulnérabilité activement exploitée ou une violation de données selon le RGPD, NIS2, DORA, le Cyber Resilience Act, eIDAS, l’AI Act et le régime français antérieur…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-01T15:19:57.594Z"
+    },
+    {
+      "titre": "Autorités de contrôle du numérique en France, texte par texte",
+      "lien": "https://www.data.gouv.fr/datasets/autorites-de-controle-du-numerique-en-france-texte-par-texte",
+      "date": "2026-12-31T15:13:47.092Z",
+      "extrait": "Autorité compétente en France pour chaque grand texte de la régulation numérique (RGPD, DSA, DMA, Data Act, AI Act, NIS2, DORA…), avec le fondement de la désignation et son statut : désignée, en place, en attente de la…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-01T15:19:57.594Z"
+    },
+    {
+      "titre": "Sanctions du numérique : amendes DSA, DMA et CNIL",
+      "lien": "https://www.data.gouv.fr/datasets/sanctions-du-numerique-amendes-dsa-dma-et-cnil",
+      "date": "2026-12-31T15:13:46.647Z",
+      "extrait": "Amendes prononcées par la Commission européenne au titre du DSA et du DMA, et amendes de la CNIL d’au moins 500 000 €, décision par décision : date, entreprise ou organisme, montant, manquements retenus et lien vers le…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-01T15:19:57.594Z"
+    },
+    {
+      "titre": "Lexique de la régulation numérique",
+      "lien": "https://www.data.gouv.fr/datasets/lexique-de-la-regulation-numerique",
+      "date": "2026-12-31T15:13:46.243Z",
+      "extrait": "Définitions de la régulation numérique citées telles qu’elles figurent dans la version française des textes, chacune avec sa référence et un lien vers EUR-Lex. Seule l’entrée « moyenne entreprise » (NIS2), que les…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-01T15:19:57.594Z"
+    },
+    {
+      "titre": "Échéances de la régulation numérique",
+      "lien": "https://www.data.gouv.fr/datasets/echeances-de-la-regulation-numerique",
+      "date": "2026-12-31T15:11:41.338Z",
+      "extrait": "Échéances à date précise, fixée par le texte ou calculée, de la régulation numérique européenne et française : application, transposition, fin de période transitoire, évaluation… Chaque ligne indique le texte et sa…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-01T15:19:57.594Z"
+    },
     {
       "titre": "NVIDIA Reportedly Investing About ¥1.1 Trillion in Samsung Electro-Mechanics Substrate Expansion, With Dedicated AI Chip Lines",
       "lien": "https://joho-todai.com/en/nvidia-samsung-1-1-trillion-yen-ai-semiconductor/",
@@ -55,6 +175,32 @@
       ],
       "langue": "en",
       "vu_le": "2026-12-31T14:52:42.739Z"
+    },
+    {
+      "titre": "Agents IA en production : les trois grandes erreurs à éviter, selon OpenAI",
+      "lien": "https://www.lemagit.fr/conseil/Agents-IA-en-production-les-trois-grandes-erreurs-a-eviter-selon-OpenAI",
+      "date": "2026-12-31T10:53:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-01T15:19:57.594Z"
+    },
+    {
+      "titre": "Cybersécurité : comment l’IA a changé la donne en 2026",
+      "lien": "https://www.lemagit.fr/essentialguide/Cybersecurite-comment-lIA-a-change-la-donne-en-2026",
+      "date": "2026-12-31T10:14:00.000Z",
+      "extrait": "",
+      "source_id": "lemagit",
+      "source": "LeMagIT",
+      "themes": [
+        "actualite"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-01T15:19:57.594Z"
     },
     {
       "titre": "Salaires : combien a rapporté l’IA en 2026 ?",
@@ -292,6 +438,19 @@
       ],
       "langue": "fr",
       "vu_le": "2026-12-30T14:40:32.789Z"
+    },
+    {
+      "titre": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "lien": "https://huggingface.co/blog/agentic-resource-discovery",
+      "date": "2026-12-30T00:00:00.000Z",
+      "extrait": "",
+      "source_id": "hugging-face",
+      "source": "Hugging Face, blog",
+      "themes": [
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2027-01-01T15:19:57.594Z"
     },
     {
       "titre": "Datasette video advent calendar retrospective",
@@ -7825,164 +7984,6 @@
       ],
       "langue": "en",
       "vu_le": "2026-11-23T18:44:42.772Z"
-    },
-    {
-      "titre": "How to build and maintain an agentic evaluation",
-      "lien": "https://huggingface.co/blog/agentic-evals",
-      "date": "2026-11-23T00:00:00.000Z",
-      "extrait": "",
-      "source_id": "hugging-face",
-      "source": "Hugging Face, blog",
-      "themes": [
-        "ia"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-23T18:44:42.772Z"
-    },
-    {
-      "titre": "Outils d'accessibilité numérique utilisés en France : offres gratuites et payantes",
-      "lien": "https://www.data.gouv.fr/datasets/outils-daccessibilite-numerique-utilises-en-france-offres-gratuites-et-payantes",
-      "date": "2026-11-22T00:53:31.432Z",
-      "extrait": "Liste de 75 offres d'outils qui testent ou aident à corriger l'accessibilité numérique d'un site, d'une application ou d'un document, utilisés en France : extensions de navigateur, services en ligne, logiciels,…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-22T14:54:10.978Z"
-    },
-    {
-      "titre": "Annuaire des prestataires de l'accessibilité numérique en France",
-      "lien": "https://www.data.gouv.fr/datasets/annuaire-des-prestataires-de-laccessibilite-numerique-en-france",
-      "date": "2026-11-22T00:50:21.149Z",
-      "extrait": "Liste de 374 entreprises, associations et indépendants qui proposent en France des services d'accessibilité numérique : audit RGAA ou WCAG, formation, accompagnement, développement et design accessibles, documents…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-22T14:54:10.978Z"
-    },
-    {
-      "titre": "Dates de versement des retraites, allocations Caf, chômage et paie de l'État (2026-2027)",
-      "lien": "https://www.data.gouv.fr/datasets/dates-de-versement-des-retraites-allocations-caf-chomage-et-paie-de-letat-2026-2027",
-      "date": "2026-11-22T00:30:32.666Z",
-      "extrait": "Dates de mise en paiement des principales pensions et prestations françaises, mois par mois, de décembre 2025 à décembre 2027 : retraites de base (Assurance retraite, Carsat Alsace-Moselle, MSA), retraite…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-22T14:54:10.978Z"
-    },
-    {
-      "titre": "DPE 2027 : logements qui changent de classe au 1er janvier 2027, par commune et par département",
-      "lien": "https://www.data.gouv.fr/datasets/dpe-2027-logements-qui-changent-de-classe-au-1er-janvier-2027-par-commune-et-par-departement",
-      "date": "2026-11-22T00:03:42.248Z",
-      "extrait": "Pour 51 départements, le nombre de DPE de logements (maisons et appartements) en cours de validité dont la classe change au 1er janvier 2027, quand le coefficient de l'électricité passe de 1,9 à 1,7 (arrêté du 19 août…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-22T14:54:10.978Z"
-    },
-    {
-      "titre": "[Observatoire des usages pédagogiques de l'IA] Actions innovantes",
-      "lien": "https://www.data.gouv.fr/datasets/observatoire-des-usages-pedagogiques-de-lia-actions-innovantes-1",
-      "date": "2026-11-22T00:00:09.422Z",
-      "extrait": "Liste validée des expérimentations pédagogiques en intelligence artificielle. Jeu de données utilisé pour l'Observatoire des usages pédagogiques de l'IA.",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-22T14:54:10.978Z"
-    },
-    {
-      "titre": "[Observatoire des usages pédagogiques de l'IA] Ressources Pédagogiques",
-      "lien": "https://www.data.gouv.fr/datasets/observatoire-des-usages-pedagogiques-de-lia-ressources-pedagogiques-1",
-      "date": "2026-11-22T00:00:05.727Z",
-      "extrait": "Liste validée des ressources pédagogiques en intelligence artificielle. Jeu de données utilisé pour l'Observatoire des usages pédagogiques de l'IA.",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-22T14:54:10.978Z"
-    },
-    {
-      "titre": "Muru",
-      "lien": "https://simonwillison.net/2026/Nov/21/muru/",
-      "date": "2026-11-21T23:56:28.000Z",
-      "extrait": "Muru Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-22T14:54:10.978Z"
-    },
-    {
-      "titre": "Mistral fait de Singapour son siège Asie-Pacifique et un pôle de recherche",
-      "lien": "https://www.actuia.com/actualite/mistral-fait-de-singapour-son-siege-asie-pacifique-et-un-pole-de-recherche/",
-      "date": "2026-11-20T14:42:40.000Z",
-      "extrait": "",
-      "source_id": "actuia",
-      "source": "ActuIA",
-      "themes": [
-        "actualite",
-        "ia"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
-    },
-    {
-      "titre": "DBaaS : Microsoft repeint HorizonDB aux couleurs de l’IA agentique",
-      "lien": "https://www.lemagit.fr/actualites/366655115/DBaaS-Microsoft-repeint-HorizonDB-aux-couleurs-de-lIA-agentique",
-      "date": "2026-11-20T13:57:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-21T14:56:01.851Z"
-    },
-    {
-      "titre": "Puces IA : AMD consolide son offre avec les puces de Taalas",
-      "lien": "https://www.lemagit.fr/actualites/366655133/Puces-IA-AMD-consolide-son-offre-avec-les-puces-de-Taalas",
-      "date": "2026-11-20T12:01:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-21T14:56:01.851Z"
-    },
-    {
-      "titre": "IA et éducation : une résolution mondiale pour la protection des données",
-      "lien": "https://www.cnil.fr/fr/gpa-ia-education",
-      "date": "2026-11-20T12:00:00.000Z",
-      "extrait": "En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle dans le secteur de l’éducation. La CNIL revient sur les onze…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-20T15:45:21.408Z"
     }
   ]
 }
