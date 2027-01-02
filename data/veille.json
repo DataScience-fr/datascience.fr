@@ -1,6 +1,100 @@
 {
-  "genere_le": "2027-01-01T15:19:57.594Z",
+  "genere_le": "2027-01-02T14:00:09.924Z",
   "items": [
+    {
+      "titre": "Claude a transmis pendant deux ans et demi des titres de conversations à un prestataire antifraude",
+      "lien": "https://www.actuia.com/actualite/claude-a-transmis-pendant-deux-ans-et-demi-des-titres-de-conversations-a-un-prestataire-antifraude/",
+      "date": "2027-01-02T10:38:13.000Z",
+      "extrait": "",
+      "source_id": "actuia",
+      "source": "ActuIA",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-02T14:00:09.924Z"
+    },
+    {
+      "titre": "U.S. District Court Upholds Copyright Registration Denial for Prizewinning Image Created With More Than 624 Midjourney Prompts",
+      "lien": "https://joho-todai.com/en/midjourney-624-prompts-award-winning-image-copyright-registration/",
+      "date": "2027-01-02T08:47:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2027-01-02T14:00:09.924Z"
+    },
+    {
+      "titre": "SMBC to Introduce AI Reception on Phone Support Lines From January 19: Calling Counts as Accepting the Terms",
+      "lien": "https://joho-todai.com/en/sumitomo-mitsui-bank-ai-phone-support-january-19/",
+      "date": "2027-01-02T08:08:00.000Z",
+      "extrait": "",
+      "source_id": "joho-no-todai",
+      "source": "Joho no Todai (édition anglaise)",
+      "themes": [
+        "actualite",
+        "ia"
+      ],
+      "langue": "en",
+      "vu_le": "2027-01-02T14:00:09.924Z"
+    },
+    {
+      "titre": "Composition des gouvernements de la Ve République (PoliGraph)",
+      "lien": "https://www.data.gouv.fr/datasets/composition-des-gouvernements-de-la-ve-republique-poligraph",
+      "date": "2027-01-01T15:53:40.187Z",
+      "extrait": "Composition des gouvernements de la Ve République, en deux fichiers. Fonctions : une ligne par fonction gouvernementale (ministre, ministre délégué, secrétaire d'État...), avec le gouvernement, l'intitulé, les dates de…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-02T14:00:09.924Z"
+    },
+    {
+      "titre": "Scrutins de l'Assemblée nationale et du Sénat (PoliGraph)",
+      "lien": "https://www.data.gouv.fr/datasets/scrutins-de-lassemblee-nationale-et-du-senat-poligraph",
+      "date": "2027-01-01T15:53:28.029Z",
+      "extrait": "Scrutins publics de l'Assemblée nationale et du Sénat réunis dans un format commun, une ligne par scrutin, du plus récent au plus ancien. Colonnes : identifiant PoliGraph, identifiant externe du scrutin, slug, titre,…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-02T14:00:09.924Z"
+    },
+    {
+      "titre": "Correspondance des identifiants des responsables politiques (PoliGraph)",
+      "lien": "https://www.data.gouv.fr/datasets/correspondance-des-identifiants-des-responsables-politiques-poligraph",
+      "date": "2027-01-01T15:53:15.351Z",
+      "extrait": "Table de correspondance entre l'identifiant PoliGraph d'un responsable politique et ses identifiants dans les référentiels officiels ou ouverts : Assemblée nationale, Sénat, Parlement européen, Haute Autorité pour la…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-02T14:00:09.924Z"
+    },
+    {
+      "titre": "Logements sociaux en Grande-Bretagne (Angleterre, Pays de Galles, Écosse) — Bâtiments 2026 (v2)",
+      "lien": "https://www.data.gouv.fr/datasets/logements-sociaux-en-grande-bretagne-angleterre-pays-de-galles-ecosse-batiments-2026-v2",
+      "date": "2027-01-01T15:03:49.037Z",
+      "extrait": "Base ouverte à l'échelle du bâtiment des logements sociaux en **Grande-Bretagne (Angleterre, Pays de Galles et Écosse)**, produite par **[TempoGéo](https://tempogeo.org/)** à partir de son modèle *Population@ UK*…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-02T14:00:09.924Z"
+    },
     {
       "titre": "OpenAI and Other AI Labs Commission Outside Safety Audits, U.S. Intelligence Director Says",
       "lien": "https://joho-todai.com/en/openai-ai-safety-external-audit-us-intelligence-director/",
@@ -42,6 +136,19 @@
       ],
       "langue": "en",
       "vu_le": "2027-01-01T15:19:57.594Z"
+    },
+    {
+      "titre": "Présidentielle 2027 : positions des candidats, mesures des programmes et sondages, avec leurs sources",
+      "lien": "https://www.data.gouv.fr/datasets/presidentielle-2027-positions-des-candidats-mesures-des-programmes-et-sondages-avec-leurs-sources",
+      "date": "2027-01-01T08:38:44.457Z",
+      "extrait": "Ce jeu de données rassemble ce que proposent 13 candidats déclarés à l'élection présidentielle de 2027. Chaque position connue et chaque mesure est accompagnée d'une citation ou d'un résumé, et du lien vers sa source.…",
+      "source_id": "datagouv-nouveaux",
+      "source": "data.gouv.fr, nouveaux jeux de données",
+      "themes": [
+        "open-data"
+      ],
+      "langue": "fr",
+      "vu_le": "2027-01-02T14:00:09.924Z"
     },
     {
       "titre": "Part des véhicules à faibles émissions dans le renouvellement d'un parc (BALAS)",
@@ -7878,111 +7985,6 @@
         "actualite"
       ],
       "langue": "fr",
-      "vu_le": "2026-11-23T18:44:42.772Z"
-    },
-    {
-      "titre": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
-      "lien": "https://www.cnil.fr/fr/trophees-des-classes-2027",
-      "date": "2026-11-23T12:00:00.000Z",
-      "extrait": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est&nbsp;: «&nbsp;Comment je sécurise mes données personnelles en…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-23T18:44:42.772Z"
-    },
-    {
-      "titre": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
-      "lien": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
-      "date": "2026-11-23T12:00:00.000Z",
-      "extrait": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des «&nbsp;Trophées des classes&nbsp;», un concours pour sensibiliser les élèves à leurs droits numériques et à la…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-23T18:44:42.772Z"
-    },
-    {
-      "titre": "Contrôles de la CNIL : une charte pour tout comprendre",
-      "lien": "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
-      "date": "2026-11-23T12:00:00.000Z",
-      "extrait": "La CNIL peut effectuer des contrôles auprès de l’ensemble des organismes qui traitent des données personnelles. Afin d’assurer une plus grande transparence sur cette activité et favoriser le bon déroulement des…",
-      "source_id": "cnil",
-      "source": "CNIL",
-      "themes": [
-        "reglementation"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-24T18:18:43.485Z"
-    },
-    {
-      "titre": "Périmètres des sections de vote pour les élections régionales et départementales - Élections | Ville de Caen",
-      "lien": "https://www.data.gouv.fr/datasets/perimetres-des-sections-de-vote-pour-les-elections-regionales-et-departementales-elections-ville-de-caen",
-      "date": "2026-11-23T11:24:54.446Z",
-      "extrait": "Périmètres des sections de vote pour les élections régionales et départementales de la Ville de Caen. **Attributs** | Champ | Alias | Type | | --- | --- | --- | | `id` | Identifiant base | `int8` | | `bureau_vote` |…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-23T18:44:42.772Z"
-    },
-    {
-      "titre": "Périmètres des sections de vote - Élections | Ville de Caen",
-      "lien": "https://www.data.gouv.fr/datasets/perimetres-des-sections-de-vote-elections-ville-de-caen",
-      "date": "2026-11-23T11:24:54.127Z",
-      "extrait": "Sectorisation des 56 bureaux de vote de la commune de Caen. Les fichiers précisent notamment les emprises des secteurs géographiques des bureaux de vote ainsi que l'adresse et la dénomination des bureaux de vote qui y…",
-      "source_id": "datagouv-nouveaux",
-      "source": "data.gouv.fr, nouveaux jeux de données",
-      "themes": [
-        "open-data"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-23T18:44:42.772Z"
-    },
-    {
-      "titre": "Supply Chain IA : les fuites de secrets dans les infrastructures d’inférence",
-      "lien": "https://www.lemagit.fr/actualites/366655292/Supply-Chain-IA-les-fuites-de-secrets-dans-les-infrastructures-dinference",
-      "date": "2026-11-23T10:58:00.000Z",
-      "extrait": "",
-      "source_id": "lemagit",
-      "source": "LeMagIT",
-      "themes": [
-        "actualite"
-      ],
-      "langue": "fr",
-      "vu_le": "2026-11-23T18:44:42.772Z"
-    },
-    {
-      "titre": "datasette-charts 0.1a0",
-      "lien": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-      "date": "2026-11-23T00:37:20.000Z",
-      "extrait": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a…",
-      "source_id": "simon-willison",
-      "source": "Simon Willison, carnet",
-      "themes": [
-        "ia",
-        "outils"
-      ],
-      "langue": "en",
-      "vu_le": "2026-11-24T18:18:43.485Z"
-    },
-    {
-      "titre": "Shiny for R 1.15",
-      "lien": "https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/",
-      "date": "2026-11-23T00:00:00.000Z",
-      "extrait": "We&rsquo;re happy to announce that Shiny for R v1.15 is now on CRAN! install.packages ( \"shiny\" ) The highlights: a bundled Agent Skill teaches coding agents how to write Shiny for R apps, autoreload no longer needs an…",
-      "source_id": "posit-open-source",
-      "source": "Posit, blog open source",
-      "themes": [
-        "outils"
-      ],
-      "langue": "en",
       "vu_le": "2026-11-23T18:44:42.772Z"
     }
   ]
